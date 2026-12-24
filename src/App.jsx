@@ -658,7 +658,7 @@ export default function App() {
       setAuthEmail('');
       setAuthPassword('');
       setAuthError('');
-      showToast(`Welcome, ${cleanEmail.split('@')[0]}!`);
+      showToast('Logged in successfully!');
     }
   };
 
@@ -930,15 +930,15 @@ export default function App() {
       </div>
     );
   };
-
-  const categoryIcon = (id) => {
+  const categoryIcon = (id, isActive = false) => {
+    const colorClass = isActive ? 'text-white' : 'text-[#007AFF]';
     switch (id) {
-      case 'albums': return <Disc3 className="h-3.5 w-3.5" />;
-      case 'pobs': return <Sparkles className="h-3.5 w-3.5" />;
-      case 'special': return <Star className="h-3.5 w-3.5" />;
-      case 'merch-collabs': return <ShoppingBag className="h-3.5 w-3.5" />;
-      case 'fancon-tour': return <Ticket className="h-3.5 w-3.5" />;
-      default: return <Folder className="h-3.5 w-3.5" />;
+      case 'albums': return <Disc3 className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'pobs': return <Sparkles className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'special': return <Star className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'merch-collabs': return <ShoppingBag className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'fancon-tour': return <Ticket className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      default: return <Folder className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
     }
   };
 
@@ -1083,7 +1083,7 @@ export default function App() {
                             : 'text-[#1D1D1F] hover:bg-black/5'
                         }`}
                       >
-                        {categoryIcon(cat.id)}
+                        {categoryIcon(cat.id, activePage === cat.id)}
                         <span className="truncate">{cat.name}</span>
                       </button>
                     ))}
@@ -1109,7 +1109,7 @@ export default function App() {
                       }`}
                     >
                       <span className="flex items-center gap-2">
-                        <Check className="h-3.5 w-3.5" />
+                        <Check className={`h-3.5 w-3.5 shrink-0 ${activePage === 'collection' ? 'text-white' : 'text-[#34C759]'}`} />
                         My Collection
                       </span>
                       <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${activePage === 'collection' ? 'bg-white/25' : 'bg-black/5 text-[#6E6E73]'}`}>
@@ -1123,7 +1123,7 @@ export default function App() {
                       }`}
                     >
                       <span className="flex items-center gap-2">
-                        <Heart className="h-3.5 w-3.5" />
+                        <Heart className={`h-3.5 w-3.5 shrink-0 ${activePage === 'wishlist' ? 'text-white' : 'text-[#FF3B30]'}`} />
                         My Wishlist
                       </span>
                       <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${activePage === 'wishlist' ? 'bg-white/25' : 'bg-black/5 text-[#6E6E73]'}`}>
@@ -1146,7 +1146,7 @@ export default function App() {
                       activePage === 'admin' ? 'bg-[#007AFF] text-white font-medium' : 'text-[#1D1D1F] hover:bg-black/5'
                     }`}
                   >
-                    <Layers className="h-3.5 w-3.5" />
+                    <Layers className={`h-3.5 w-3.5 shrink-0 ${activePage === 'admin' ? 'text-white' : 'text-[#007AFF]'}`} />
                     Admin Panel
                   </button>
                 </div>
