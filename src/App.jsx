@@ -449,23 +449,29 @@ const INITIAL_PHOTOCARDS = [
 ];
 
 export default function App() {
+  // Supabase configuration (connected to your live project)
+  const SUPABASE_URL = 'https://gwnnlcjgzsjhlsdwrpri.supabase.co';
+  const SUPABASE_KEY = 'sb_publishable_vKMpk1vZs8ZnX3o6Zt2gKA_HG1tO33N';
+
   // Admin credentials (change these before deploying to GitHub/Vercel)
   const ADMIN_EMAIL = 'admin@kimjiwoongtracker.com';
   const ADMIN_PASSWORD = 'jiwoong-admin';
+
+  // Helper to call Supabase REST API without needing extra npm packages
+  const sbHeaders = (token) => ({
+    apikey: SUPABASE_KEY,
+    Authorization: `Bearer ${token || SUPABASE_KEY}`,
+    'Content-Type': 'application/json'
+  });
 
   // Core catalog state
   const [categories, setCategories] = useState(INITIAL_CATEGORIES);
   const [albums, setAlbums] = useState(INITIAL_ALBUMS);
   const [photocards, setPhotocards] = useState(INITIAL_PHOTOCARDS);
-  const [userStatuses, setUserStatuses] = useState({
-    'pc-001': 'HAVE',
-    'pc-bp-1': 'HAVE',
-    'pc-002': 'WISHLIST',
-    'pc-011': 'WISHLIST'
-  });
+  const [userStatuses, setUserStatuses] = useState({});
 
   // Auth state
-  const [currentUser, setCurrentUser] = useState(null); // { email, name, isAdmin }
+  const [currentUser, setCurrentUser] = useState(null); // { id, email, name, isAdmin, token }
   const [role, setRole] = useState('USER'); // 'USER' | 'ADMIN'
   const [showAuthModal, setShowAuthModal] = useState(false);
   const [authMode, setAuthMode] = useState('login'); // 'login' | 'signup'
@@ -567,6 +573,68 @@ export default function App() {
     setSelectedStore('ALL');
   };
 
+  // Load saved session & user's collection from Supabase on first render
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem('kjt_session');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed?.token && parsed?.email) {
+          setCurrentUser(parsed);
+          setRole(parsed.isAdmin ? 'ADMIN' : 'USER');
+          fetchUserCollection(parsed.id, parsed.token);
+        }
+      }
+    } catch (err) {
+      console.error('Failed to restore session:', err);
+    }
+  }, []);
+
+  // Load user's saved Have/Want statuses from Supabase
+  const fetchUserCollection = async (userId, token) => {
+    if (!userId || !token) return;
+    try {
+      const res = await fetch(
+        `${SUPABASE_URL}/rest/v1/user_collection?user_id=eq.${userId}&select=card_id,status`,
+        { headers: sbHeaders(token) }
+      );
+      if (!res.ok) return;
+      const rows = await res.json();
+      const map = {};
+      rows.forEach((r) => {
+        map[r.card_id] = r.status;
+      });
+      setUserStatuses(map);
+    } catch (err) {
+      console.error('Error loading collection:', err);
+    }
+  };
+
+  // Save/update a single card status in Supabase
+  const syncCardStatusToCloud = async (cardId, status) => {
+    if (!currentUser?.id || !currentUser?.token || currentUser.isAdmin) return;
+    try {
+      if (!status) {
+        await fetch(
+          `${SUPABASE_URL}/rest/v1/user_collection?user_id=eq.${currentUser.id}&card_id=eq.${cardId}`,
+          { method: 'DELETE', headers: sbHeaders(currentUser.token) }
+        );
+      } else {
+        await fetch(`${SUPABASE_URL}/rest/v1/user_collection`, {
+          method: 'POST',
+          headers: { ...sbHeaders(currentUser.token), Prefer: 'resolution=merge-duplicates' },
+          body: JSON.stringify({
+            user_id: currentUser.id,
+            card_id: cardId,
+            status
+          })
+        });
+      }
+    } catch (err) {
+      console.error('Error syncing card status:', err);
+    }
+  };
+
   const setCardStatus = (cardId, status) => {
     setUserStatuses((prev) => {
       const next = { ...prev };
@@ -574,6 +642,7 @@ export default function App() {
       else next[cardId] = status;
       return next;
     });
+    syncCardStatusToCloud(cardId, status);
     if (status === 'HAVE') showToast('Added to Collection (Have)');
     else if (status === 'WISHLIST') showToast('Added to Wishlist (Want)');
     else showToast('Status removed');
@@ -595,6 +664,7 @@ export default function App() {
       });
       return next;
     });
+    selectedCardIds.forEach((id) => syncCardStatusToCloud(id, status));
     const label =
       status === 'HAVE'
         ? `${selectedCardIds.length} card(s) added to Collection (Have)`
@@ -606,7 +676,7 @@ export default function App() {
     setSelectedCardIds([]);
   };
 
-  const handleAuthSubmit = (e) => {
+  const handleAuthSubmit = async (e) => {
     e.preventDefault();
     const cleanEmail = authEmail.trim().toLowerCase();
 
@@ -615,30 +685,17 @@ export default function App() {
       return;
     }
 
-    if (authMode === 'signup') {
-      if (cleanEmail === ADMIN_EMAIL.toLowerCase()) {
+    // Admin login check (local owner credentials)
+    if (cleanEmail === ADMIN_EMAIL.toLowerCase()) {
+      if (authMode === 'signup') {
         setAuthError('This email is reserved for the administrator.');
         return;
       }
-      setCurrentUser({
-        email: cleanEmail,
-        name: authName.trim() || cleanEmail.split('@')[0],
-        isAdmin: false
-      });
-      setRole('USER');
-      setShowAuthModal(false);
-      setAuthName('');
-      setAuthEmail('');
-      setAuthPassword('');
-      setAuthError('');
-      showToast('Account created successfully! Welcome!');
-      return;
-    }
-
-    if (cleanEmail === ADMIN_EMAIL.toLowerCase()) {
       if (authPassword === ADMIN_PASSWORD) {
-        setCurrentUser({ email: cleanEmail, name: 'Admin', isAdmin: true });
+        const adminSession = { id: 'admin', email: cleanEmail, name: 'Admin', isAdmin: true, token: '' };
+        setCurrentUser(adminSession);
         setRole('ADMIN');
+        localStorage.setItem('kjt_session', JSON.stringify(adminSession));
         setShowAuthModal(false);
         setAuthEmail('');
         setAuthPassword('');
@@ -647,24 +704,67 @@ export default function App() {
       } else {
         setAuthError('Incorrect password.');
       }
-    } else {
-      setCurrentUser({
-        email: cleanEmail,
-        name: cleanEmail.split('@')[0],
-        isAdmin: false
+      return;
+    }
+
+    // Real Supabase Auth for collectors
+    try {
+      const endpoint =
+        authMode === 'signup'
+          ? `${SUPABASE_URL}/auth/v1/signup`
+          : `${SUPABASE_URL}/auth/v1/token?grant_type=password`;
+
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: sbHeaders(),
+        body: JSON.stringify({
+          email: cleanEmail,
+          password: authPassword,
+          data: authMode === 'signup' ? { name: authName.trim() || cleanEmail.split('@')[0] } : undefined
+        })
       });
+
+      const data = await res.json();
+      if (!res.ok) {
+        setAuthError(data.error_description || data.msg || 'Authentication failed.');
+        return;
+      }
+
+      if (authMode === 'signup' && !data.access_token) {
+        setAuthError('Account created! Please check your email to confirm, then log in.');
+        setAuthMode('login');
+        return;
+      }
+
+      const sessionObj = {
+        id: data.user.id,
+        email: data.user.email,
+        name: data.user.user_metadata?.name || data.user.email.split('@')[0],
+        isAdmin: false,
+        token: data.access_token
+      };
+
+      setCurrentUser(sessionObj);
       setRole('USER');
+      localStorage.setItem('kjt_session', JSON.stringify(sessionObj));
+      await fetchUserCollection(sessionObj.id, sessionObj.token);
+
       setShowAuthModal(false);
+      setAuthName('');
       setAuthEmail('');
       setAuthPassword('');
       setAuthError('');
-      showToast('Logged in successfully!');
+      showToast(authMode === 'signup' ? 'Account created! Your collection is synced.' : 'Logged in! Collection loaded.');
+    } catch (err) {
+      setAuthError('Network error. Please try again.');
     }
   };
 
   const handleLogout = () => {
     setCurrentUser(null);
     setRole('USER');
+    setUserStatuses({});
+    localStorage.removeItem('kjt_session');
     if (activePage === 'admin') setActivePage('home');
     showToast('You have been logged out.');
   };
