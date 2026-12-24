@@ -80,7 +80,7 @@ const INITIAL_ALBUMS = [
 const INITIAL_PHOTOCARDS = [
   {
     id: 'pc-yits-1',
-    name: 'Kim Jiwoong — Youth Ver. A',
+    name: 'Youth Ver. A',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'youth-in-the-shade',
@@ -90,13 +90,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2023,
-    notes: 'Warm-toned debut photocard.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'YOUTH VER.', ['#FEF3C7', '#FFFBEB', '#92400E']),
     backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
   },
   {
     id: 'pc-yits-2',
-    name: 'Kim Jiwoong — Shade Ver. B',
+    name: 'Shade Ver. B',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'youth-in-the-shade',
@@ -106,13 +106,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2023,
-    notes: 'Official Shade version.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'SHADE VER.', ['#E2E8F0', '#F8FAFC', '#334155']),
     backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#E2E8F0', '#F8FAFC', '#334155'], true)
   },
   {
     id: 'pc-yits-3',
-    name: 'Kim Jiwoong — Youth Ver. C',
+    name: 'Youth Ver. C',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'youth-in-the-shade',
@@ -122,13 +122,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2023,
-    notes: 'Digipack version photocard.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'DIGIPACK VER.', ['#FDE68A', '#FFFBEB', '#78350F']),
     backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#FDE68A', '#FFFBEB', '#78350F'], true)
   },
   {
     id: 'pc-001',
-    name: 'Kim Jiwoong — Fairytale Ver. A',
+    name: 'Fairytale Ver. A',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'melting-point',
@@ -138,13 +138,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2023,
-    notes: 'Official selfie with white jacket.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'MELTING POINT • FAIRYTALE', ['#DBEAFE', '#F8FAFC', '#1E3A8A']),
     backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#DBEAFE', '#F8FAFC', '#1E3A8A'], true)
   },
   {
     id: 'pc-mp-2',
-    name: 'Kim Jiwoong — Mystery Ver. B',
+    name: 'Mystery Ver. B',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'melting-point',
@@ -154,13 +154,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2023,
-    notes: 'Official Mystery version.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'MYSTERY VER.', ['#E0E7FF', '#EEF2FF', '#3730A3']),
     backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
   },
   {
     id: 'pc-mp-3',
-    name: 'Kim Jiwoong — Loyalty Ver. C',
+    name: 'Loyalty Ver. C',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'melting-point',
@@ -170,13 +170,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2023,
-    notes: 'Official Loyalty version.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'LOYALTY VER.', ['#F1F5F9', '#FFFFFF', '#0F172A']),
     backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#F1F5F9', '#FFFFFF', '#0F172A'], true)
   },
   {
     id: 'pc-002',
-    name: 'Kim Jiwoong — Soundwave R2',
+    name: 'Soundwave R2',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'melting-point',
@@ -192,7 +192,7 @@ const INITIAL_PHOTOCARDS = [
   },
   {
     id: 'pc-011',
-    name: 'Kim Jiwoong — M Countdown Broadcast',
+    name: 'M Countdown Broadcast',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'melting-point',
@@ -208,7 +208,7 @@ const INITIAL_PHOTOCARDS = [
   },
   {
     id: 'pc-yy-1',
-    name: 'Kim Jiwoong — Yura Yura Regular A',
+    name: 'Yura Yura Regular A',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'yura-yura',
@@ -218,13 +218,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Official Japanese single.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'YURA YURA • A', ['#FCE7F3', '#FFF1F2', '#BE185D']),
     backImage: createCardArt('Kim Jiwoong', 'YURA YURA', ['#FCE7F3', '#FFF1F2', '#BE185D'], true)
   },
   {
     id: 'pc-yy-2',
-    name: 'Kim Jiwoong — Yura Yura Limited B',
+    name: 'Yura Yura Limited B',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'yura-yura',
@@ -234,13 +234,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Japanese limited edition.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'YURA YURA • B', ['#FBCFE8', '#FDF2F8', '#9D174D']),
     backImage: createCardArt('Kim Jiwoong', 'YURA YURA', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
   },
   {
     id: 'pc-yy-3',
-    name: 'Kim Jiwoong — Yura Yura Solo C',
+    name: 'Yura Yura Solo C',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'yura-yura',
@@ -250,13 +250,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Japanese solo cover edition.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'YURA YURA • C', ['#FFE4E6', '#FFF1F2', '#9F1239']),
     backImage: createCardArt('Kim Jiwoong', 'YURA YURA', ['#FFE4E6', '#FFF1F2', '#9F1239'], true)
   },
   {
     id: 'pc-yhmah-1',
-    name: 'Kim Jiwoong — Eclipse Ver. A',
+    name: 'Eclipse Ver. A',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'you-had-me-at-hello',
@@ -266,13 +266,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Eclipse concept.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'ECLIPSE VER.', ['#FEF08A', '#FEFCE8', '#854D0E']),
     backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
   },
   {
     id: 'pc-yhmah-2',
-    name: 'Kim Jiwoong — Sunshower Ver. B',
+    name: 'Sunshower Ver. B',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'you-had-me-at-hello',
@@ -282,13 +282,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Sunshower concept.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'SUNSHOWER VER.', ['#BAE6FD', '#F0F9FF', '#075985']),
     backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#BAE6FD', '#F0F9FF', '#075985'], true)
   },
   {
     id: 'pc-yhmah-3',
-    name: 'Kim Jiwoong — Solar Ver. C',
+    name: 'Solar Ver. C',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'you-had-me-at-hello',
@@ -298,13 +298,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Solar edition.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'SOLAR VER.', ['#FED7AA', '#FFF7ED', '#9A3412']),
     backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
   },
   {
     id: 'pc-cp-1',
-    name: 'Kim Jiwoong — Romance Ver. A',
+    name: 'Romance Ver. A',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'cinema-paradise',
@@ -314,13 +314,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Romance version.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'ROMANCE VER.', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
     backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
   },
   {
     id: 'pc-cp-2',
-    name: 'Kim Jiwoong — SF Ver. B',
+    name: 'SF Ver. B',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'cinema-paradise',
@@ -330,13 +330,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'SF version.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'SF VER.', ['#CBD5E1', '#F8FAFC', '#0F172A']),
     backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
   },
   {
     id: 'pc-cp-3',
-    name: 'Kim Jiwoong — Film Ver. C',
+    name: 'Film Ver. C',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'cinema-paradise',
@@ -346,13 +346,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2024,
-    notes: 'Film edition.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'FILM VER.', ['#E5E7EB', '#F9FAFB', '#374151']),
     backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#E5E7EB', '#F9FAFB', '#374151'], true)
   },
   {
     id: 'pc-pz-1',
-    name: 'Kim Jiwoong — Prezent A',
+    name: 'Prezent A',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'prezent',
@@ -362,13 +362,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2025,
-    notes: 'Japanese EP Prezent.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'PREZENT • A', ['#FECACA', '#FEF2F2', '#991B1B']),
     backImage: createCardArt('Kim Jiwoong', 'PREZENT', ['#FECACA', '#FEF2F2', '#991B1B'], true)
   },
   {
     id: 'pc-pz-2',
-    name: 'Kim Jiwoong — Prezent B',
+    name: 'Prezent B',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'prezent',
@@ -378,13 +378,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2025,
-    notes: 'Prezent limited edition.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'PREZENT • B', ['#BBF7D0', '#F0FDF4', '#166534']),
     backImage: createCardArt('Kim Jiwoong', 'PREZENT', ['#BBF7D0', '#F0FDF4', '#166534'], true)
   },
   {
     id: 'pc-pz-3',
-    name: 'Kim Jiwoong — Prezent C',
+    name: 'Prezent C',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'prezent',
@@ -394,13 +394,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2025,
-    notes: 'Prezent solo edition.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'PREZENT • C', ['#FDE68A', '#FFFBEB', '#92400E']),
     backImage: createCardArt('Kim Jiwoong', 'PREZENT', ['#FDE68A', '#FFFBEB', '#92400E'], true)
   },
   {
     id: 'pc-bp-1',
-    name: 'Kim Jiwoong — Blue Ver. A',
+    name: 'Blue Ver. A',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'blue-paradise',
@@ -410,13 +410,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2025,
-    notes: 'Blue version.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'BLUE VER.', ['#BFDBFE', '#EFF6FF', '#1D4ED8']),
     backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], true)
   },
   {
     id: 'pc-bp-2',
-    name: 'Kim Jiwoong — Paradise Ver. B',
+    name: 'Paradise Ver. B',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'blue-paradise',
@@ -426,13 +426,13 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2025,
-    notes: 'Paradise version.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'PARADISE VER.', ['#99F6E4', '#F0FDFA', '#115E59']),
     backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#99F6E4', '#F0FDFA', '#115E59'], true)
   },
   {
     id: 'pc-bp-3',
-    name: 'Kim Jiwoong — Blue Digipack C',
+    name: 'Blue Digipack C',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'blue-paradise',
@@ -442,7 +442,7 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Selfie',
     store: 'Album Inclusion',
     year: 2025,
-    notes: 'Blue Paradise digipack.',
+    notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'DIGIPACK VER.', ['#BAE6FD', '#F0F9FF', '#0369A1']),
     backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
   }
@@ -490,6 +490,7 @@ export default function App() {
 
   // Sidebar collapsible sections
   const [zb1Expanded, setZb1Expanded] = useState(true);
+  const [soloExpanded, setSoloExpanded] = useState(true);
   const [personalExpanded, setPersonalExpanded] = useState(true);
 
   // Batch selection
@@ -586,11 +587,11 @@ export default function App() {
         }
       }
     } catch (err) {
-      console.error('Failed to restore session:', err);
+      console.error('Error restoring session:', err);
     }
   }, []);
 
-  // Load user's saved Have/Want statuses from Supabase
+  // Fetch user's saved collection from Supabase
   const fetchUserCollection = async (userId, token) => {
     if (!userId || !token) return;
     try {
@@ -598,15 +599,43 @@ export default function App() {
         `${SUPABASE_URL}/rest/v1/user_collection?user_id=eq.${userId}&select=card_id,status`,
         { headers: sbHeaders(token) }
       );
-      if (!res.ok) return;
-      const rows = await res.json();
-      const map = {};
-      rows.forEach((r) => {
-        map[r.card_id] = r.status;
-      });
-      setUserStatuses(map);
+      if (res.ok) {
+        const rows = await res.json();
+        const map = {};
+        rows.forEach((r) => {
+          map[r.card_id] = r.status;
+        });
+        setUserStatuses(map);
+      }
     } catch (err) {
       console.error('Error loading collection:', err);
+    }
+  };
+
+  const SOLO_CATEGORIES = [
+    { id: 'solo-albums', name: 'Albums', icon: 'albums' },
+    { id: 'solo-pobs', name: 'Store Benefits and Lucky Draws', icon: 'pobs' },
+    { id: 'solo-merch', name: 'Merch, Special and Others', icon: 'special' }
+  ];
+
+  const categoryIcon = (id, isActive = false) => {
+    const colorClass = isActive ? 'text-white' : 'text-[#007AFF]';
+    switch (id) {
+      case 'albums':
+      case 'solo-albums':
+        return <Disc3 className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'pobs':
+      case 'solo-pobs':
+        return <Sparkles className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'special':
+      case 'solo-merch':
+        return <Star className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'merch-collabs':
+        return <ShoppingBag className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      case 'fancon-tour':
+        return <Ticket className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+      default:
+        return <Folder className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
     }
   };
 
@@ -902,71 +931,77 @@ export default function App() {
             setShowBack(false);
           }
         }}
-        className={`group relative rounded-lg border bg-white overflow-hidden cursor-pointer transition-all hover:shadow-md ${
-          isSelected
-            ? 'border-[#007AFF] ring-2 ring-[#007AFF]/40'
-            : 'border-[#E5E5EA] hover:border-[#C7C7CC]'
-        }`}
+        className="group relative flex flex-col items-center cursor-pointer select-none"
       >
-        <div className="relative aspect-[5/7] bg-[#F5F5F7] overflow-hidden">
-          <img
-            src={card.frontImage}
-            alt={card.name}
-            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-          />
+        {/* Thumbnail wrapper (classic macOS Finder grey highlight when selected) */}
+        <div
+          className={`relative w-full p-2 rounded-lg transition-colors ${
+            isSelected ? 'bg-[#E5E5E7]' : 'hover:bg-[#F2F2F7]'
+          }`}
+        >
+          <div
+            className={`relative aspect-[5/7] w-full rounded overflow-hidden bg-[#F5F5F7] transition-all ${
+              isSelected
+                ? 'ring-2 ring-white shadow-sm'
+                : 'border border-[#E5E5EA] group-hover:border-[#C7C7CC] group-hover:shadow-sm'
+            }`}
+          >
+            <img
+              src={card.frontImage}
+              alt={card.name}
+              className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+            />
 
-          {selectionMode && (
-            <div
-              className={`absolute top-2 left-2 h-5 w-5 rounded-full border flex items-center justify-center shadow-sm ${
-                isSelected ? 'bg-[#007AFF] border-[#007AFF] text-white' : 'bg-white/90 border-[#AEAEB2]'
-              }`}
-            >
-              {isSelected && <Check className="h-3 w-3" />}
-            </div>
-          )}
-
-          {status && (
-            <div
-              className={`absolute top-1.5 right-1.5 inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-semibold shadow-sm ${
-                status === 'HAVE' ? 'bg-[#007AFF] text-white' : 'bg-[#FF3B30] text-white'
-              }`}
-            >
-              {status === 'HAVE' ? <Check className="h-2.5 w-2.5" /> : <Heart className="h-2.5 w-2.5 fill-white" />}
-              {status === 'HAVE' ? 'Have' : 'Want'}
-            </div>
-          )}
-
-          {!selectionMode && (
-            <div
-              onClick={(e) => e.stopPropagation()}
-              className="absolute inset-x-1.5 bottom-1.5 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity"
-            >
-              <button
-                onClick={() => setCardStatus(card.id, 'HAVE')}
-                className={`flex-1 flex items-center justify-center gap-1 rounded py-1 text-[10px] font-medium border shadow-sm transition-colors ${
-                  status === 'HAVE'
-                    ? 'bg-[#007AFF] text-white border-[#0062CC]'
-                    : 'bg-white/95 text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+            {status && (
+              <div
+                className={`absolute top-1.5 right-1.5 inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-semibold shadow-sm ${
+                  status === 'HAVE' ? 'bg-[#007AFF] text-white' : 'bg-[#FF3B30] text-white'
                 }`}
               >
-                <Check className="h-2.5 w-2.5" /> Have
-              </button>
-              <button
-                onClick={() => setCardStatus(card.id, 'WISHLIST')}
-                className={`flex-1 flex items-center justify-center gap-1 rounded py-1 text-[10px] font-medium border shadow-sm transition-colors ${
-                  status === 'WISHLIST'
-                    ? 'bg-[#FF3B30] text-white border-[#D70015]'
-                    : 'bg-white/95 text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
-                }`}
+                {status === 'HAVE' ? <Check className="h-2.5 w-2.5" /> : <Heart className="h-2.5 w-2.5 fill-white" />}
+                {status === 'HAVE' ? 'Have' : 'Want'}
+              </div>
+            )}
+
+            {!selectionMode && (
+              <div
+                onClick={(e) => e.stopPropagation()}
+                className="absolute inset-x-1.5 bottom-1.5 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity"
               >
-                <Heart className="h-2.5 w-2.5" /> Want
-              </button>
-            </div>
-          )}
+                <button
+                  onClick={() => setCardStatus(card.id, 'HAVE')}
+                  className={`flex-1 flex items-center justify-center gap-1 rounded py-1 text-[10px] font-medium border shadow-sm transition-colors ${
+                    status === 'HAVE'
+                      ? 'bg-[#007AFF] text-white border-[#0062CC]'
+                      : 'bg-white/95 text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+                  }`}
+                >
+                  <Check className="h-2.5 w-2.5" /> Have
+                </button>
+                <button
+                  onClick={() => setCardStatus(card.id, 'WISHLIST')}
+                  className={`flex-1 flex items-center justify-center gap-1 rounded py-1 text-[10px] font-medium border shadow-sm transition-colors ${
+                    status === 'WISHLIST'
+                      ? 'bg-[#FF3B30] text-white border-[#D70015]'
+                      : 'bg-white/95 text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+                  }`}
+                >
+                  <Heart className="h-2.5 w-2.5" /> Want
+                </button>
+              </div>
+            )}
+          </div>
         </div>
 
-        <div className="p-2">
-          <div className="text-[11px] font-semibold text-[#1D1D1F] truncate">{card.name}</div>
+        {/* Classic macOS Finder label */}
+        <div className="mt-1.5 px-1 w-full text-center">
+          <div
+            className={`inline-block max-w-full truncate rounded px-1.5 py-0.5 text-[11px] font-medium transition-colors ${
+              isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
+            }`}
+          >
+            {card.name}
+          </div>
           <div className="text-[10px] text-[#6E6E73] truncate mt-0.5">{card.store}</div>
         </div>
       </div>
@@ -987,31 +1022,32 @@ export default function App() {
             setShowBack(false);
           }
         }}
-        className={`flex items-center gap-3 rounded-lg border px-3 py-2 cursor-pointer transition-colors ${
-          isSelected ? 'border-[#007AFF] bg-[#F0F7FF]' : 'border-[#E5E5EA] bg-white hover:bg-[#F9F9FB]'
+        className={`flex items-center gap-3 px-3 py-1.5 cursor-pointer transition-colors select-none ${
+          isSelected
+            ? 'bg-[#0066E0] text-white'
+            : 'bg-white text-[#1D1D1F] odd:bg-[#F7F7F9] hover:bg-[#ECECF0]'
         }`}
       >
-        {selectionMode && (
-          <div
-            className={`h-4 w-4 rounded-full border flex items-center justify-center shrink-0 ${
-              isSelected ? 'bg-[#007AFF] border-[#007AFF] text-white' : 'border-[#AEAEB2] bg-white'
-            }`}
-          >
-            {isSelected && <Check className="h-2.5 w-2.5" />}
-          </div>
-        )}
-        <img src={card.frontImage} alt={card.name} className="h-12 w-9 rounded object-cover border border-[#E5E5EA] shrink-0" />
-        <div className="min-w-0 flex-1">
-          <div className="text-[12px] font-semibold text-[#1D1D1F] truncate">{card.name}</div>
-          <div className="text-[11px] text-[#6E6E73] truncate">
-            {getAlbum(card.albumId)?.title || card.era} • {card.store}
-          </div>
+        <img
+          src={card.frontImage}
+          alt={card.name}
+          className={`h-8 w-6 rounded-[2px] object-cover shrink-0 ${
+            isSelected ? 'ring-1 ring-white/60' : 'border border-[#D1D1D6]'
+          }`}
+        />
+        <div className="min-w-0 flex-1 flex items-center gap-2">
+          <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
+            {card.name}
+          </span>
+          <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
+            — {getAlbum(card.albumId)?.title || card.era} • {card.store}
+          </span>
         </div>
         {!selectionMode && (
           <div className="flex items-center gap-1.5 shrink-0" onClick={(e) => e.stopPropagation()}>
             <button
               onClick={() => setCardStatus(card.id, 'HAVE')}
-              className={`rounded px-2.5 py-1 text-[11px] font-medium border ${
+              className={`rounded px-2.5 py-0.5 text-[11px] font-medium border ${
                 status === 'HAVE' ? 'bg-[#007AFF] text-white border-[#0062CC]' : 'bg-white border-[#C7C7CC] text-[#1D1D1F]'
               }`}
             >
@@ -1019,7 +1055,7 @@ export default function App() {
             </button>
             <button
               onClick={() => setCardStatus(card.id, 'WISHLIST')}
-              className={`rounded px-2.5 py-1 text-[11px] font-medium border ${
+              className={`rounded px-2.5 py-0.5 text-[11px] font-medium border ${
                 status === 'WISHLIST' ? 'bg-[#FF3B30] text-white border-[#D70015]' : 'bg-white border-[#C7C7CC] text-[#1D1D1F]'
               }`}
             >
@@ -1029,17 +1065,6 @@ export default function App() {
         )}
       </div>
     );
-  };
-  const categoryIcon = (id, isActive = false) => {
-    const colorClass = isActive ? 'text-white' : 'text-[#007AFF]';
-    switch (id) {
-      case 'albums': return <Disc3 className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
-      case 'pobs': return <Sparkles className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
-      case 'special': return <Star className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
-      case 'merch-collabs': return <ShoppingBag className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
-      case 'fancon-tour': return <Ticket className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
-      default: return <Folder className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
-    }
   };
 
   return (
@@ -1124,7 +1149,9 @@ export default function App() {
                 ? 'My Collection'
                 : activePage === 'wishlist'
                 ? 'My Wishlist'
-                : getCategory(activePage)?.name || 'Kim Jiwoong Tracker'}
+                : SOLO_CATEGORIES.find((s) => s.id === activePage)?.name ||
+                  getCategory(activePage)?.name ||
+                  'Kim Jiwoong Tracker'}
             </div>
 
             <div className="flex items-center gap-2">
@@ -1185,6 +1212,35 @@ export default function App() {
                       >
                         {categoryIcon(cat.id, activePage === cat.id)}
                         <span className="truncate">{cat.name}</span>
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {/* SOLO CONTENT section */}
+              <div>
+                <button
+                  onClick={() => setSoloExpanded((prev) => !prev)}
+                  className="w-full flex items-center gap-1 px-2 mb-1 text-[10px] font-semibold uppercase tracking-wider text-[#6E6E73] hover:text-[#1D1D1F]"
+                >
+                  {soloExpanded ? <ChevronDown className="h-3 w-3" /> : <ChevronRight className="h-3 w-3" />}
+                  Solo Content
+                </button>
+                {soloExpanded && (
+                  <div className="space-y-0.5">
+                    {SOLO_CATEGORIES.map((cat) => (
+                      <button
+                        key={cat.id}
+                        onClick={() => { setActivePage(cat.id); resetFilters(); }}
+                        className={`w-full flex items-center gap-2 rounded-md px-2 py-1.5 text-left ${
+                          activePage === cat.id
+                            ? 'bg-[#007AFF] text-white font-medium'
+                            : 'text-[#1D1D1F] hover:bg-black/5'
+                        }`}
+                      >
+                        {categoryIcon(cat.icon, activePage === cat.id)}
+                        <span className="leading-snug">{cat.name}</span>
                       </button>
                     ))}
                   </div>
@@ -1295,8 +1351,47 @@ export default function App() {
 
                   <div>
                     <h2 className="text-[13px] font-semibold text-[#1D1D1F] mb-3">Recently Added</h2>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
-                      {photocards.slice(0, 8).map(renderCardGridItem)}
+                    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+                      {albums.map((album) => {
+                        const albumCards = photocards.filter((c) => c.albumId === album.id);
+                        if (albumCards.length === 0) return null;
+                        const topCard = albumCards[0];
+                        const backCard = albumCards[1] || albumCards[0];
+                        return (
+                          <button
+                            key={album.id}
+                            onClick={() => {
+                              setActivePage('albums');
+                              setSelectedAlbumId(album.id);
+                            }}
+                            className="group text-left focus:outline-none"
+                          >
+                            <div className="relative aspect-[5/7] w-full pt-2 pl-2">
+                              {/* Stacked back card */}
+                              <img
+                                src={backCard.frontImage}
+                                alt=""
+                                aria-hidden="true"
+                                className="absolute inset-0 top-2 left-0 w-[92%] h-[94%] rounded-xl object-cover border border-[#D1D1D6] shadow-sm -rotate-3 transition-transform duration-300 group-hover:-rotate-6"
+                              />
+                              {/* Front card */}
+                              <img
+                                src={topCard.frontImage}
+                                alt={album.title}
+                                className="relative z-10 w-[94%] h-[94%] ml-auto rounded-xl object-cover border border-[#D1D1D6] bg-white shadow-md transition-transform duration-300 group-hover:-translate-y-1"
+                              />
+                            </div>
+                            <div className="mt-2.5 text-center">
+                              <div className="text-[12px] font-semibold text-[#1D1D1F] truncate">
+                                {album.title}
+                              </div>
+                              <div className="text-[11px] text-[#6E6E73]">
+                                {albumCards.length} {albumCards.length === 1 ? 'photocard' : 'photocards'}
+                              </div>
+                            </div>
+                          </button>
+                        );
+                      })}
                     </div>
                   </div>
                 </div>
@@ -1431,7 +1526,7 @@ export default function App() {
                       {filteredCards.map(renderCardGridItem)}
                     </div>
                   ) : (
-                    <div className="space-y-2">
+                    <div className="rounded-lg border border-[#E5E5EA] overflow-hidden divide-y divide-[#E5E5EA]/60">
                       {filteredCards.map(renderCardListItem)}
                     </div>
                   )}
@@ -1625,23 +1720,18 @@ export default function App() {
             <div className="p-5 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
               <div className="flex flex-col items-center gap-3">
                 <img
-                  src={showBack ? activeCard.backImage : activeCard.frontImage}
+                  src={activeCard.frontImage}
                   alt={activeCard.name}
                   className="w-56 aspect-[5/7] rounded-xl object-cover border border-[#E5E5EA] shadow-sm"
                 />
-                <button
-                  onClick={() => setShowBack((prev) => !prev)}
-                  className="inline-flex items-center gap-1.5 rounded-md border border-[#C7C7CC] bg-white px-3 py-1 text-[11px] font-medium text-[#1D1D1F] hover:bg-[#F2F2F7]"
-                >
-                  <RotateCcw className="h-3 w-3" />
-                  {showBack ? 'Show Front' : 'Show Back'}
-                </button>
               </div>
 
               <div className="flex flex-col justify-between h-full">
                 <div>
                   <h3 className="text-[16px] font-semibold text-[#1D1D1F]">{activeCard.name}</h3>
-                  <p className="text-[12px] text-[#6E6E73] mt-1">{activeCard.notes || 'Official photocard'}</p>
+                  {activeCard.categoryId !== 'albums' && activeCard.notes && (
+                    <p className="text-[12px] text-[#6E6E73] mt-1">{activeCard.notes}</p>
+                  )}
 
                   <dl className="mt-5 space-y-2 text-[12px] border-t border-[#E5E5EA] pt-4">
                     <div className="flex justify-between">
