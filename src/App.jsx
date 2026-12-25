@@ -67,14 +67,46 @@ const INITIAL_CATEGORIES = [
   { id: 'fancon-tour', name: 'Fancon and Tours', description: 'Exclusive photocards from Fan Cons, concerts, and tours.' }
 ];
 
+const INITIAL_STORES = [
+  'Apple Music',
+  'Ktown4u',
+  'Soundwave',
+  'Withmuu',
+  'Music Art',
+  'Music Plant',
+  'QQ Music',
+  'Starriver',
+  'House Of Kpop',
+  'Tower Records',
+  'Yes24',
+  'Music & Drama',
+  'Yizhiyu',
+  'Blue Dream Media',
+  'Plus Chat',
+  'Aladdin',
+  'Everline',
+  'MMT',
+  'Olive Young',
+  'GS25',
+  '4Nologue',
+  'K-Monstar',
+  'Yetimall'
+];
+
 const INITIAL_ALBUMS = [
-  { id: 'blue-paradise', artistId: 'zb1', title: 'Blue Paradise', era: '5th Mini Album', releaseDate: '2025-02-24', versions: ['Blue Ver.', 'Paradise Ver.', 'Digipack'] },
-  { id: 'prezent', artistId: 'zb1', title: 'Prezent', era: '1st JP EP', releaseDate: '2025-01-29', versions: ['Regular A', 'Limited B', 'Solo C'] },
-  { id: 'cinema-paradise', artistId: 'zb1', title: 'Cinema Paradise', era: '4th Mini Album', releaseDate: '2024-08-26', versions: ['Romance Ver.', 'SF Ver.', 'Film Ver.'] },
-  { id: 'you-had-me-at-hello', artistId: 'zb1', title: 'You Had Me At Hello', era: '3rd Mini Album', releaseDate: '2024-05-13', versions: ['Eclipse Ver.', 'Sunshower Ver.', 'Solar Ver.'] },
-  { id: 'yura-yura', artistId: 'zb1', title: 'Yura Yura', era: '1st JP Single', releaseDate: '2024-03-20', versions: ['Regular A', 'Limited B', 'Solo C'] },
+  { id: 'youth-in-the-shade', artistId: 'zb1', title: 'Youth In The Shade', era: '1st Mini Album', releaseDate: '2023-07-10', versions: ['Youth Ver.', 'Shade Ver.', 'Digipack'] },
   { id: 'melting-point', artistId: 'zb1', title: 'Melting Point', era: '2nd Mini Album', releaseDate: '2023-11-06', versions: ['Fairytale Ver.', 'Mystery Ver.', 'Loyalty Ver.'] },
-  { id: 'youth-in-the-shade', artistId: 'zb1', title: 'Youth In The Shade', era: '1st Mini Album', releaseDate: '2023-07-10', versions: ['Youth Ver.', 'Shade Ver.', 'Digipack'] }
+  { id: 'yura-yura', artistId: 'zb1', title: 'Yura Yura', era: '1st JP Single', releaseDate: '2024-03-20', versions: ['Regular A', 'Limited B', 'Solo C'] },
+  { id: 'you-had-me-at-hello', artistId: 'zb1', title: 'You Had Me At Hello', era: '3rd Mini Album', releaseDate: '2024-05-13', versions: ['Eclipse Ver.', 'Sunshower Ver.', 'Solar Ver.'] },
+  { id: 'cinema-paradise', artistId: 'zb1', title: 'Cinema Paradise', era: '4th Mini Album', releaseDate: '2024-08-26', versions: ['Romance Ver.', 'SF Ver.', 'Film Ver.'] },
+  { id: 'prezent', artistId: 'zb1', title: 'Prezent', era: '1st JP EP', releaseDate: '2025-01-29', versions: ['Regular A', 'Limited B', 'Solo C'] },
+  { id: 'blue-paradise', artistId: 'zb1', title: 'Blue Paradise', era: '5th Mini Album', releaseDate: '2025-02-24', versions: ['Blue Ver.', 'Paradise Ver.', 'Digipack'] },
+  { id: 'never-say-never', artistId: 'zb1', title: 'Never Say Never', era: 'Release', releaseDate: '2025-06-01', versions: ['Standard Ver.'] },
+  { id: 'iconik', artistId: 'zb1', title: 'Iconik', era: 'Release', releaseDate: '2025-09-01', versions: ['Standard Ver.'] },
+  { id: 're-flow', artistId: 'zb1', title: 'Re-Flow', era: 'Release', releaseDate: '2026-01-01', versions: ['Standard Ver.'] },
+  { id: 'ascend', artistId: 'zb1', title: 'Ascend', era: 'Release', releaseDate: '2026-04-01', versions: ['Standard Ver.'] },
+  { id: 'kaikilove', artistId: 'zb1', title: 'Kaikilove', era: 'Release', releaseDate: '2026-07-01', versions: ['Standard Ver.'] },
+  { id: 'fine-control', artistId: 'zb1', title: 'Fine Control', era: 'Release', releaseDate: '2026-10-01', versions: ['Standard Ver.'] }
 ];
 
 const INITIAL_PHOTOCARDS = [
@@ -445,6 +477,922 @@ const INITIAL_PHOTOCARDS = [
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'DIGIPACK VER.', ['#BAE6FD', '#F0F9FF', '#0369A1']),
     backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  // Never Say Never
+  {
+    id: 'pc-nsn-1',
+    name: 'Never Say Never Ver. A',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER • A', ['#FECDD3', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#FECDD3', '#FFF1F2', '#9F1239'], true)
+  },
+  {
+    id: 'pc-nsn-2',
+    name: 'Never Say Never Ver. B',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER • B', ['#E2E8F0', '#F8FAFC', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#E2E8F0', '#F8FAFC', '#1E293B'], true)
+  },
+  {
+    id: 'pc-nsn-3',
+    name: 'Never Say Never Ver. C',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER • C', ['#FDE68A', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#FDE68A', '#FFFBEB', '#92400E'], true)
+  },
+  // Iconik
+  {
+    id: 'pc-ico-1',
+    name: 'Iconik Ver. A',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'iconik',
+    era: 'ICONIK',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ICONIK • A', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'ICONIK', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-ico-2',
+    name: 'Iconik Ver. B',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'iconik',
+    era: 'ICONIK',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ICONIK • B', ['#C7D2FE', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'ICONIK', ['#C7D2FE', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-ico-3',
+    name: 'Iconik Ver. C',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'iconik',
+    era: 'ICONIK',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ICONIK • C', ['#F1F5F9', '#FFFFFF', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'ICONIK', ['#F1F5F9', '#FFFFFF', '#0F172A'], true)
+  },
+  // Re-Flow
+  {
+    id: 'pc-ref-1',
+    name: 'Re-Flow Ver. A',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 're-flow',
+    era: 'RE-FLOW',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'RE-FLOW • A', ['#A7F3D0', '#ECFDF5', '#065F46']),
+    backImage: createCardArt('Kim Jiwoong', 'RE-FLOW', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
+  },
+  {
+    id: 'pc-ref-2',
+    name: 'Re-Flow Ver. B',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 're-flow',
+    era: 'RE-FLOW',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'RE-FLOW • B', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'RE-FLOW', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  {
+    id: 'pc-ref-3',
+    name: 'Re-Flow Ver. C',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 're-flow',
+    era: 'RE-FLOW',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'RE-FLOW • C', ['#BAE6FD', '#F0F9FF', '#075985']),
+    backImage: createCardArt('Kim Jiwoong', 'RE-FLOW', ['#BAE6FD', '#F0F9FF', '#075985'], true)
+  },
+  // Ascend
+  {
+    id: 'pc-asc-1',
+    name: 'Ascend Ver. A',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ASCEND • A', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  {
+    id: 'pc-asc-2',
+    name: 'Ascend Ver. B',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ASCEND • B', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-asc-3',
+    name: 'Ascend Ver. C',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ASCEND • C', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  // Kaikilove
+  {
+    id: 'pc-kai-1',
+    name: 'Kaikilove Ver. A',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'kaikilove',
+    era: 'KAIKILOVE',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KAIKILOVE • A', ['#FBCFE8', '#FDF2F8', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'KAIKILOVE', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
+  },
+  {
+    id: 'pc-kai-2',
+    name: 'Kaikilove Ver. B',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'kaikilove',
+    era: 'KAIKILOVE',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KAIKILOVE • B', ['#FFE4E6', '#FFF1F2', '#BE123C']),
+    backImage: createCardArt('Kim Jiwoong', 'KAIKILOVE', ['#FFE4E6', '#FFF1F2', '#BE123C'], true)
+  },
+  {
+    id: 'pc-kai-3',
+    name: 'Kaikilove Ver. C',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'kaikilove',
+    era: 'KAIKILOVE',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KAIKILOVE • C', ['#FCE7F3', '#FFF1F2', '#831843']),
+    backImage: createCardArt('Kim Jiwoong', 'KAIKILOVE', ['#FCE7F3', '#FFF1F2', '#831843'], true)
+  },
+  // Fine Control
+  {
+    id: 'pc-fc-1',
+    name: 'Fine Control Ver. A',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fine-control',
+    era: 'FINE CONTROL',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FINE CONTROL • A', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-fc-2',
+    name: 'Fine Control Ver. B',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fine-control',
+    era: 'FINE CONTROL',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FINE CONTROL • B', ['#E5E7EB', '#F9FAFB', '#1F2937']),
+    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#E5E7EB', '#F9FAFB', '#1F2937'], true)
+  },
+  {
+    id: 'pc-fc-3',
+    name: 'Fine Control Ver. C',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fine-control',
+    era: 'FINE CONTROL',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FINE CONTROL • C', ['#DBEAFE', '#EFF6FF', '#1E40AF']),
+    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#DBEAFE', '#EFF6FF', '#1E40AF'], true)
+  },
+  // Store Benefits and Lucky Draws (3 cards per era using only the specified stores)
+  // Youth In The Shade
+  {
+    id: 'pc-pob-yits-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2023,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#FEF3C7', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-pob-yits-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2023,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#E2E8F0', '#F8FAFC', '#334155']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#E2E8F0', '#F8FAFC', '#334155'], true)
+  },
+  {
+    id: 'pc-pob-yits-3',
+    name: 'Ktown4u POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Ktown4u',
+    year: 2023,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'KTOWN4U • POB', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  // Melting Point (already has pc-002 Soundwave R2)
+  {
+    id: 'pc-pob-mp-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2023,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-pob-mp-3',
+    name: 'Everline POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Everline',
+    year: 2023,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'EVERLINE • POB', ['#DBEAFE', '#F8FAFC', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#DBEAFE', '#F8FAFC', '#1E3A8A'], true)
+  },
+  // Yura Yura
+  {
+    id: 'pc-pob-yy-1',
+    name: 'Tower Records POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'yura-yura',
+    era: 'YURA YURA',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Tower Records',
+    year: 2024,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'TOWER • POB', ['#FCE7F3', '#FFF1F2', '#BE185D']),
+    backImage: createCardArt('Kim Jiwoong', 'YURA YURA', ['#FCE7F3', '#FFF1F2', '#BE185D'], true)
+  },
+  {
+    id: 'pc-pob-yy-2',
+    name: 'Music Art Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'yura-yura',
+    era: 'YURA YURA',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Music Art',
+    year: 2024,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'MUSIC ART • LD', ['#FBCFE8', '#FDF2F8', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'YURA YURA', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
+  },
+  {
+    id: 'pc-pob-yy-3',
+    name: 'Music Plant POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'yura-yura',
+    era: 'YURA YURA',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Music Plant',
+    year: 2024,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'MUSIC PLANT • POB', ['#FFE4E6', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'YURA YURA', ['#FFE4E6', '#FFF1F2', '#9F1239'], true)
+  },
+  // You Had Me At Hello
+  {
+    id: 'pc-pob-yhmah-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'you-had-me-at-hello',
+    era: 'YOU HAD ME AT HELLO',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2024,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-pob-yhmah-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'you-had-me-at-hello',
+    era: 'YOU HAD ME AT HELLO',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2024,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#BAE6FD', '#F0F9FF', '#075985']),
+    backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#BAE6FD', '#F0F9FF', '#075985'], true)
+  },
+  {
+    id: 'pc-pob-yhmah-3',
+    name: 'Yes24 POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'you-had-me-at-hello',
+    era: 'YOU HAD ME AT HELLO',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Yes24',
+    year: 2024,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'YES24 • POB', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  // Cinema Paradise
+  {
+    id: 'pc-pob-cp-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'cinema-paradise',
+    era: 'CINEMA PARADISE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2024,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-pob-cp-2',
+    name: 'Apple Music Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'cinema-paradise',
+    era: 'CINEMA PARADISE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Apple Music',
+    year: 2024,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'APPLE MUSIC • LD', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-pob-cp-3',
+    name: 'Everline POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'cinema-paradise',
+    era: 'CINEMA PARADISE',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Everline',
+    year: 2024,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'EVERLINE • POB', ['#E5E7EB', '#F9FAFB', '#374151']),
+    backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#E5E7EB', '#F9FAFB', '#374151'], true)
+  },
+  // Prezent
+  {
+    id: 'pc-pob-pz-1',
+    name: 'Tower Records POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'prezent',
+    era: 'PREZENT',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Tower Records',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'TOWER • POB', ['#FECACA', '#FEF2F2', '#991B1B']),
+    backImage: createCardArt('Kim Jiwoong', 'PREZENT', ['#FECACA', '#FEF2F2', '#991B1B'], true)
+  },
+  {
+    id: 'pc-pob-pz-2',
+    name: 'Aladdin Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'prezent',
+    era: 'PREZENT',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Aladdin',
+    year: 2025,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'ALADDIN • LD', ['#BBF7D0', '#F0FDF4', '#166534']),
+    backImage: createCardArt('Kim Jiwoong', 'PREZENT', ['#BBF7D0', '#F0FDF4', '#166534'], true)
+  },
+  {
+    id: 'pc-pob-pz-3',
+    name: 'K-Monstar POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'prezent',
+    era: 'PREZENT',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'K-Monstar',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'K-MONSTAR • POB', ['#FDE68A', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'PREZENT', ['#FDE68A', '#FFFBEB', '#92400E'], true)
+  },
+  // Blue Paradise
+  {
+    id: 'pc-pob-bp-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'blue-paradise',
+    era: 'BLUE PARADISE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], true)
+  },
+  {
+    id: 'pc-pob-bp-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'blue-paradise',
+    era: 'BLUE PARADISE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2025,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  {
+    id: 'pc-pob-bp-3',
+    name: 'Ktown4u POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'blue-paradise',
+    era: 'BLUE PARADISE',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Ktown4u',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'KTOWN4U • POB', ['#BAE6FD', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  // Never Say Never
+  {
+    id: 'pc-pob-nsn-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#FECDD3', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#FECDD3', '#FFF1F2', '#9F1239'], true)
+  },
+  {
+    id: 'pc-pob-nsn-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2025,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#E2E8F0', '#F8FAFC', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#E2E8F0', '#F8FAFC', '#1E293B'], true)
+  },
+  {
+    id: 'pc-pob-nsn-3',
+    name: 'MMT POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'MMT',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'MMT • POB', ['#FDE68A', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#FDE68A', '#FFFBEB', '#92400E'], true)
+  },
+  // Iconik
+  {
+    id: 'pc-pob-ico-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'iconik',
+    era: 'ICONIK',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'ICONIK', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-pob-ico-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'iconik',
+    era: 'ICONIK',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2025,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#C7D2FE', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'ICONIK', ['#C7D2FE', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-pob-ico-3',
+    name: 'Everline POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'iconik',
+    era: 'ICONIK',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Everline',
+    year: 2025,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'EVERLINE • POB', ['#F1F5F9', '#FFFFFF', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'ICONIK', ['#F1F5F9', '#FFFFFF', '#0F172A'], true)
+  },
+  // Re-Flow
+  {
+    id: 'pc-pob-ref-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 're-flow',
+    era: 'RE-FLOW',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#A7F3D0', '#ECFDF5', '#065F46']),
+    backImage: createCardArt('Kim Jiwoong', 'RE-FLOW', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
+  },
+  {
+    id: 'pc-pob-ref-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 're-flow',
+    era: 'RE-FLOW',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2026,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'RE-FLOW', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  {
+    id: 'pc-pob-ref-3',
+    name: 'Ktown4u POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 're-flow',
+    era: 'RE-FLOW',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Ktown4u',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'KTOWN4U • POB', ['#BAE6FD', '#F0F9FF', '#075985']),
+    backImage: createCardArt('Kim Jiwoong', 'RE-FLOW', ['#BAE6FD', '#F0F9FF', '#075985'], true)
+  },
+  // Ascend
+  {
+    id: 'pc-pob-asc-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  {
+    id: 'pc-pob-asc-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2026,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-pob-asc-3',
+    name: 'Starriver POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Starriver',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  // Kaikilove
+  {
+    id: 'pc-pob-kai-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'kaikilove',
+    era: 'KAIKILOVE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#FBCFE8', '#FDF2F8', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'KAIKILOVE', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
+  },
+  {
+    id: 'pc-pob-kai-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'kaikilove',
+    era: 'KAIKILOVE',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2026,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#FFE4E6', '#FFF1F2', '#BE123C']),
+    backImage: createCardArt('Kim Jiwoong', 'KAIKILOVE', ['#FFE4E6', '#FFF1F2', '#BE123C'], true)
+  },
+  {
+    id: 'pc-pob-kai-3',
+    name: 'Everline POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'kaikilove',
+    era: 'KAIKILOVE',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Everline',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'EVERLINE • POB', ['#FCE7F3', '#FFF1F2', '#831843']),
+    backImage: createCardArt('Kim Jiwoong', 'KAIKILOVE', ['#FCE7F3', '#FFF1F2', '#831843'], true)
+  },
+  // Fine Control
+  {
+    id: 'pc-pob-fc-1',
+    name: 'Soundwave POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fine-control',
+    era: 'FINE CONTROL',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-pob-fc-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fine-control',
+    era: 'FINE CONTROL',
+    version: 'Photobook',
+    categoryId: 'pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2026,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#E5E7EB', '#F9FAFB', '#1F2937']),
+    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#E5E7EB', '#F9FAFB', '#1F2937'], true)
+  },
+  {
+    id: 'pc-pob-fc-3',
+    name: 'Yetimall POB',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fine-control',
+    era: 'FINE CONTROL',
+    version: 'Digipack',
+    categoryId: 'pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Yetimall',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'YETIMALL • POB', ['#DBEAFE', '#EFF6FF', '#1E40AF']),
+    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#DBEAFE', '#EFF6FF', '#1E40AF'], true)
   }
 ];
 
@@ -493,6 +1441,12 @@ export default function App() {
   const [soloExpanded, setSoloExpanded] = useState(true);
   const [personalExpanded, setPersonalExpanded] = useState(true);
 
+  // Collapsible album sections inside catalog views
+  const [collapsedAlbums, setCollapsedAlbums] = useState({});
+  const toggleAlbumCollapse = (albumId) => {
+    setCollapsedAlbums((prev) => ({ ...prev, [albumId]: !prev[albumId] }));
+  };
+
   // Batch selection
   const [selectionMode, setSelectionMode] = useState(false);
   const [selectedCardIds, setSelectedCardIds] = useState([]);
@@ -505,7 +1459,7 @@ export default function App() {
   const [adminTab, setAdminTab] = useState('cards');
   const [newCard, setNewCard] = useState({
     name: '',
-    albumId: 'blue-paradise',
+    albumId: 'youth-in-the-shade',
     categoryId: 'albums',
     store: 'Album Inclusion',
     version: 'Photobook',
@@ -553,8 +1507,10 @@ export default function App() {
   const getCategory = (id) => categories.find((c) => c.id === id);
 
   const uniqueStores = useMemo(() => {
-    const stores = new Set(photocards.map((c) => c.store).filter(Boolean));
-    return Array.from(stores).sort();
+    const customStores = photocards
+      .map((c) => c.store)
+      .filter((s) => s && !INITIAL_STORES.includes(s) && s !== 'Album Inclusion' && s !== 'Mnet M Countdown');
+    return [...INITIAL_STORES, ...Array.from(new Set(customStores)).sort()];
   }, [photocards]);
 
   const counts = useMemo(() => {
@@ -994,15 +1950,15 @@ export default function App() {
         </div>
 
         {/* Classic macOS Finder label */}
-        <div className="mt-1.5 px-1 w-full text-center">
+        <div className="mt-1 px-1 w-full text-center leading-none">
           <div
-            className={`inline-block max-w-full truncate rounded px-1.5 py-0.5 text-[11px] font-medium transition-colors ${
+            className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
               isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
             }`}
           >
-            {card.name}
+            Kim Jiwoong
           </div>
-          <div className="text-[10px] text-[#6E6E73] truncate mt-0.5">{card.store}</div>
+          <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">{card.name}</div>
         </div>
       </div>
     );
@@ -1037,10 +1993,10 @@ export default function App() {
         />
         <div className="min-w-0 flex-1 flex items-center gap-2">
           <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
-            {card.name}
+            Kim Jiwoong
           </span>
           <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
-            — {getAlbum(card.albumId)?.title || card.era} • {card.store}
+            — {card.name} • {getAlbum(card.albumId)?.title || card.era}
           </span>
         </div>
         {!selectionMode && (
@@ -1516,18 +2472,64 @@ export default function App() {
                     </div>
                   )}
 
-                  {filteredCards.length === 0 ? (
+                  {filteredCards.length === 0 && activePage !== 'albums' && activePage !== 'pobs' ? (
                     <div className="py-16 text-center rounded-lg border border-dashed border-[#C7C7CC] bg-[#F9F9FB]">
                       <p className="text-[14px] font-medium text-[#1D1D1F]">No photocards found.</p>
                       <p className="text-[12px] text-[#6E6E73] mt-1">Try adjusting your filters or exploring another category.</p>
                     </div>
-                  ) : viewMode === 'grid' ? (
-                    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
-                      {filteredCards.map(renderCardGridItem)}
-                    </div>
                   ) : (
-                    <div className="rounded-lg border border-[#E5E5EA] overflow-hidden divide-y divide-[#E5E5EA]/60">
-                      {filteredCards.map(renderCardListItem)}
+                    <div className="space-y-3">
+                      <h2 className="text-xl font-semibold tracking-tight text-[#1D1D1F]">
+                        {activePage === 'collection'
+                          ? 'My Collection'
+                          : activePage === 'wishlist'
+                          ? 'My Wishlist'
+                          : SOLO_CATEGORIES.find((s) => s.id === activePage)?.name ||
+                            getCategory(activePage)?.name ||
+                            'Albums'}
+                      </h2>
+
+                      {albums.map((album) => {
+                        if (selectedAlbumId !== 'ALL' && selectedAlbumId !== album.id) return null;
+                        const groupCards = filteredCards.filter((c) => c.albumId === album.id);
+                        const alwaysShowAllEras = activePage === 'albums' || activePage === 'pobs';
+                        if (groupCards.length === 0 && !alwaysShowAllEras) return null;
+                        const isCollapsed = !!collapsedAlbums[album.id];
+                        return (
+                          <div key={album.id} className="space-y-2">
+                            <button
+                              type="button"
+                              onClick={() => toggleAlbumCollapse(album.id)}
+                              className="w-full flex items-center justify-between rounded-md border border-[#E5E5EA] bg-[#F9F9FB] hover:bg-[#F2F2F7] px-3 py-1.5 transition-colors"
+                            >
+                              <span className="text-[11px] font-medium uppercase tracking-wider text-[#6E6E73]">
+                                {album.title}
+                              </span>
+                              {isCollapsed ? (
+                                <ChevronRight className="h-3.5 w-3.5 text-[#8E8E93]" />
+                              ) : (
+                                <ChevronDown className="h-3.5 w-3.5 text-[#8E8E93]" />
+                              )}
+                            </button>
+
+                            {!isCollapsed && (
+                              groupCards.length === 0 ? (
+                                <div className="px-3 py-2 text-[11px] text-[#8E8E93] italic">
+                                  No photocards added yet.
+                                </div>
+                              ) : viewMode === 'grid' ? (
+                                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
+                                  {groupCards.map(renderCardGridItem)}
+                                </div>
+                              ) : (
+                                <div className="rounded-lg border border-[#E5E5EA] overflow-hidden divide-y divide-[#E5E5EA]/60">
+                                  {groupCards.map(renderCardListItem)}
+                                </div>
+                              )
+                            )}
+                          </div>
+                        );
+                      })}
                     </div>
                   )}
                 </div>
@@ -1586,6 +2588,20 @@ export default function App() {
                             <option key={c.id} value={c.id}>{c.name}</option>
                           ))}
                         </select>
+                        <select
+                          value={newCard.version}
+                          onChange={(e) => setNewCard({ ...newCard, version: e.target.value })}
+                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                        >
+                          <option value="Photobook">Photobook</option>
+                          <option value="Digipack">Digipack</option>
+                          <option value="Set Benefit">Set Benefit</option>
+                          <option value="Showcase Benefit">Showcase Benefit</option>
+                          <option value="Gift Pack">Gift Pack</option>
+                          <option value="M Countdown Exclusive">M Countdown Exclusive</option>
+                          <option value="Comeback Premiere Gift">Comeback Premiere Gift</option>
+                          <option value="Lottery Prize">Lottery Prize</option>
+                        </select>
                         <input
                           type="text"
                           value={newCard.store}
@@ -1600,12 +2616,9 @@ export default function App() {
                         >
                           <option value="">Type / Benefit (optional)</option>
                           <option value="Pre-Order Benefit">Pre-Order Benefit</option>
-                          <option value="Fansign">Fansign</option>
                           <option value="Lucky Draw">Lucky Draw</option>
-                          <option value="Lottery Prize">Lottery Prize</option>
-                          <option value="Gift Pack">Gift Pack</option>
+                          <option value="Fansign">Fansign</option>
                           <option value="Video Call">Video Call</option>
-                          <option value="Showcase">Showcase</option>
                         </select>
                         <div className="grid grid-cols-2 gap-2">
                           <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#AEAEB2] bg-white p-3 cursor-pointer text-[11px] text-[#6E6E73]">
@@ -1711,7 +2724,7 @@ export default function App() {
                 <span className="h-3 w-3 rounded-full bg-[#FEBC2E] border border-[#D89E24]" />
                 <span className="h-3 w-3 rounded-full bg-[#28C840] border border-[#1AAB29]" />
               </button>
-              <span className="text-[12px] font-semibold text-[#1D1D1F] truncate px-2">{activeCard.name}</span>
+              <span className="text-[12px] font-semibold text-[#1D1D1F] truncate px-2">IMG.png</span>
               <button onClick={() => setActiveCard(null)} className="text-[#6E6E73] hover:text-[#1D1D1F]">
                 <X className="h-4 w-4" />
               </button>
@@ -1728,10 +2741,12 @@ export default function App() {
 
               <div className="flex flex-col justify-between h-full">
                 <div>
-                  <h3 className="text-[16px] font-semibold text-[#1D1D1F]">{activeCard.name}</h3>
-                  {activeCard.categoryId !== 'albums' && activeCard.notes && (
-                    <p className="text-[12px] text-[#6E6E73] mt-1">{activeCard.notes}</p>
-                  )}
+                  <h3 className="text-[16px] font-semibold text-[#1D1D1F]">
+                    Kim Jiwoong
+                  </h3>
+                  <p className="text-[12px] text-[#6E6E73] mt-1">
+                    Information
+                  </p>
 
                   <dl className="mt-5 space-y-2 text-[12px] border-t border-[#E5E5EA] pt-4">
                     <div className="flex justify-between">
@@ -1739,12 +2754,16 @@ export default function App() {
                       <dd className="font-medium text-[#1D1D1F]">{getAlbum(activeCard.albumId)?.title}</dd>
                     </div>
                     <div className="flex justify-between">
+                      <dt className="text-[#6E6E73]">Store</dt>
+                      <dd className="font-medium text-[#1D1D1F]">{activeCard.store || '—'}</dd>
+                    </div>
+                    <div className="flex justify-between">
                       <dt className="text-[#6E6E73]">Version</dt>
                       <dd className="font-medium text-[#1D1D1F]">{activeCard.version || '—'}</dd>
                     </div>
                     <div className="flex justify-between">
-                      <dt className="text-[#6E6E73]">Store / Event</dt>
-                      <dd className="font-medium text-[#1D1D1F]">{activeCard.store}</dd>
+                      <dt className="text-[#6E6E73]">Type</dt>
+                      <dd className="font-medium text-[#1D1D1F]">{activeCard.notes || activeCard.subcategory || '—'}</dd>
                     </div>
                   </dl>
                 </div>
