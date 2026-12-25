@@ -27,6 +27,15 @@ import {
 // Helper to generate clean SVG artwork for photocard placeholders
 function createCardArt(title, subtitle, colors, isBack = false) {
   const [bg1, bg2, text] = colors;
+  const escapeXml = (str) =>
+    String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&apos;');
+  const safeTitle = escapeXml(title);
+  const safeSubtitle = escapeXml(subtitle);
   const svg = isBack
     ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
         <defs>
@@ -39,8 +48,8 @@ function createCardArt(title, subtitle, colors, isBack = false) {
         <rect x="18" y="18" width="264" height="384" rx="12" fill="none" stroke="${text}" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="6 6"/>
         <circle cx="150" cy="185" r="44" fill="${text}" fill-opacity="0.08"/>
         <text x="150" y="191" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="${text}" opacity="0.7">ZB1</text>
-        <text x="150" y="265" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="${text}" opacity="0.7">${subtitle}</text>
-        <text x="150" y="290" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="${text}" opacity="0.45">${title}</text>
+        <text x="150" y="265" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="${text}" opacity="0.7">${safeSubtitle}</text>
+        <text x="150" y="290" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="${text}" opacity="0.45">${safeTitle}</text>
       </svg>`
     : `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
         <defs>
@@ -53,8 +62,8 @@ function createCardArt(title, subtitle, colors, isBack = false) {
         <circle cx="150" cy="155" r="56" fill="${text}" fill-opacity="0.1"/>
         <path d="M75 330 C75 260, 225 260, 225 330" fill="${text}" fill-opacity="0.09"/>
         <rect x="24" y="346" width="252" height="48" rx="10" fill="#ffffff" fill-opacity="0.65"/>
-        <text x="150" y="367" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="${text}">${title}</text>
-        <text x="150" y="384" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1" fill="${text}" opacity="0.7">${subtitle}</text>
+        <text x="150" y="367" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="${text}">${safeTitle}</text>
+        <text x="150" y="384" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1" fill="${text}" opacity="0.7">${safeSubtitle}</text>
       </svg>`;
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }
@@ -106,13 +115,47 @@ const INITIAL_ALBUMS = [
   { id: 're-flow', artistId: 'zb1', title: 'Re-Flow', era: 'Release', releaseDate: '2026-01-01', versions: ['Standard Ver.'] },
   { id: 'ascend', artistId: 'zb1', title: 'Ascend', era: 'Release', releaseDate: '2026-04-01', versions: ['Standard Ver.'] },
   { id: 'kaikilove', artistId: 'zb1', title: 'Kaikilove', era: 'Release', releaseDate: '2026-07-01', versions: ['Standard Ver.'] },
-  { id: 'fine-control', artistId: 'zb1', title: 'Fine Control', era: 'Release', releaseDate: '2026-10-01', versions: ['Standard Ver.'] }
+  { id: 'fine-control', artistId: 'zb1', title: 'Fine Control', era: 'Release', releaseDate: '2026-10-01', versions: ['Standard Ver.'] },
+  { id: 'special', artistId: 'zb1', title: 'Special', era: 'Special', releaseDate: '2026-12-01', versions: ['Standard Ver.'] },
+  // Fancon and Tours subcategories
+  { id: 'fc-2023-zb1', artistId: 'zb1', title: '2023 Zerobaseone Fancon', era: 'Fancon', releaseDate: '2023-08-15', versions: ['Standard Ver.'] },
+  { id: 'fc-2024-jp', artistId: 'zb1', title: '2024 Zerobaseone Fancon: In Japan', era: 'Fancon', releaseDate: '2024-03-23', versions: ['Standard Ver.'] },
+  { id: 'tour-2024-timeless', artistId: 'zb1', title: '2024 Zerobaseone First Tour: Timeless World', era: 'Tour', releaseDate: '2024-09-20', versions: ['Standard Ver.'] },
+  { id: 'tour-2024-timeless-jp', artistId: 'zb1', title: '2024 Zerobaseone First Tour: Timeless World In Japan', era: 'Tour', releaseDate: '2024-11-29', versions: ['Standard Ver.'] },
+  { id: 'tour-timeless-cinema', artistId: 'zb1', title: 'Timeless World In Cinema', era: 'Cinema', releaseDate: '2025-03-12', versions: ['Standard Ver.'] },
+  { id: 'fc-2025-blue-mansion', artistId: 'zb1', title: '2025 Zerobaseone Fancon: Blue Mansion', era: 'Fancon', releaseDate: '2025-04-18', versions: ['Standard Ver.'] },
+  { id: 'tour-2025-here-now', artistId: 'zb1', title: '2025 Zerobaseone World Tour: Here & Now', era: 'Tour', releaseDate: '2025-10-03', versions: ['Standard Ver.'] },
+  { id: 'tour-2025-here-now-jp', artistId: 'zb1', title: '2025 Zerobaseone World Tour: Here & Now In Japan', era: 'Tour', releaseDate: '2025-11-01', versions: ['Standard Ver.'] },
+  { id: 'tour-2026-here-now-encore', artistId: 'zb1', title: '2026 Zerobaseone World Tour: Here & Now Encore', era: 'Tour', releaseDate: '2026-03-01', versions: ['Standard Ver.'] }
+];
+
+const BROADCAST_SPECIAL_ALBUM_IDS = [
+  'youth-in-the-shade',
+  'melting-point',
+  'you-had-me-at-hello',
+  'cinema-paradise',
+  'blue-paradise',
+  'never-say-never',
+  'ascend',
+  'special'
+];
+
+const FANCON_TOUR_ALBUM_IDS = [
+  'fc-2023-zb1',
+  'fc-2024-jp',
+  'tour-2024-timeless',
+  'tour-2024-timeless-jp',
+  'tour-timeless-cinema',
+  'fc-2025-blue-mansion',
+  'tour-2025-here-now',
+  'tour-2025-here-now-jp',
+  'tour-2026-here-now-encore'
 ];
 
 const INITIAL_PHOTOCARDS = [
   {
     id: 'pc-yits-1',
-    name: 'Youth Ver. A',
+    name: 'Youth Version',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'youth-in-the-shade',
@@ -1347,38 +1390,6 @@ const INITIAL_PHOTOCARDS = [
   },
   // Fine Control
   {
-    id: 'pc-pob-fc-1',
-    name: 'Soundwave POB',
-    artistId: 'zb1',
-    memberId: 'jiwoong',
-    albumId: 'fine-control',
-    era: 'FINE CONTROL',
-    version: 'Photobook',
-    categoryId: 'pobs',
-    subcategory: 'Pre-Order Benefit',
-    store: 'Soundwave',
-    year: 2026,
-    notes: 'Pre-Order Benefit',
-    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#CBD5E1', '#F8FAFC', '#0F172A']),
-    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
-  },
-  {
-    id: 'pc-pob-fc-2',
-    name: 'Withmuu Lucky Draw',
-    artistId: 'zb1',
-    memberId: 'jiwoong',
-    albumId: 'fine-control',
-    era: 'FINE CONTROL',
-    version: 'Photobook',
-    categoryId: 'pobs',
-    subcategory: 'Lucky Draw',
-    store: 'Withmuu',
-    year: 2026,
-    notes: 'Lucky Draw',
-    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#E5E7EB', '#F9FAFB', '#1F2937']),
-    backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#E5E7EB', '#F9FAFB', '#1F2937'], true)
-  },
-  {
     id: 'pc-pob-fc-3',
     name: 'Yetimall POB',
     artistId: 'zb1',
@@ -1393,6 +1404,825 @@ const INITIAL_PHOTOCARDS = [
     notes: 'Pre-Order Benefit',
     frontImage: createCardArt('Kim Jiwoong', 'YETIMALL • POB', ['#DBEAFE', '#EFF6FF', '#1E40AF']),
     backImage: createCardArt('Kim Jiwoong', 'FINE CONTROL', ['#DBEAFE', '#EFF6FF', '#1E40AF'], true)
+  },
+  // Broadcast and Special (3 cards per subcategory)
+  // Youth In The Shade
+  {
+    id: 'pc-sp-yits-1',
+    name: 'M Countdown Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'M Countdown Exclusive',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'Mnet M Countdown',
+    year: 2023,
+    notes: 'First Week',
+    frontImage: createCardArt('Kim Jiwoong', 'BROADCAST • YITS', ['#FEF3C7', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-sp-yits-2',
+    name: 'Inkigayo Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'Comeback Premiere Gift',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'SBS Inkigayo',
+    year: 2023,
+    notes: 'Second Week',
+    frontImage: createCardArt('Kim Jiwoong', 'INKIGAYO • YITS', ['#E2E8F0', '#F8FAFC', '#334155']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#E2E8F0', '#F8FAFC', '#334155'], true)
+  },
+  {
+    id: 'pc-sp-yits-3',
+    name: 'Showcase Benefit',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'Showcase Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Debut Showcase',
+    year: 2023,
+    notes: 'Third Week',
+    frontImage: createCardArt('Kim Jiwoong', 'SHOWCASE • YITS', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  // Melting Point (already has pc-011 M Countdown Broadcast)
+  {
+    id: 'pc-sp-mp-2',
+    name: 'Music Bank Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'M Countdown Exclusive',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'KBS Music Bank',
+    year: 2023,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'MUSIC BANK • MP', ['#DBEAFE', '#F8FAFC', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#DBEAFE', '#F8FAFC', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-sp-mp-3',
+    name: 'Showcase Benefit',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Showcase Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Comeback Showcase',
+    year: 2023,
+    notes: 'Showcase',
+    frontImage: createCardArt('Kim Jiwoong', 'SHOWCASE • MP', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  // You Had Me At Hello
+  {
+    id: 'pc-sp-yhmah-1',
+    name: 'M Countdown Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'you-had-me-at-hello',
+    era: 'YOU HAD ME AT HELLO',
+    version: 'M Countdown Exclusive',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'Mnet M Countdown',
+    year: 2024,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'BROADCAST • YHMAH', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-sp-yhmah-2',
+    name: 'Inkigayo Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'you-had-me-at-hello',
+    era: 'YOU HAD ME AT HELLO',
+    version: 'Comeback Premiere Gift',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'SBS Inkigayo',
+    year: 2024,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'INKIGAYO • YHMAH', ['#BAE6FD', '#F0F9FF', '#075985']),
+    backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#BAE6FD', '#F0F9FF', '#075985'], true)
+  },
+  {
+    id: 'pc-sp-yhmah-3',
+    name: 'Showcase Benefit',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'you-had-me-at-hello',
+    era: 'YOU HAD ME AT HELLO',
+    version: 'Showcase Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Comeback Showcase',
+    year: 2024,
+    notes: 'Showcase',
+    frontImage: createCardArt('Kim Jiwoong', 'SHOWCASE • YHMAH', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'YOU HAD ME AT HELLO', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  // Cinema Paradise
+  {
+    id: 'pc-sp-cp-1',
+    name: 'M Countdown Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'cinema-paradise',
+    era: 'CINEMA PARADISE',
+    version: 'M Countdown Exclusive',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'Mnet M Countdown',
+    year: 2024,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'BROADCAST • CP', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-sp-cp-2',
+    name: 'Music Core Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'cinema-paradise',
+    era: 'CINEMA PARADISE',
+    version: 'Comeback Premiere Gift',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'MBC Music Core',
+    year: 2024,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'MUSIC CORE • CP', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-sp-cp-3',
+    name: 'Showcase Benefit',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'cinema-paradise',
+    era: 'CINEMA PARADISE',
+    version: 'Showcase Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Comeback Showcase',
+    year: 2024,
+    notes: 'Showcase',
+    frontImage: createCardArt('Kim Jiwoong', 'SHOWCASE • CP', ['#E5E7EB', '#F9FAFB', '#374151']),
+    backImage: createCardArt('Kim Jiwoong', 'CINEMA PARADISE', ['#E5E7EB', '#F9FAFB', '#374151'], true)
+  },
+  // Blue Paradise
+  {
+    id: 'pc-sp-bp-1',
+    name: 'M Countdown Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'blue-paradise',
+    era: 'BLUE PARADISE',
+    version: 'M Countdown Exclusive',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'Mnet M Countdown',
+    year: 2025,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'BROADCAST • BP', ['#BFDBFE', '#EFF6FF', '#1D4ED8']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], true)
+  },
+  {
+    id: 'pc-sp-bp-2',
+    name: 'Inkigayo Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'blue-paradise',
+    era: 'BLUE PARADISE',
+    version: 'Comeback Premiere Gift',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'SBS Inkigayo',
+    year: 2025,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'INKIGAYO • BP', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  {
+    id: 'pc-sp-bp-3',
+    name: 'Showcase Benefit',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'blue-paradise',
+    era: 'BLUE PARADISE',
+    version: 'Showcase Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Comeback Showcase',
+    year: 2025,
+    notes: 'Showcase',
+    frontImage: createCardArt('Kim Jiwoong', 'SHOWCASE • BP', ['#BAE6FD', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE PARADISE', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  // Never Say Never
+  {
+    id: 'pc-sp-nsn-1',
+    name: 'M Countdown Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'M Countdown Exclusive',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'Mnet M Countdown',
+    year: 2025,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'BROADCAST • NSN', ['#FECDD3', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#FECDD3', '#FFF1F2', '#9F1239'], true)
+  },
+  {
+    id: 'pc-sp-nsn-2',
+    name: 'Music Bank Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Comeback Premiere Gift',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'KBS Music Bank',
+    year: 2025,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'MUSIC BANK • NSN', ['#E2E8F0', '#F8FAFC', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#E2E8F0', '#F8FAFC', '#1E293B'], true)
+  },
+  {
+    id: 'pc-sp-nsn-3',
+    name: 'Showcase Benefit',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'never-say-never',
+    era: 'NEVER SAY NEVER',
+    version: 'Showcase Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Comeback Showcase',
+    year: 2025,
+    notes: 'Showcase',
+    frontImage: createCardArt('Kim Jiwoong', 'SHOWCASE • NSN', ['#FDE68A', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'NEVER SAY NEVER', ['#FDE68A', '#FFFBEB', '#92400E'], true)
+  },
+  // Ascend
+  {
+    id: 'pc-sp-asc-1',
+    name: 'M Countdown Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'M Countdown Exclusive',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'Mnet M Countdown',
+    year: 2026,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'BROADCAST • ASC', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  {
+    id: 'pc-sp-asc-2',
+    name: 'Inkigayo Broadcast',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Comeback Premiere Gift',
+    categoryId: 'special',
+    subcategory: 'Broadcast',
+    store: 'SBS Inkigayo',
+    year: 2026,
+    notes: 'Broadcast',
+    frontImage: createCardArt('Kim Jiwoong', 'INKIGAYO • ASC', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-sp-asc-3',
+    name: 'Showcase Benefit',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'ascend',
+    era: 'ASCEND',
+    version: 'Showcase Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Comeback Showcase',
+    year: 2026,
+    notes: 'Showcase',
+    frontImage: createCardArt('Kim Jiwoong', 'SHOWCASE • ASC', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'ASCEND', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  // Special
+  {
+    id: 'pc-sp-special-1',
+    name: 'Anniversary Special',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'special',
+    era: 'SPECIAL',
+    version: 'Gift Pack',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Special Event',
+    year: 2026,
+    notes: 'Special',
+    frontImage: createCardArt('Kim Jiwoong', 'ANNIVERSARY', ['#FBCFE8', '#FDF2F8', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'SPECIAL', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
+  },
+  {
+    id: 'pc-sp-special-2',
+    name: 'Year-End Award Gift',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'special',
+    era: 'SPECIAL',
+    version: 'Lottery Prize',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Award Show',
+    year: 2026,
+    notes: 'Special',
+    frontImage: createCardArt('Kim Jiwoong', 'AWARD SPECIAL', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'SPECIAL', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-sp-special-3',
+    name: 'Holiday Special Edition',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'special',
+    era: 'SPECIAL',
+    version: 'Set Benefit',
+    categoryId: 'special',
+    subcategory: 'Special',
+    store: 'Official Event',
+    year: 2026,
+    notes: 'Special',
+    frontImage: createCardArt('Kim Jiwoong', 'HOLIDAY SPECIAL', ['#A7F3D0', '#ECFDF5', '#065F46']),
+    backImage: createCardArt('Kim Jiwoong', 'SPECIAL', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
+  },
+  // Fancon and Tours (3 cards per subcategory)
+  // 2023 ZEROBASEONE FANCON
+  {
+    id: 'pc-ft-fc23-1',
+    name: 'Trading Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2023-zb1',
+    era: '2023 ZEROBASEONE FANCON',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: '2023 ZEROBASEONE FANCON',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2023 FANCON • 1', ['#DBEAFE', '#EFF6FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', '2023 FANCON', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-ft-fc23-2',
+    name: 'Trading Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2023-zb1',
+    era: '2023 ZEROBASEONE FANCON',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: '2023 ZEROBASEONE FANCON',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2023 FANCON • 2', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', '2023 FANCON', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-ft-fc23-3',
+    name: 'Trading Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2023-zb1',
+    era: '2023 ZEROBASEONE FANCON',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: '2023 ZEROBASEONE FANCON',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2023 FANCON • 3', ['#BAE6FD', '#F0F9FF', '#075985']),
+    backImage: createCardArt('Kim Jiwoong', '2023 FANCON', ['#BAE6FD', '#F0F9FF', '#075985'], true)
+  },
+  // 2024 ZEROBASEONE FANCON: IN JAPAN
+  {
+    id: 'pc-ft-fc24jp-1',
+    name: 'Trading Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2024-jp',
+    era: '2024 ZEROBASEONE FANCON: IN JAPAN',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: '2024 FANCON: IN JAPAN',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FANCON JP • 1', ['#FCE7F3', '#FFF1F2', '#BE185D']),
+    backImage: createCardArt('Kim Jiwoong', 'FANCON JP', ['#FCE7F3', '#FFF1F2', '#BE185D'], true)
+  },
+  {
+    id: 'pc-ft-fc24jp-2',
+    name: 'Trading Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2024-jp',
+    era: '2024 ZEROBASEONE FANCON: IN JAPAN',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: '2024 FANCON: IN JAPAN',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FANCON JP • 2', ['#FBCFE8', '#FDF2F8', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'FANCON JP', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
+  },
+  {
+    id: 'pc-ft-fc24jp-3',
+    name: 'Trading Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2024-jp',
+    era: '2024 ZEROBASEONE FANCON: IN JAPAN',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: '2024 FANCON: IN JAPAN',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FANCON JP • 3', ['#FFE4E6', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'FANCON JP', ['#FFE4E6', '#FFF1F2', '#9F1239'], true)
+  },
+  // 2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD
+  {
+    id: 'pc-ft-tw24-1',
+    name: 'Timeless World Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2024-timeless',
+    era: '2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD',
+    version: 'Day 1',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'TIMELESS WORLD',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'TIMELESS • 1', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'TIMELESS WORLD', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-ft-tw24-2',
+    name: 'Timeless World Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2024-timeless',
+    era: '2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD',
+    version: 'Day 2',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'TIMELESS WORLD',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'TIMELESS • 2', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'TIMELESS WORLD', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-ft-tw24-3',
+    name: 'Timeless World Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2024-timeless',
+    era: '2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD',
+    version: 'Day 3',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'TIMELESS WORLD',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'TIMELESS • 3', ['#E5E7EB', '#F9FAFB', '#374151']),
+    backImage: createCardArt('Kim Jiwoong', 'TIMELESS WORLD', ['#E5E7EB', '#F9FAFB', '#374151'], true)
+  },
+  // 2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD IN JAPAN
+  {
+    id: 'pc-ft-tw24jp-1',
+    name: 'Timeless World JP Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2024-timeless-jp',
+    era: '2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD IN JAPAN',
+    version: 'Day 1',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'TIMELESS WORLD IN JAPAN',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'TIMELESS JP • 1', ['#C7D2FE', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'TIMELESS JP', ['#C7D2FE', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-ft-tw24jp-2',
+    name: 'Timeless World JP Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2024-timeless-jp',
+    era: '2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD IN JAPAN',
+    version: 'Day 2',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'TIMELESS WORLD IN JAPAN',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'TIMELESS JP • 2', ['#E0E7FF', '#EEF2FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'TIMELESS JP', ['#E0E7FF', '#EEF2FF', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-ft-tw24jp-3',
+    name: 'Timeless World JP Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2024-timeless-jp',
+    era: '2024 ZEROBASEONE FIRST TOUR: TIMELESS WORLD IN JAPAN',
+    version: 'Day 3',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'TIMELESS WORLD IN JAPAN',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'TIMELESS JP • 3', ['#DBEAFE', '#EFF6FF', '#1D4ED8']),
+    backImage: createCardArt('Kim Jiwoong', 'TIMELESS JP', ['#DBEAFE', '#EFF6FF', '#1D4ED8'], true)
+  },
+  // TIMELESS WORLD IN CINEMA
+  {
+    id: 'pc-ft-twc-1',
+    name: 'Timeless Cinema Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-timeless-cinema',
+    era: 'TIMELESS WORLD IN CINEMA',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Cinema',
+    store: 'TIMELESS WORLD IN CINEMA',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'CINEMA • 1', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'IN CINEMA', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-ft-twc-2',
+    name: 'Timeless Cinema Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-timeless-cinema',
+    era: 'TIMELESS WORLD IN CINEMA',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Cinema',
+    store: 'TIMELESS WORLD IN CINEMA',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'CINEMA • 2', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'IN CINEMA', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  {
+    id: 'pc-ft-twc-3',
+    name: 'Timeless Cinema Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-timeless-cinema',
+    era: 'TIMELESS WORLD IN CINEMA',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Cinema',
+    store: 'TIMELESS WORLD IN CINEMA',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'CINEMA • 3', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'IN CINEMA', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  // 2025 ZEROBASEONE FANCON: BLUE MANSION
+  {
+    id: 'pc-ft-bm25-1',
+    name: 'Trading Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2025-blue-mansion',
+    era: '2025 ZEROBASEONE FANCON: BLUE MANSION',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: 'BLUE MANSION',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BLUE MANSION • 1', ['#BFDBFE', '#EFF6FF', '#1D4ED8']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE MANSION', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], true)
+  },
+  {
+    id: 'pc-ft-bm25-2',
+    name: 'Trading Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2025-blue-mansion',
+    era: '2025 ZEROBASEONE FANCON: BLUE MANSION',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: 'BLUE MANSION',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BLUE MANSION • 2', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE MANSION', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  {
+    id: 'pc-ft-bm25-3',
+    name: 'Trading Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'fc-2025-blue-mansion',
+    era: '2025 ZEROBASEONE FANCON: BLUE MANSION',
+    version: 'Photobook',
+    categoryId: 'fancon-tour',
+    subcategory: 'Fancon',
+    store: 'BLUE MANSION',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BLUE MANSION • 3', ['#BAE6FD', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'BLUE MANSION', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  // 2025 ZEROBASEONE WORLD TOUR: HERE & NOW
+  {
+    id: 'pc-ft-hn25-1',
+    name: 'Here & Now Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2025-here-now',
+    era: '2025 ZEROBASEONE WORLD TOUR: HERE & NOW',
+    version: 'Day 1',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'HERE & NOW • 1', ['#A7F3D0', '#ECFDF5', '#065F46']),
+    backImage: createCardArt('Kim Jiwoong', 'HERE & NOW', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
+  },
+  {
+    id: 'pc-ft-hn25-2',
+    name: 'Here & Now Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2025-here-now',
+    era: '2025 ZEROBASEONE WORLD TOUR: HERE & NOW',
+    version: 'Day 2',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'HERE & NOW • 2', ['#BBF7D0', '#F0FDF4', '#166534']),
+    backImage: createCardArt('Kim Jiwoong', 'HERE & NOW', ['#BBF7D0', '#F0FDF4', '#166534'], true)
+  },
+  {
+    id: 'pc-ft-hn25-3',
+    name: 'Here & Now Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2025-here-now',
+    era: '2025 ZEROBASEONE WORLD TOUR: HERE & NOW',
+    version: 'Day 3',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'HERE & NOW • 3', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'HERE & NOW', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  // 2025 ZEROBASEONE WORLD TOUR: HERE & NOW IN JAPAN
+  {
+    id: 'pc-ft-hn25jp-1',
+    name: 'Here & Now JP Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2025-here-now-jp',
+    era: '2025 ZEROBASEONE WORLD TOUR: HERE & NOW IN JAPAN',
+    version: 'Day 1',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW IN JAPAN',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'HERE & NOW JP • 1', ['#FECDD3', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'HERE & NOW JP', ['#FECDD3', '#FFF1F2', '#9F1239'], true)
+  },
+  {
+    id: 'pc-ft-hn25jp-2',
+    name: 'Here & Now JP Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2025-here-now-jp',
+    era: '2025 ZEROBASEONE WORLD TOUR: HERE & NOW IN JAPAN',
+    version: 'Day 2',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW IN JAPAN',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'HERE & NOW JP • 2', ['#FBCFE8', '#FDF2F8', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'HERE & NOW JP', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
+  },
+  {
+    id: 'pc-ft-hn25jp-3',
+    name: 'Here & Now JP Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2025-here-now-jp',
+    era: '2025 ZEROBASEONE WORLD TOUR: HERE & NOW IN JAPAN',
+    version: 'Day 3',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW IN JAPAN',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'HERE & NOW JP • 3', ['#FFE4E6', '#FFF1F2', '#BE123C']),
+    backImage: createCardArt('Kim Jiwoong', 'HERE & NOW JP', ['#FFE4E6', '#FFF1F2', '#BE123C'], true)
+  },
+  // 2026 ZEROBASEONE WORLD TOUR: HERE & NOW ENCORE
+  {
+    id: 'pc-ft-hn26enc-1',
+    name: 'Here & Now Encore Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2026-here-now-encore',
+    era: '2026 ZEROBASEONE WORLD TOUR: HERE & NOW ENCORE',
+    version: 'Day 1',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW ENCORE',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ENCORE • 1', ['#E2E8F0', '#F8FAFC', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'ENCORE', ['#E2E8F0', '#F8FAFC', '#1E293B'], true)
+  },
+  {
+    id: 'pc-ft-hn26enc-2',
+    name: 'Here & Now Encore Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2026-here-now-encore',
+    era: '2026 ZEROBASEONE WORLD TOUR: HERE & NOW ENCORE',
+    version: 'Day 2',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW ENCORE',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ENCORE • 2', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'ENCORE', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-ft-hn26enc-3',
+    name: 'Here & Now Encore Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'tour-2026-here-now-encore',
+    era: '2026 ZEROBASEONE WORLD TOUR: HERE & NOW ENCORE',
+    version: 'Day 3',
+    categoryId: 'fancon-tour',
+    subcategory: 'Tour',
+    store: 'HERE & NOW ENCORE',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ENCORE • 3', ['#F1F5F9', '#FFFFFF', '#334155']),
+    backImage: createCardArt('Kim Jiwoong', 'ENCORE', ['#F1F5F9', '#FFFFFF', '#334155'], true)
   }
 ];
 
@@ -1464,6 +2294,8 @@ export default function App() {
     store: 'Album Inclusion',
     version: 'Photobook',
     notes: '',
+    merch: '',
+    region: '',
     frontPreview: null,
     backPreview: null
   });
@@ -1784,6 +2616,8 @@ export default function App() {
       store: newCard.store || 'Album Inclusion',
       year: new Date().getFullYear(),
       notes: newCard.notes,
+      merch: newCard.merch.trim(),
+      region: newCard.region.trim(),
       frontImage:
         newCard.frontPreview ||
         createCardArt('Kim Jiwoong', album?.title?.toUpperCase() || 'NEW CARD', ['#DBEAFE', '#EFF6FF', '#1E3A8A']),
@@ -1797,6 +2631,8 @@ export default function App() {
       name: '',
       version: 'Photobook',
       notes: '',
+      merch: '',
+      region: '',
       frontPreview: null,
       backPreview: null
     });
@@ -1951,14 +2787,60 @@ export default function App() {
 
         {/* Classic macOS Finder label */}
         <div className="mt-1 px-1 w-full text-center leading-none">
-          <div
-            className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
-              isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
-            }`}
-          >
-            Kim Jiwoong
-          </div>
-          <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">{card.name}</div>
+          {card.categoryId === 'albums' ? (
+            <div
+              className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
+              }`}
+            >
+              {card.name}
+            </div>
+          ) : card.categoryId === 'fancon-tour' && card.subcategory === 'Fancon' ? (
+            <div
+              className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
+              }`}
+            >
+              Trading Card
+            </div>
+          ) : card.categoryId === 'pobs' ? (
+            <>
+              <div
+                className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                  isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
+                }`}
+              >
+                {card.store}
+              </div>
+              <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">
+                {card.notes || card.subcategory}
+              </div>
+            </>
+          ) : card.categoryId === 'special' ? (
+            <>
+              <div
+                className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                  isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
+                }`}
+              >
+                {getAlbum(card.albumId)?.title || card.era}
+              </div>
+              <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">
+                {card.notes || card.subcategory}
+              </div>
+            </>
+          ) : (
+            <>
+              <div
+                className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                  isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
+                }`}
+              >
+                Kim Jiwoong
+              </div>
+              <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">{card.name}</div>
+            </>
+          )}
         </div>
       </div>
     );
@@ -1992,12 +2874,52 @@ export default function App() {
           }`}
         />
         <div className="min-w-0 flex-1 flex items-center gap-2">
-          <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
-            Kim Jiwoong
-          </span>
-          <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
-            — {card.name} • {getAlbum(card.albumId)?.title || card.era}
-          </span>
+          {card.categoryId === 'albums' ? (
+            <>
+              <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
+                {card.name}
+              </span>
+              <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
+                • {getAlbum(card.albumId)?.title || card.era}
+              </span>
+            </>
+          ) : card.categoryId === 'fancon-tour' && card.subcategory === 'Fancon' ? (
+            <>
+              <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
+                Trading Card
+              </span>
+              <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
+                • {getAlbum(card.albumId)?.title || card.era}
+              </span>
+            </>
+          ) : card.categoryId === 'pobs' ? (
+            <>
+              <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
+                {card.store}
+              </span>
+              <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
+                — {card.notes || card.subcategory} • {getAlbum(card.albumId)?.title || card.era}
+              </span>
+            </>
+          ) : card.categoryId === 'special' ? (
+            <>
+              <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
+                {getAlbum(card.albumId)?.title || card.era}
+              </span>
+              <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
+                — {card.notes || card.subcategory}
+              </span>
+            </>
+          ) : (
+            <>
+              <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
+                Kim Jiwoong
+              </span>
+              <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
+                — {card.name} • {getAlbum(card.albumId)?.title || card.era}
+              </span>
+            </>
+          )}
         </div>
         {!selectionMode && (
           <div className="flex items-center gap-1.5 shrink-0" onClick={(e) => e.stopPropagation()}>
@@ -2472,7 +3394,7 @@ export default function App() {
                     </div>
                   )}
 
-                  {filteredCards.length === 0 && activePage !== 'albums' && activePage !== 'pobs' ? (
+                  {filteredCards.length === 0 && activePage !== 'albums' && activePage !== 'pobs' && activePage !== 'special' && activePage !== 'fancon-tour' ? (
                     <div className="py-16 text-center rounded-lg border border-dashed border-[#C7C7CC] bg-[#F9F9FB]">
                       <p className="text-[14px] font-medium text-[#1D1D1F]">No photocards found.</p>
                       <p className="text-[12px] text-[#6E6E73] mt-1">Try adjusting your filters or exploring another category.</p>
@@ -2490,9 +3412,13 @@ export default function App() {
                       </h2>
 
                       {albums.map((album) => {
+                        if (activePage === 'special' && !BROADCAST_SPECIAL_ALBUM_IDS.includes(album.id)) return null;
+                        if (activePage !== 'special' && album.id === 'special') return null;
+                        if (activePage === 'fancon-tour' && !FANCON_TOUR_ALBUM_IDS.includes(album.id)) return null;
+                        if (activePage !== 'fancon-tour' && FANCON_TOUR_ALBUM_IDS.includes(album.id)) return null;
                         if (selectedAlbumId !== 'ALL' && selectedAlbumId !== album.id) return null;
                         const groupCards = filteredCards.filter((c) => c.albumId === album.id);
-                        const alwaysShowAllEras = activePage === 'albums' || activePage === 'pobs';
+                        const alwaysShowAllEras = activePage === 'albums' || activePage === 'pobs' || activePage === 'special' || activePage === 'fancon-tour';
                         if (groupCards.length === 0 && !alwaysShowAllEras) return null;
                         const isCollapsed = !!collapsedAlbums[album.id];
                         return (
@@ -2593,14 +3519,25 @@ export default function App() {
                           onChange={(e) => setNewCard({ ...newCard, version: e.target.value })}
                           className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
                         >
-                          <option value="Photobook">Photobook</option>
-                          <option value="Digipack">Digipack</option>
-                          <option value="Set Benefit">Set Benefit</option>
-                          <option value="Showcase Benefit">Showcase Benefit</option>
-                          <option value="Gift Pack">Gift Pack</option>
-                          <option value="M Countdown Exclusive">M Countdown Exclusive</option>
-                          <option value="Comeback Premiere Gift">Comeback Premiere Gift</option>
-                          <option value="Lottery Prize">Lottery Prize</option>
+                          {newCard.categoryId === 'fancon-tour' ? (
+                            <>
+                              <option value="Day 1">Day 1</option>
+                              <option value="Day 2">Day 2</option>
+                              <option value="Day 3">Day 3</option>
+                              <option value="VIP Benefit">VIP Benefit</option>
+                            </>
+                          ) : (
+                            <>
+                              <option value="Photobook">Photobook</option>
+                              <option value="Digipack">Digipack</option>
+                              <option value="Set Benefit">Set Benefit</option>
+                              <option value="Showcase Benefit">Showcase Benefit</option>
+                              <option value="Gift Pack">Gift Pack</option>
+                              <option value="M Countdown Exclusive">M Countdown Exclusive</option>
+                              <option value="Comeback Premiere Gift">Comeback Premiere Gift</option>
+                              <option value="Lottery Prize">Lottery Prize</option>
+                            </>
+                          )}
                         </select>
                         <input
                           type="text"
@@ -2614,12 +3551,54 @@ export default function App() {
                           onChange={(e) => setNewCard({ ...newCard, notes: e.target.value })}
                           className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
                         >
-                          <option value="">Type / Benefit (optional)</option>
-                          <option value="Pre-Order Benefit">Pre-Order Benefit</option>
-                          <option value="Lucky Draw">Lucky Draw</option>
-                          <option value="Fansign">Fansign</option>
-                          <option value="Video Call">Video Call</option>
+                          <option value="">
+                            {newCard.categoryId === 'special' ? 'Week / Type (optional)' : 'Type / Benefit (optional)'}
+                          </option>
+                          {newCard.categoryId === 'special' ? (
+                            <>
+                              <option value="First Week">First Week</option>
+                              <option value="Second Week">Second Week</option>
+                              <option value="Third Week">Third Week</option>
+                              <option value="Showcase">Showcase</option>
+                              <option value="Support Gift">Support Gift</option>
+                            </>
+                          ) : newCard.categoryId === 'fancon-tour' ? (
+                            <>
+                              <option value="Zerose Zone">Zerose Zone</option>
+                              <option value="Trading Card">Trading Card</option>
+                              <option value="Stand Card">Stand Card</option>
+                              <option value="Benefit">Benefit</option>
+                              <option value="CGV">CGV</option>
+                            </>
+                          ) : (
+                            <>
+                              <option value="Pre-Order Benefit">Pre-Order Benefit</option>
+                              <option value="Lucky Draw">Lucky Draw</option>
+                              <option value="Fansign">Fansign</option>
+                              <option value="Video Call">Video Call</option>
+                              <option value="Benefit">Benefit</option>
+                              <option value="CGV">CGV</option>
+                            </>
+                          )}
                         </select>
+                        {newCard.categoryId === 'fancon-tour' && (
+                          <>
+                            <input
+                              type="text"
+                              value={newCard.merch}
+                              onChange={(e) => setNewCard({ ...newCard, merch: e.target.value })}
+                              placeholder="Merch item (optional, e.g., Candle, Necklace)"
+                              className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                            />
+                            <input
+                              type="text"
+                              value={newCard.region}
+                              onChange={(e) => setNewCard({ ...newCard, region: e.target.value })}
+                              placeholder="Region (optional, e.g., Seoul, Japan, Global)"
+                              className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                            />
+                          </>
+                        )}
                         <div className="grid grid-cols-2 gap-2">
                           <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#AEAEB2] bg-white p-3 cursor-pointer text-[11px] text-[#6E6E73]">
                             {newCard.frontPreview ? <img src={newCard.frontPreview} alt="Front" className="h-16 rounded" /> : <><Upload className="h-4 w-4 mb-1" />Front</>}
@@ -2741,30 +3720,107 @@ export default function App() {
 
               <div className="flex flex-col justify-between h-full">
                 <div>
-                  <h3 className="text-[16px] font-semibold text-[#1D1D1F]">
-                    Kim Jiwoong
-                  </h3>
-                  <p className="text-[12px] text-[#6E6E73] mt-1">
-                    Information
-                  </p>
+                  <div className="pb-3 border-b border-[#E5E5EA]">
+                    <h3 className="text-[16px] font-semibold text-[#1D1D1F]">Kim Jiwoong</h3>
+                    <p className="text-[12px] text-[#6E6E73]">Information</p>
+                  </div>
 
-                  <dl className="mt-5 space-y-2 text-[12px] border-t border-[#E5E5EA] pt-4">
-                    <div className="flex justify-between">
-                      <dt className="text-[#6E6E73]">Album</dt>
-                      <dd className="font-medium text-[#1D1D1F]">{getAlbum(activeCard.albumId)?.title}</dd>
-                    </div>
-                    <div className="flex justify-between">
-                      <dt className="text-[#6E6E73]">Store</dt>
-                      <dd className="font-medium text-[#1D1D1F]">{activeCard.store || '—'}</dd>
-                    </div>
-                    <div className="flex justify-between">
-                      <dt className="text-[#6E6E73]">Version</dt>
-                      <dd className="font-medium text-[#1D1D1F]">{activeCard.version || '—'}</dd>
-                    </div>
-                    <div className="flex justify-between">
-                      <dt className="text-[#6E6E73]">Type</dt>
-                      <dd className="font-medium text-[#1D1D1F]">{activeCard.notes || activeCard.subcategory || '—'}</dd>
-                    </div>
+                  <dl className="mt-4 space-y-2.5 text-[12px]">
+                    {activeCard.albumId === 'special' ? (
+                      <>
+                        <div className="flex justify-between gap-4">
+                          <dt className="text-[#6E6E73] shrink-0">Event</dt>
+                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.store || activeCard.name || '—'}</dd>
+                        </div>
+                        <div className="flex justify-between gap-4">
+                          <dt className="text-[#6E6E73] shrink-0">Date</dt>
+                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.date || activeCard.year || '—'}</dd>
+                        </div>
+                      </>
+                    ) : activeCard.categoryId === 'fancon-tour' && activeCard.subcategory === 'Tour' ? (
+                      <>
+                        <div className="flex justify-between gap-4">
+                          <dt className="text-[#6E6E73] shrink-0">Event</dt>
+                          <dd className="font-medium text-[#1D1D1F] text-right">{getAlbum(activeCard.albumId)?.title || activeCard.store || '—'}</dd>
+                        </div>
+                        <div className="flex justify-between gap-4">
+                          <dt className="text-[#6E6E73] shrink-0">Type</dt>
+                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.notes || 'Zerose Zone'}</dd>
+                        </div>
+                        <div className="flex justify-between gap-4">
+                          <dt className="text-[#6E6E73] shrink-0">Version</dt>
+                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.version || '—'}</dd>
+                        </div>
+                        {activeCard.merch && (
+                          <div className="flex justify-between gap-4">
+                            <dt className="text-[#6E6E73] shrink-0">Merch</dt>
+                            <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.merch}</dd>
+                          </div>
+                        )}
+                        {(activeCard.version === 'VIP Benefit' && activeCard.region) && (
+                          <div className="flex justify-between gap-4">
+                            <dt className="text-[#6E6E73] shrink-0">Region</dt>
+                            <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.region}</dd>
+                          </div>
+                        )}
+                      </>
+                    ) : activeCard.categoryId === 'fancon-tour' ? (
+                      <>
+                        <div className="flex justify-between gap-4">
+                          <dt className="text-[#6E6E73] shrink-0">Event</dt>
+                          <dd className="font-medium text-[#1D1D1F] text-right">{getAlbum(activeCard.albumId)?.title || activeCard.store || '—'}</dd>
+                        </div>
+                        <div className="flex justify-between gap-4">
+                          <dt className="text-[#6E6E73] shrink-0">Type</dt>
+                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.notes || (activeCard.subcategory === 'Fancon' ? 'Trading Card' : activeCard.name) || '—'}</dd>
+                        </div>
+                        {activeCard.merch && (
+                          <div className="flex justify-between gap-4">
+                            <dt className="text-[#6E6E73] shrink-0">Merch</dt>
+                            <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.merch}</dd>
+                          </div>
+                        )}
+                      </>
+                    ) : activeCard.categoryId === 'special' ? (
+                      <>
+                        <div className="flex justify-between">
+                          <dt className="text-[#6E6E73]">Album</dt>
+                          <dd className="font-medium text-[#1D1D1F]">{getAlbum(activeCard.albumId)?.title}</dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-[#6E6E73]">Version</dt>
+                          <dd className="font-medium text-[#1D1D1F]">{activeCard.notes || activeCard.subcategory || '—'}</dd>
+                        </div>
+                        {((activeCard.notes || '').toLowerCase().includes('showcase') ||
+                          (activeCard.subcategory || '').toLowerCase().includes('showcase')) && (
+                          <div className="flex justify-between">
+                            <dt className="text-[#6E6E73]">Event</dt>
+                            <dd className="font-medium text-[#1D1D1F]">{activeCard.store || 'Showcase'}</dd>
+                          </div>
+                        )}
+                      </>
+                    ) : (
+                      <>
+                        <div className="flex justify-between">
+                          <dt className="text-[#6E6E73]">Album</dt>
+                          <dd className="font-medium text-[#1D1D1F]">{getAlbum(activeCard.albumId)?.title}</dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-[#6E6E73]">Store</dt>
+                          <dd className="font-medium text-[#1D1D1F]">{activeCard.store || '—'}</dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-[#6E6E73]">Version</dt>
+                          <dd className="font-medium text-[#1D1D1F]">{activeCard.version || '—'}</dd>
+                        </div>
+                        {activeCard.categoryId !== 'albums' && (
+                          <div className="flex justify-between">
+                            <dt className="text-[#6E6E73]">Type</dt>
+                            <dd className="font-medium text-[#1D1D1F]">{activeCard.notes || activeCard.subcategory || '—'}</dd>
+                          </div>
+                        )}
+                      </>
+                    )}
                   </dl>
                 </div>
 
