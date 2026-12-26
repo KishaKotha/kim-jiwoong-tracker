@@ -7,6 +7,7 @@ import {
   Heart,
   Folder,
   Sparkles,
+  Store,
   Disc3,
   ShoppingBag,
   Star,
@@ -144,7 +145,33 @@ const INITIAL_ALBUMS = [
   { id: 'mc-superstar-wakeone', artistId: 'zb1', title: 'Superstar Wakeone', era: 'Game', releaseDate: '2025-01-01', versions: ['Standard Ver.'] },
   { id: 'mc-official-merch', artistId: 'zb1', title: 'Official Merch', era: 'Merch', releaseDate: '2025-02-01', versions: ['Standard Ver.'] },
   { id: 'mc-magazines', artistId: 'zb1', title: 'Magazines', era: 'Magazine', releaseDate: '2024-01-01', versions: ['Standard Ver.'] },
-  { id: 'mc-collaborations', artistId: 'zb1', title: 'Collaborations', era: 'Collab', releaseDate: '2024-06-01', versions: ['Standard Ver.'] }
+  { id: 'mc-collaborations', artistId: 'zb1', title: 'Collaborations', era: 'Collab', releaseDate: '2024-06-01', versions: ['Standard Ver.'] },
+  // Solo Content Albums
+  { id: 'solo-noise-in-blue', artistId: 'solo', title: 'Noise In Blue', era: 'Solo Album', releaseDate: '2026-08-01', versions: ['Photobook', 'Digipack'] },
+  // Solo Content - Merch, Special and Others
+  { id: 'solo-mc-special-online-lives', artistId: 'solo', title: 'Special Online Lives', era: 'Special', releaseDate: '2022-01-01', versions: ['Standard Ver.'] },
+  { id: 'solo-mc-pro-teen', artistId: 'solo', title: 'Pro Teen', era: 'Merch', releaseDate: '2022-06-01', versions: ['Standard Ver.'] },
+  { id: 'solo-mc-kissable-lips', artistId: 'solo', title: 'Kissable Lips', era: 'Drama', releaseDate: '2022-02-03', versions: ['Standard Ver.'] },
+  { id: 'solo-mc-roommates-poongduck', artistId: 'solo', title: 'Roommates Of Poongduck 304', era: 'Drama', releaseDate: '2022-10-13', versions: ['Standard Ver.'] },
+  { id: 'solo-mc-membership', artistId: 'solo', title: 'Membership', era: 'Membership', releaseDate: '2025-01-01', versions: ['Standard Ver.'] },
+  { id: 'solo-mc-fanmeeting-2026', artistId: 'solo', title: '2026 Fanmeeting Take 1: Unique Story', era: 'Fanmeeting', releaseDate: '2026-05-01', versions: ['Standard Ver.'] },
+  { id: 'solo-mc-jiwoong-cafe', artistId: 'solo', title: 'Jiwoong Cafe - Fan Event', era: 'Fan Event', releaseDate: '2026-07-01', versions: ['Standard Ver.'] },
+  { id: 'solo-mc-birthday-wishlist', artistId: 'solo', title: 'Birthday Party - Wishlist', era: 'Birthday Party', releaseDate: '2026-12-14', versions: ['Standard Ver.'] }
+];
+
+const SOLO_ALBUM_IDS = [
+  'solo-noise-in-blue'
+];
+
+const SOLO_MERCH_IDS = [
+  'solo-mc-special-online-lives',
+  'solo-mc-pro-teen',
+  'solo-mc-kissable-lips',
+  'solo-mc-roommates-poongduck',
+  'solo-mc-membership',
+  'solo-mc-fanmeeting-2026',
+  'solo-mc-jiwoong-cafe',
+  'solo-mc-birthday-wishlist'
 ];
 
 const BROADCAST_SPECIAL_ALBUM_IDS = [
@@ -209,7 +236,23 @@ const INITIAL_PHOTOCARDS = [
   },
   {
     id: 'pc-yits-2',
-    name: 'Shade Ver. B',
+    name: 'Youth Version',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'YOUTH VER.', ['#FEF3C7', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-yits-3',
+    name: 'Shade Version',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'youth-in-the-shade',
@@ -224,8 +267,24 @@ const INITIAL_PHOTOCARDS = [
     backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#E2E8F0', '#F8FAFC', '#334155'], true)
   },
   {
-    id: 'pc-yits-3',
-    name: 'Youth Ver. C',
+    id: 'pc-yits-4',
+    name: 'Shade Version',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'youth-in-the-shade',
+    era: 'YOUTH IN THE SHADE',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'SHADE VER.', ['#E2E8F0', '#F8FAFC', '#334155']),
+    backImage: createCardArt('Kim Jiwoong', 'YOUTH IN THE SHADE', ['#E2E8F0', '#F8FAFC', '#334155'], true)
+  },
+  {
+    id: 'pc-yits-5',
+    name: 'Digipack',
     artistId: 'zb1',
     memberId: 'jiwoong',
     albumId: 'youth-in-the-shade',
@@ -285,6 +344,102 @@ const INITIAL_PHOTOCARDS = [
     year: 2023,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'LOYALTY VER.', ['#F1F5F9', '#FFFFFF', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#F1F5F9', '#FFFFFF', '#0F172A'], true)
+  },
+  {
+    id: 'pc-mp-4',
+    name: 'Fairytale Ver. D',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FAIRYTALE VER. D', ['#DBEAFE', '#F8FAFC', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#DBEAFE', '#F8FAFC', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-mp-5',
+    name: 'Mystery Ver. E',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MYSTERY VER. E', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-mp-6',
+    name: 'Loyalty Ver. F',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Photobook',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'LOYALTY VER. F', ['#F1F5F9', '#FFFFFF', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#F1F5F9', '#FFFFFF', '#0F172A'], true)
+  },
+  {
+    id: 'pc-mp-7',
+    name: 'Fairytale Ver. G',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'FAIRYTALE VER. G', ['#DBEAFE', '#F8FAFC', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#DBEAFE', '#F8FAFC', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-mp-8',
+    name: 'Mystery Ver. H',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MYSTERY VER. H', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-mp-9',
+    name: 'Loyalty Ver. I',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'melting-point',
+    era: 'MELTING POINT',
+    version: 'Digipack',
+    categoryId: 'albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'LOYALTY VER. I', ['#F1F5F9', '#FFFFFF', '#0F172A']),
     backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', ['#F1F5F9', '#FFFFFF', '#0F172A'], true)
   },
   {
@@ -3096,6 +3251,497 @@ const INITIAL_PHOTOCARDS = [
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'COLLAB • 3', ['#BAE6FD', '#F0F9FF', '#075985']),
     backImage: createCardArt('Kim Jiwoong', 'COLLABORATION', ['#BAE6FD', '#F0F9FF', '#075985'], true)
+  },
+  // Solo Content - Albums: Noise In Blue
+  {
+    id: 'pc-solo-nib-1',
+    name: 'Noise In Blue Ver. A',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-noise-in-blue',
+    era: 'Noise In Blue',
+    version: 'Photobook',
+    categoryId: 'solo-albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE • A', ['#BFDBFE', '#EFF6FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE', ['#BFDBFE', '#EFF6FF', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-solo-nib-2',
+    name: 'Noise In Blue Ver. B',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-noise-in-blue',
+    era: 'Noise In Blue',
+    version: 'Photobook',
+    categoryId: 'solo-albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE • B', ['#BAE6FD', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  {
+    id: 'pc-solo-nib-3',
+    name: 'Noise In Blue Ver. C',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-noise-in-blue',
+    era: 'Noise In Blue',
+    version: 'Digipack',
+    categoryId: 'solo-albums',
+    subcategory: 'Selfie',
+    store: 'Album Inclusion',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE • C', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  // Solo Content - Store Benefits and Lucky Draws: Noise In Blue
+  {
+    id: 'pc-solo-pob-nib-1',
+    name: 'Soundwave POB',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-noise-in-blue',
+    era: 'Noise In Blue',
+    version: 'Photobook',
+    categoryId: 'solo-pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Soundwave',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'SOUNDWAVE • POB', ['#BFDBFE', '#EFF6FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE', ['#BFDBFE', '#EFF6FF', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-solo-pob-nib-2',
+    name: 'Withmuu Lucky Draw',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-noise-in-blue',
+    era: 'Noise In Blue',
+    version: 'Photobook',
+    categoryId: 'solo-pobs',
+    subcategory: 'Lucky Draw',
+    store: 'Withmuu',
+    year: 2026,
+    notes: 'Lucky Draw',
+    frontImage: createCardArt('Kim Jiwoong', 'WITHMUU • LD', ['#BAE6FD', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  {
+    id: 'pc-solo-pob-nib-3',
+    name: 'Ktown4u POB',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-noise-in-blue',
+    era: 'Noise In Blue',
+    version: 'Digipack',
+    categoryId: 'solo-pobs',
+    subcategory: 'Pre-Order Benefit',
+    store: 'Ktown4u',
+    year: 2026,
+    notes: 'Pre-Order Benefit',
+    frontImage: createCardArt('Kim Jiwoong', 'KTOWN4U • POB', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'NOISE IN BLUE', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  // Solo Content - Merch, Special and Others
+  // Special Online Lives
+  {
+    id: 'pc-solo-sol-1',
+    name: 'Online Live Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-special-online-lives',
+    era: 'Special Online Lives',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Special Online Lives',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ONLINE LIVE • 1', ['#E0E7FF', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'ONLINE LIVES', ['#E0E7FF', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-solo-sol-2',
+    name: 'Online Live Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-special-online-lives',
+    era: 'Special Online Lives',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Special Online Lives',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ONLINE LIVE • 2', ['#DBEAFE', '#EFF6FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'ONLINE LIVES', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-solo-sol-3',
+    name: 'Online Live Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-special-online-lives',
+    era: 'Special Online Lives',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Special Online Lives',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ONLINE LIVE • 3', ['#C7D2FE', '#EEF2FF', '#312E81']),
+    backImage: createCardArt('Kim Jiwoong', 'ONLINE LIVES', ['#C7D2FE', '#EEF2FF', '#312E81'], true)
+  },
+  // Pro Teen
+  {
+    id: 'pc-solo-pt-1',
+    name: 'Pro Teen Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-pro-teen',
+    era: 'Pro Teen',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Merch',
+    store: 'Pro Teen',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'PRO TEEN • 1', ['#FCE7F3', '#FFF1F2', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'PRO TEEN', ['#FCE7F3', '#FFF1F2', '#9D174D'], true)
+  },
+  {
+    id: 'pc-solo-pt-2',
+    name: 'Pro Teen Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-pro-teen',
+    era: 'Pro Teen',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Merch',
+    store: 'Pro Teen',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'PRO TEEN • 2', ['#FBCFE8', '#FDF2F8', '#831843']),
+    backImage: createCardArt('Kim Jiwoong', 'PRO TEEN', ['#FBCFE8', '#FDF2F8', '#831843'], true)
+  },
+  {
+    id: 'pc-solo-pt-3',
+    name: 'Pro Teen Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-pro-teen',
+    era: 'Pro Teen',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Merch',
+    store: 'Pro Teen',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'PRO TEEN • 3', ['#FFE4E6', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'PRO TEEN', ['#FFE4E6', '#FFF1F2', '#9F1239'], true)
+  },
+  // Kissable Lips
+  {
+    id: 'pc-solo-kl-1',
+    name: 'Kissable Lips Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-kissable-lips',
+    era: 'Kissable Lips',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Kissable Lips',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KISSABLE LIPS • 1', ['#FECDD3', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'KISSABLE LIPS', ['#FECDD3', '#FFF1F2', '#9F1239'], true)
+  },
+  {
+    id: 'pc-solo-kl-2',
+    name: 'Kissable Lips Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-kissable-lips',
+    era: 'Kissable Lips',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Kissable Lips',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KISSABLE LIPS • 2', ['#FECACA', '#FEF2F2', '#991B1B']),
+    backImage: createCardArt('Kim Jiwoong', 'KISSABLE LIPS', ['#FECACA', '#FEF2F2', '#991B1B'], true)
+  },
+  {
+    id: 'pc-solo-kl-3',
+    name: 'Kissable Lips Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-kissable-lips',
+    era: 'Kissable Lips',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Kissable Lips',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KISSABLE LIPS • 3', ['#E2E8F0', '#F8FAFC', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'KISSABLE LIPS', ['#E2E8F0', '#F8FAFC', '#1E293B'], true)
+  },
+  // Roommates Of Poongduck 304
+  {
+    id: 'pc-solo-rop-1',
+    name: 'Poongduck 304 Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-roommates-poongduck',
+    era: 'Roommates Of Poongduck 304',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Roommates Of Poongduck 304',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'POONGDUCK 304 • 1', ['#FEF3C7', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'POONGDUCK 304', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-solo-rop-2',
+    name: 'Poongduck 304 Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-roommates-poongduck',
+    era: 'Roommates Of Poongduck 304',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Roommates Of Poongduck 304',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'POONGDUCK 304 • 2', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'POONGDUCK 304', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  {
+    id: 'pc-solo-rop-3',
+    name: 'Poongduck 304 Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-roommates-poongduck',
+    era: 'Roommates Of Poongduck 304',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Special',
+    store: 'Roommates Of Poongduck 304',
+    year: 2022,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'POONGDUCK 304 • 3', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'POONGDUCK 304', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  // Membership
+  {
+    id: 'pc-solo-mem-1',
+    name: 'Membership Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-membership',
+    era: 'Membership',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Merch',
+    store: 'Membership',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MEMBERSHIP • 1', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'MEMBERSHIP', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-solo-mem-2',
+    name: 'Membership Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-membership',
+    era: 'Membership',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Merch',
+    store: 'Membership',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MEMBERSHIP • 2', ['#E2E8F0', '#F8FAFC', '#334155']),
+    backImage: createCardArt('Kim Jiwoong', 'MEMBERSHIP', ['#E2E8F0', '#F8FAFC', '#334155'], true)
+  },
+  {
+    id: 'pc-solo-mem-3',
+    name: 'Membership Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-membership',
+    era: 'Membership',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Merch',
+    store: 'Membership',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MEMBERSHIP • 3', ['#F1F5F9', '#FFFFFF', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'MEMBERSHIP', ['#F1F5F9', '#FFFFFF', '#1E293B'], true)
+  },
+  // 2026 Fanmeeting Take 1: Unique Story
+  {
+    id: 'pc-solo-fm26-1',
+    name: 'Unique Story Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-fanmeeting-2026',
+    era: '2026 Fanmeeting Take 1: Unique Story',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: '2026 Fanmeeting Take 1: Unique Story',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'UNIQUE STORY • 1', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'UNIQUE STORY', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-solo-fm26-2',
+    name: 'Unique Story Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-fanmeeting-2026',
+    era: '2026 Fanmeeting Take 1: Unique Story',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: '2026 Fanmeeting Take 1: Unique Story',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'UNIQUE STORY • 2', ['#C7D2FE', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'UNIQUE STORY', ['#C7D2FE', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-solo-fm26-3',
+    name: 'Unique Story Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-fanmeeting-2026',
+    era: '2026 Fanmeeting Take 1: Unique Story',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: '2026 Fanmeeting Take 1: Unique Story',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'UNIQUE STORY • 3', ['#E0E7FF', '#EEF2FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'UNIQUE STORY', ['#E0E7FF', '#EEF2FF', '#1E3A8A'], true)
+  },
+  // Jiwoong Cafe - Fan Event
+  {
+    id: 'pc-solo-cafe-1',
+    name: 'Jiwoong Cafe Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-jiwoong-cafe',
+    era: 'Jiwoong Cafe - Fan Event',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: 'Jiwoong Cafe - Fan Event',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'JIWOONG CAFE • 1', ['#A7F3D0', '#ECFDF5', '#065F46']),
+    backImage: createCardArt('Kim Jiwoong', 'JIWOONG CAFE', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
+  },
+  {
+    id: 'pc-solo-cafe-2',
+    name: 'Jiwoong Cafe Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-jiwoong-cafe',
+    era: 'Jiwoong Cafe - Fan Event',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: 'Jiwoong Cafe - Fan Event',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'JIWOONG CAFE • 2', ['#BBF7D0', '#F0FDF4', '#166534']),
+    backImage: createCardArt('Kim Jiwoong', 'JIWOONG CAFE', ['#BBF7D0', '#F0FDF4', '#166534'], true)
+  },
+  {
+    id: 'pc-solo-cafe-3',
+    name: 'Jiwoong Cafe Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-jiwoong-cafe',
+    era: 'Jiwoong Cafe - Fan Event',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: 'Jiwoong Cafe - Fan Event',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'JIWOONG CAFE • 3', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'JIWOONG CAFE', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  // Birthday Party - Wishlist
+  {
+    id: 'pc-solo-bday-1',
+    name: 'Birthday Wishlist Card 1',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-birthday-wishlist',
+    era: 'Birthday Party - Wishlist',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: 'Birthday Party - Wishlist',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BIRTHDAY • 1', ['#BAE6FD', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'WISHLIST', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  {
+    id: 'pc-solo-bday-2',
+    name: 'Birthday Wishlist Card 2',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-birthday-wishlist',
+    era: 'Birthday Party - Wishlist',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: 'Birthday Party - Wishlist',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BIRTHDAY • 2', ['#BFDBFE', '#EFF6FF', '#1D4ED8']),
+    backImage: createCardArt('Kim Jiwoong', 'WISHLIST', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], true)
+  },
+  {
+    id: 'pc-solo-bday-3',
+    name: 'Birthday Wishlist Card 3',
+    artistId: 'solo',
+    memberId: 'jiwoong',
+    albumId: 'solo-mc-birthday-wishlist',
+    era: 'Birthday Party - Wishlist',
+    version: 'Standard Ver.',
+    categoryId: 'solo-merch',
+    subcategory: 'Event',
+    store: 'Birthday Party - Wishlist',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BIRTHDAY • 3', ['#E0F2FE', '#F8FAFC', '#0C4A6E']),
+    backImage: createCardArt('Kim Jiwoong', 'WISHLIST', ['#E0F2FE', '#F8FAFC', '#0C4A6E'], true)
   }
 ];
 
@@ -3459,6 +4105,13 @@ export default function App() {
       return [
         { key: 'album', label: 'Category', enabled: true },
         { key: 'type', label: 'Type', enabled: true },
+        { key: 'version', label: 'Version', enabled: true }
+      ];
+    }
+    if (catId === 'albums' || catId === 'solo-albums') {
+      return [
+        { key: 'album', label: 'Album', enabled: true },
+        { key: 'store', label: 'Store', enabled: true },
         { key: 'version', label: 'Version', enabled: true }
       ];
     }
@@ -3830,7 +4483,7 @@ export default function App() {
   const SOLO_CATEGORIES = [
     { id: 'solo-albums', name: 'Albums', icon: 'albums' },
     { id: 'solo-pobs', name: 'Store Benefits and Lucky Draws', icon: 'pobs' },
-    { id: 'solo-merch', name: 'Merch, Special and Others', icon: 'special' }
+    { id: 'solo-merch', name: 'Merch, Special and Others', icon: 'merch-collabs' }
   ];
 
   const categoryIcon = (id, isActive = false) => {
@@ -3841,11 +4494,11 @@ export default function App() {
         return <Disc3 className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
       case 'pobs':
       case 'solo-pobs':
-        return <Sparkles className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
+        return <Store className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
       case 'special':
-      case 'solo-merch':
         return <Star className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
       case 'merch-collabs':
+      case 'solo-merch':
         return <ShoppingBag className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
       case 'fancon-tour':
         return <Ticket className={`h-3.5 w-3.5 shrink-0 ${colorClass}`} />;
@@ -3880,15 +4533,18 @@ export default function App() {
   };
 
   const setCardStatus = (cardId, status) => {
+    const currentStatus = userStatuses[cardId];
+    const nextStatus = currentStatus === status ? null : status;
+
     setUserStatuses((prev) => {
       const next = { ...prev };
-      if (!status) delete next[cardId];
-      else next[cardId] = status;
+      if (!nextStatus) delete next[cardId];
+      else next[cardId] = nextStatus;
       return next;
     });
-    syncCardStatusToCloud(cardId, status);
-    if (status === 'HAVE') showToast('Added to Collection (Have)');
-    else if (status === 'WISHLIST') showToast('Added to Wishlist (Want)');
+    syncCardStatusToCloud(cardId, nextStatus);
+    if (nextStatus === 'HAVE') showToast('Added to Collection (Have)');
+    else if (nextStatus === 'WISHLIST') showToast('Added to Wishlist (Want)');
     else showToast('Status removed');
   };
 
@@ -4308,7 +4964,7 @@ export default function App() {
 
         {/* Classic macOS Finder label */}
         <div className="mt-1.5 px-1 w-full text-center leading-none">
-          {card.categoryId === 'albums' ? (
+          {card.categoryId === 'albums' || card.categoryId === 'solo-albums' ? (
             <div
               className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
                 isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
@@ -4324,7 +4980,7 @@ export default function App() {
             >
               Trading Card
             </div>
-          ) : card.categoryId === 'pobs' ? (
+          ) : card.categoryId === 'pobs' || card.categoryId === 'solo-pobs' ? (
             <>
               <div
                 className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
@@ -4395,7 +5051,7 @@ export default function App() {
           }`}
         />
         <div className="min-w-0 flex-1 flex items-center gap-2">
-          {card.categoryId === 'albums' ? (
+          {card.categoryId === 'albums' || card.categoryId === 'solo-albums' ? (
             <>
               <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
                 {card.name}
@@ -4413,7 +5069,7 @@ export default function App() {
                 • {getAlbum(card.albumId)?.title || card.era}
               </span>
             </>
-          ) : card.categoryId === 'pobs' ? (
+          ) : card.categoryId === 'pobs' || card.categoryId === 'solo-pobs' ? (
             <>
               <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
                 {card.store}
@@ -4481,7 +5137,14 @@ export default function App() {
             onClick={() => { setActivePage('home'); resetFilters(); }}
             className="font-semibold tracking-tight flex items-center gap-1.5"
           >
-            <Disc3 className="h-3.5 w-3.5 text-[#007AFF]" />
+            <svg
+              viewBox="0 0 24 22"
+              className="h-3 w-3 shrink-0"
+              fill="#000000"
+              aria-hidden="true"
+            >
+              <path d="M12 6.2C9.4 6.2 7.2 6.9 5.5 8.1C4.5 5.4 3.4 2.8 4.4 2.3C5.4 1.8 8.3 4.2 9.6 5.9C10.4 5.7 11.2 5.6 12 5.6C12.8 5.6 13.6 5.7 14.4 5.9C15.7 4.2 18.6 1.8 19.6 2.3C20.6 2.8 19.5 5.4 18.5 8.1C20.2 9.3 21.2 11.6 21.2 14.1C21.2 18.2 17.1 21 12 21C6.9 21 2.8 18.2 2.8 14.1C2.8 11.6 3.8 9.3 5.5 8.1C7.2 6.9 9.4 6.2 12 6.2Z" />
+            </svg>
             Kim Jiwoong Tracker
           </button>
           <div className="hidden sm:flex items-center gap-4 text-[#1D1D1F]/85">
@@ -4712,25 +5375,13 @@ export default function App() {
               {/* HOME VIEW */}
               {activePage === 'home' && (
                 <div className="space-y-6">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-xl border border-[#D1D1D6] bg-[#F5F5F7] p-5">
-                    <div>
-                      <h1 className="text-xl font-semibold tracking-tight text-[#1D1D1F]">
-                        Kim Jiwoong Tracker
-                      </h1>
-                      <p className="text-[12px] text-[#6E6E73] mt-1">
-                        Organize and track your Zerobaseone and Solo photocards, POBs, and Lucky Draws.
-                      </p>
-                    </div>
-                    <div className="grid grid-cols-2 gap-3 shrink-0">
-                      <div className="rounded-lg border border-[#D1D1D6] bg-white px-4 py-3 text-center">
-                        <div className="text-2xl font-semibold text-[#007AFF]">{counts.have}</div>
-                        <div className="text-[11px] text-[#6E6E73]">Have</div>
-                      </div>
-                      <div className="rounded-lg border border-[#D1D1D6] bg-white px-4 py-3 text-center">
-                        <div className="text-2xl font-semibold text-[#FF3B30]">{counts.wish}</div>
-                        <div className="text-[11px] text-[#6E6E73]">Want</div>
-                      </div>
-                    </div>
+                  <div className="rounded-xl border border-[#D1D1D6] bg-[#F5F5F7] p-5">
+                    <h1 className="text-xl font-semibold tracking-tight text-[#1D1D1F]">
+                      Kim Jiwoong Tracker
+                    </h1>
+                    <p className="text-[12px] text-[#6E6E73] mt-1">
+                      Your personal archive for tracking and organizing your collection, making everything even easier.
+                    </p>
                   </div>
 
                   <div>
@@ -4802,12 +5453,16 @@ export default function App() {
                       <option value="ALL">Category</option>
                       {albums
                         .filter((a) => {
+                          if (activePage === 'solo-albums' || activePage === 'solo-pobs') return SOLO_ALBUM_IDS.includes(a.id);
+                          if (activePage === 'solo-merch') return SOLO_MERCH_IDS.includes(a.id);
                           if (activePage === 'special') return BROADCAST_SPECIAL_ALBUM_IDS.includes(a.id);
                           if (activePage === 'fancon-tour') return FANCON_TOUR_ALBUM_IDS.includes(a.id);
                           if (activePage === 'merch-collabs') return MERCH_COLLABS_ALBUM_IDS.includes(a.id);
                           if (activePage === 'albums' || activePage === 'pobs') {
                             return (
                               a.id !== 'special' &&
+                              !SOLO_ALBUM_IDS.includes(a.id) &&
+                              !SOLO_MERCH_IDS.includes(a.id) &&
                               !FANCON_TOUR_ALBUM_IDS.includes(a.id) &&
                               !MERCH_COLLABS_ALBUM_IDS.includes(a.id)
                             );
@@ -4818,7 +5473,7 @@ export default function App() {
                           <option key={a.id} value={a.id}>{a.title}</option>
                         ))}
                     </select>
-                    {activePage === 'pobs' && (
+                    {(activePage === 'pobs' || activePage === 'solo-pobs') && (
                       <select
                         value={selectedStore}
                         onChange={(e) => setSelectedStore(e.target.value)}
@@ -4934,6 +5589,10 @@ export default function App() {
                       </h2>
 
                       {albums.map((album) => {
+                        if ((activePage === 'solo-albums' || activePage === 'solo-pobs') && !SOLO_ALBUM_IDS.includes(album.id)) return null;
+                        if (activePage !== 'solo-albums' && activePage !== 'solo-pobs' && SOLO_ALBUM_IDS.includes(album.id)) return null;
+                        if (activePage === 'solo-merch' && !SOLO_MERCH_IDS.includes(album.id)) return null;
+                        if (activePage !== 'solo-merch' && SOLO_MERCH_IDS.includes(album.id)) return null;
                         if (activePage === 'special' && !BROADCAST_SPECIAL_ALBUM_IDS.includes(album.id)) return null;
                         if (activePage !== 'special' && album.id === 'special') return null;
                         if (activePage === 'fancon-tour' && !FANCON_TOUR_ALBUM_IDS.includes(album.id)) return null;
@@ -4946,7 +5605,10 @@ export default function App() {
                         const alwaysShowAllEras =
                           !hasActiveFilter &&
                           (activePage === 'albums' ||
+                            activePage === 'solo-albums' ||
                             activePage === 'pobs' ||
+                            activePage === 'solo-pobs' ||
+                            activePage === 'solo-merch' ||
                             activePage === 'special' ||
                             activePage === 'fancon-tour' ||
                             activePage === 'merch-collabs');
@@ -4975,7 +5637,7 @@ export default function App() {
                                   No photocards added yet.
                                 </div>
                               ) : viewMode === 'grid' ? (
-                                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
+                                <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-2.5">
                                   {groupCards.map(renderCardGridItem)}
                                 </div>
                               ) : (
@@ -5841,6 +6503,34 @@ export default function App() {
                       );
                     })()
                   )}
+                </div>
+
+                {/* Have / Want actions in preview modal */}
+                <div className="mt-5 pt-4 border-t border-[#E5E5EA] flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setCardStatus(activeCard.id, 'HAVE')}
+                    className={`flex-1 flex items-center justify-center gap-1.5 rounded-md py-1.5 text-[12px] font-medium border shadow-sm transition-colors ${
+                      userStatuses[activeCard.id] === 'HAVE'
+                        ? 'bg-[#007AFF] text-white border-[#0062CC]'
+                        : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+                    }`}
+                  >
+                    <Check className="h-3.5 w-3.5" />
+                    {userStatuses[activeCard.id] === 'HAVE' ? 'Have (Selected)' : 'Have'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setCardStatus(activeCard.id, 'WISHLIST')}
+                    className={`flex-1 flex items-center justify-center gap-1.5 rounded-md py-1.5 text-[12px] font-medium border shadow-sm transition-colors ${
+                      userStatuses[activeCard.id] === 'WISHLIST'
+                        ? 'bg-[#FF3B30] text-white border-[#D70015]'
+                        : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+                    }`}
+                  >
+                    <Heart className={`h-3.5 w-3.5 ${userStatuses[activeCard.id] === 'WISHLIST' ? 'fill-white' : ''}`} />
+                    {userStatuses[activeCard.id] === 'WISHLIST' ? 'Want (Selected)' : 'Want'}
+                  </button>
                 </div>
               </div>
             </div>
