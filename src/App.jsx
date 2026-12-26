@@ -126,7 +126,25 @@ const INITIAL_ALBUMS = [
   { id: 'fc-2025-blue-mansion', artistId: 'zb1', title: '2025 Zerobaseone Fancon: Blue Mansion', era: 'Fancon', releaseDate: '2025-04-18', versions: ['Standard Ver.'] },
   { id: 'tour-2025-here-now', artistId: 'zb1', title: '2025 Zerobaseone World Tour: Here & Now', era: 'Tour', releaseDate: '2025-10-03', versions: ['Standard Ver.'] },
   { id: 'tour-2025-here-now-jp', artistId: 'zb1', title: '2025 Zerobaseone World Tour: Here & Now In Japan', era: 'Tour', releaseDate: '2025-11-01', versions: ['Standard Ver.'] },
-  { id: 'tour-2026-here-now-encore', artistId: 'zb1', title: '2026 Zerobaseone World Tour: Here & Now Encore', era: 'Tour', releaseDate: '2026-03-01', versions: ['Standard Ver.'] }
+  { id: 'tour-2026-here-now-encore', artistId: 'zb1', title: '2026 Zerobaseone World Tour: Here & Now Encore', era: 'Tour', releaseDate: '2026-03-01', versions: ['Standard Ver.'] },
+  // Merch, Collab's and Others subcategories
+  { id: 'mc-dicon-beach-boy', artistId: 'zb1', title: 'Dicon: The Beach Boy', era: 'Merch', releaseDate: '2023-09-01', versions: ['Standard Ver.'] },
+  { id: 'mc-moving-seoul', artistId: 'zb1', title: 'The Moving Seoul: Pop-Up Store', era: 'Pop-Up', releaseDate: '2023-10-01', versions: ['Standard Ver.'] },
+  { id: 'mc-sg-2024', artistId: 'zb1', title: '2024 Seasons Greetings', era: 'Seasons Greetings', releaseDate: '2023-12-01', versions: ['Standard Ver.'] },
+  { id: 'mc-shibuya109', artistId: 'zb1', title: 'Shibuya109 Summer: Pop-Up Store', era: 'Pop-Up', releaseDate: '2024-07-01', versions: ['Standard Ver.'] },
+  { id: 'mc-line-friends', artistId: 'zb1', title: 'Line Friends: Pop-Up Store', era: 'Pop-Up', releaseDate: '2024-08-01', versions: ['Standard Ver.'] },
+  { id: 'mc-sg-2025', artistId: 'zb1', title: '2025 Seasons Greetings', era: 'Seasons Greetings', releaseDate: '2024-12-01', versions: ['Standard Ver.'] },
+  { id: 'mc-blue-paradise-popup', artistId: 'zb1', title: 'Blue Paradise: Pop-Up Store', era: 'Pop-Up', releaseDate: '2025-03-01', versions: ['Standard Ver.'] },
+  { id: 'mc-our-blue-bakery', artistId: 'zb1', title: 'Our Blue Bakery: Pop-Up Store', era: 'Pop-Up', releaseDate: '2025-04-01', versions: ['Standard Ver.'] },
+  { id: 'mc-sg-2026', artistId: 'zb1', title: '2026 Seasons Greetings', era: 'Seasons Greetings', releaseDate: '2025-12-01', versions: ['Standard Ver.'] },
+  { id: 'mc-nsn-merch', artistId: 'zb1', title: 'Never Say Never Merch', era: 'Merch', releaseDate: '2025-06-15', versions: ['Standard Ver.'] },
+  { id: 'mc-kcon', artistId: 'zb1', title: 'Kcon', era: 'Event', releaseDate: '2024-05-01', versions: ['Standard Ver.'] },
+  { id: 'mc-ascend-merch', artistId: 'zb1', title: 'Ascend Merch', era: 'Merch', releaseDate: '2026-04-15', versions: ['Standard Ver.'] },
+  { id: 'mc-sg-2027', artistId: 'zb1', title: '2027 Seasons Greetings', era: 'Seasons Greetings', releaseDate: '2026-12-01', versions: ['Standard Ver.'] },
+  { id: 'mc-superstar-wakeone', artistId: 'zb1', title: 'Superstar Wakeone', era: 'Game', releaseDate: '2025-01-01', versions: ['Standard Ver.'] },
+  { id: 'mc-official-merch', artistId: 'zb1', title: 'Official Merch', era: 'Merch', releaseDate: '2025-02-01', versions: ['Standard Ver.'] },
+  { id: 'mc-magazines', artistId: 'zb1', title: 'Magazines', era: 'Magazine', releaseDate: '2024-01-01', versions: ['Standard Ver.'] },
+  { id: 'mc-collaborations', artistId: 'zb1', title: 'Collaborations', era: 'Collab', releaseDate: '2024-06-01', versions: ['Standard Ver.'] }
 ];
 
 const BROADCAST_SPECIAL_ALBUM_IDS = [
@@ -150,6 +168,26 @@ const FANCON_TOUR_ALBUM_IDS = [
   'tour-2025-here-now',
   'tour-2025-here-now-jp',
   'tour-2026-here-now-encore'
+];
+
+const MERCH_COLLABS_ALBUM_IDS = [
+  'mc-dicon-beach-boy',
+  'mc-moving-seoul',
+  'mc-sg-2024',
+  'mc-shibuya109',
+  'mc-line-friends',
+  'mc-sg-2025',
+  'mc-blue-paradise-popup',
+  'mc-our-blue-bakery',
+  'mc-sg-2026',
+  'mc-nsn-merch',
+  'mc-kcon',
+  'mc-ascend-merch',
+  'mc-sg-2027',
+  'mc-superstar-wakeone',
+  'mc-official-merch',
+  'mc-magazines',
+  'mc-collaborations'
 ];
 
 const INITIAL_PHOTOCARDS = [
@@ -2223,6 +2261,840 @@ const INITIAL_PHOTOCARDS = [
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'ENCORE • 3', ['#F1F5F9', '#FFFFFF', '#334155']),
     backImage: createCardArt('Kim Jiwoong', 'ENCORE', ['#F1F5F9', '#FFFFFF', '#334155'], true)
+  },
+  // Merch, Collab's and Others (3 cards per subcategory)
+  // Dicon: The Beach Boy
+  {
+    id: 'pc-mc-dicon-1',
+    name: 'Dicon Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-dicon-beach-boy',
+    era: 'Dicon: The Beach Boy',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Dicon: The Beach Boy',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'DICON • 1', ['#BAE6FD', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'THE BEACH BOY', ['#BAE6FD', '#F0F9FF', '#0369A1'], true)
+  },
+  {
+    id: 'pc-mc-dicon-2',
+    name: 'Dicon Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-dicon-beach-boy',
+    era: 'Dicon: The Beach Boy',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Dicon: The Beach Boy',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'DICON • 2', ['#FEF3C7', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'THE BEACH BOY', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-mc-dicon-3',
+    name: 'Dicon Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-dicon-beach-boy',
+    era: 'Dicon: The Beach Boy',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Dicon: The Beach Boy',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'DICON • 3', ['#E0F2FE', '#F8FAFC', '#0C4A6E']),
+    backImage: createCardArt('Kim Jiwoong', 'THE BEACH BOY', ['#E0F2FE', '#F8FAFC', '#0C4A6E'], true)
+  },
+  // The Moving Seoul: Pop-Up Store
+  {
+    id: 'pc-mc-ms-1',
+    name: 'The Moving Seoul Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-moving-seoul',
+    era: 'The Moving Seoul: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'The Moving Seoul',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MOVING SEOUL • 1', ['#E2E8F0', '#F8FAFC', '#334155']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#E2E8F0', '#F8FAFC', '#334155'], true)
+  },
+  {
+    id: 'pc-mc-ms-2',
+    name: 'The Moving Seoul Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-moving-seoul',
+    era: 'The Moving Seoul: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'The Moving Seoul',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MOVING SEOUL • 2', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-mc-ms-3',
+    name: 'The Moving Seoul Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-moving-seoul',
+    era: 'The Moving Seoul: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'The Moving Seoul',
+    year: 2023,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MOVING SEOUL • 3', ['#F1F5F9', '#FFFFFF', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#F1F5F9', '#FFFFFF', '#1E293B'], true)
+  },
+  // 2024 Seasons Greetings
+  {
+    id: 'pc-mc-sg24-1',
+    name: '2024 SG Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2024',
+    era: '2024 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2024 Seasons Greetings',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2024 SG • 1', ['#FCE7F3', '#FFF1F2', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#FCE7F3', '#FFF1F2', '#9D174D'], true)
+  },
+  {
+    id: 'pc-mc-sg24-2',
+    name: '2024 SG Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2024',
+    era: '2024 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2024 Seasons Greetings',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2024 SG • 2', ['#FBCFE8', '#FDF2F8', '#831843']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#FBCFE8', '#FDF2F8', '#831843'], true)
+  },
+  {
+    id: 'pc-mc-sg24-3',
+    name: '2024 SG Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2024',
+    era: '2024 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2024 Seasons Greetings',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2024 SG • 3', ['#FFE4E6', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#FFE4E6', '#FFF1F2', '#9F1239'], true)
+  },
+  // Shibuya109 Summer: Pop-Up Store
+  {
+    id: 'pc-mc-s109-1',
+    name: 'Shibuya109 Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-shibuya109',
+    era: 'Shibuya109 Summer: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Shibuya109 Summer',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'SHIBUYA109 • 1', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-mc-s109-2',
+    name: 'Shibuya109 Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-shibuya109',
+    era: 'Shibuya109 Summer: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Shibuya109 Summer',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'SHIBUYA109 • 2', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  {
+    id: 'pc-mc-s109-3',
+    name: 'Shibuya109 Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-shibuya109',
+    era: 'Shibuya109 Summer: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Shibuya109 Summer',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'SHIBUYA109 • 3', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  // Line Friends: Pop-Up Store
+  {
+    id: 'pc-mc-lf-1',
+    name: 'Line Friends Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-line-friends',
+    era: 'Line Friends: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Line Friends',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'LINE FRIENDS • 1', ['#BBF7D0', '#F0FDF4', '#166534']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#BBF7D0', '#F0FDF4', '#166534'], true)
+  },
+  {
+    id: 'pc-mc-lf-2',
+    name: 'Line Friends Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-line-friends',
+    era: 'Line Friends: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Line Friends',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'LINE FRIENDS • 2', ['#A7F3D0', '#ECFDF5', '#065F46']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
+  },
+  {
+    id: 'pc-mc-lf-3',
+    name: 'Line Friends Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-line-friends',
+    era: 'Line Friends: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Line Friends',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'LINE FRIENDS • 3', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  // 2025 Seasons Greetings
+  {
+    id: 'pc-mc-sg25-1',
+    name: '2025 SG Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2025',
+    era: '2025 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2025 Seasons Greetings',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2025 SG • 1', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-mc-sg25-2',
+    name: '2025 SG Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2025',
+    era: '2025 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2025 Seasons Greetings',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2025 SG • 2', ['#C7D2FE', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#C7D2FE', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-mc-sg25-3',
+    name: '2025 SG Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2025',
+    era: '2025 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2025 Seasons Greetings',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2025 SG • 3', ['#E0E7FF', '#EEF2FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#E0E7FF', '#EEF2FF', '#1E3A8A'], true)
+  },
+  // Blue Paradise: Pop-Up Store
+  {
+    id: 'pc-mc-bp-1',
+    name: 'Blue Paradise Pop-Up Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-blue-paradise-popup',
+    era: 'Blue Paradise: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Blue Paradise Pop-Up',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BP POP-UP • 1', ['#BFDBFE', '#EFF6FF', '#1D4ED8']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], true)
+  },
+  {
+    id: 'pc-mc-bp-2',
+    name: 'Blue Paradise Pop-Up Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-blue-paradise-popup',
+    era: 'Blue Paradise: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Blue Paradise Pop-Up',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BP POP-UP • 2', ['#BAE6FD', '#F0F9FF', '#075985']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#BAE6FD', '#F0F9FF', '#075985'], true)
+  },
+  {
+    id: 'pc-mc-bp-3',
+    name: 'Blue Paradise Pop-Up Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-blue-paradise-popup',
+    era: 'Blue Paradise: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Blue Paradise Pop-Up',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BP POP-UP • 3', ['#DBEAFE', '#EFF6FF', '#1E40AF']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#DBEAFE', '#EFF6FF', '#1E40AF'], true)
+  },
+  // Our Blue Bakery: Pop-Up Store
+  {
+    id: 'pc-mc-obb-1',
+    name: 'Our Blue Bakery Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-our-blue-bakery',
+    era: 'Our Blue Bakery: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Our Blue Bakery',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BLUE BAKERY • 1', ['#E0F2FE', '#F0F9FF', '#0369A1']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#E0F2FE', '#F0F9FF', '#0369A1'], true)
+  },
+  {
+    id: 'pc-mc-obb-2',
+    name: 'Our Blue Bakery Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-our-blue-bakery',
+    era: 'Our Blue Bakery: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Our Blue Bakery',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BLUE BAKERY • 2', ['#FEF3C7', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-mc-obb-3',
+    name: 'Our Blue Bakery Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-our-blue-bakery',
+    era: 'Our Blue Bakery: Pop-Up Store',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Pop-Up',
+    store: 'Our Blue Bakery',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'BLUE BAKERY • 3', ['#BFDBFE', '#EFF6FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#BFDBFE', '#EFF6FF', '#1E3A8A'], true)
+  },
+  // 2026 Seasons Greetings
+  {
+    id: 'pc-mc-sg26-1',
+    name: '2026 SG Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2026',
+    era: '2026 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2026 Seasons Greetings',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2026 SG • 1', ['#F1F5F9', '#FFFFFF', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#F1F5F9', '#FFFFFF', '#0F172A'], true)
+  },
+  {
+    id: 'pc-mc-sg26-2',
+    name: '2026 SG Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2026',
+    era: '2026 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2026 Seasons Greetings',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2026 SG • 2', ['#E2E8F0', '#F8FAFC', '#334155']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#E2E8F0', '#F8FAFC', '#334155'], true)
+  },
+  {
+    id: 'pc-mc-sg26-3',
+    name: '2026 SG Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2026',
+    era: '2026 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2026 Seasons Greetings',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2026 SG • 3', ['#CBD5E1', '#F8FAFC', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#CBD5E1', '#F8FAFC', '#1E293B'], true)
+  },
+  // Never Say Never Merch
+  {
+    id: 'pc-mc-nsn-1',
+    name: 'NSN Merch Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-nsn-merch',
+    era: 'Never Say Never Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Never Say Never Merch',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NSN MERCH • 1', ['#FECDD3', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'MERCH', ['#FECDD3', '#FFF1F2', '#9F1239'], true)
+  },
+  {
+    id: 'pc-mc-nsn-2',
+    name: 'NSN Merch Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-nsn-merch',
+    era: 'Never Say Never Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Never Say Never Merch',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NSN MERCH • 2', ['#FFE4E6', '#FFF1F2', '#BE123C']),
+    backImage: createCardArt('Kim Jiwoong', 'MERCH', ['#FFE4E6', '#FFF1F2', '#BE123C'], true)
+  },
+  {
+    id: 'pc-mc-nsn-3',
+    name: 'NSN Merch Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-nsn-merch',
+    era: 'Never Say Never Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Never Say Never Merch',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'NSN MERCH • 3', ['#FECACA', '#FEF2F2', '#991B1B']),
+    backImage: createCardArt('Kim Jiwoong', 'MERCH', ['#FECACA', '#FEF2F2', '#991B1B'], true)
+  },
+  // Kcon
+  {
+    id: 'pc-mc-kcon-1',
+    name: 'Kcon Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-kcon',
+    era: 'Kcon',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Event',
+    store: 'Kcon',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KCON • 1', ['#FDE68A', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'KCON', ['#FDE68A', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-mc-kcon-2',
+    name: 'Kcon Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-kcon',
+    era: 'Kcon',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Event',
+    store: 'Kcon',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KCON • 2', ['#FEF08A', '#FEFCE8', '#854D0E']),
+    backImage: createCardArt('Kim Jiwoong', 'KCON', ['#FEF08A', '#FEFCE8', '#854D0E'], true)
+  },
+  {
+    id: 'pc-mc-kcon-3',
+    name: 'Kcon Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-kcon',
+    era: 'Kcon',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Event',
+    store: 'Kcon',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'KCON • 3', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'KCON', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  // Ascend Merch
+  {
+    id: 'pc-mc-asc-1',
+    name: 'Ascend Merch Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-ascend-merch',
+    era: 'Ascend Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Ascend Merch',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ASCEND MERCH • 1', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
+    backImage: createCardArt('Kim Jiwoong', 'MERCH', ['#DDD6FE', '#F5F3FF', '#5B21B6'], true)
+  },
+  {
+    id: 'pc-mc-asc-2',
+    name: 'Ascend Merch Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-ascend-merch',
+    era: 'Ascend Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Ascend Merch',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ASCEND MERCH • 2', ['#C7D2FE', '#EEF2FF', '#3730A3']),
+    backImage: createCardArt('Kim Jiwoong', 'MERCH', ['#C7D2FE', '#EEF2FF', '#3730A3'], true)
+  },
+  {
+    id: 'pc-mc-asc-3',
+    name: 'Ascend Merch Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-ascend-merch',
+    era: 'Ascend Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Ascend Merch',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'ASCEND MERCH • 3', ['#E0E7FF', '#EEF2FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'MERCH', ['#E0E7FF', '#EEF2FF', '#1E3A8A'], true)
+  },
+  // 2027 Seasons Greetings
+  {
+    id: 'pc-mc-sg27-1',
+    name: '2027 SG Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2027',
+    era: '2027 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2027 Seasons Greetings',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2027 SG • 1', ['#99F6E4', '#F0FDFA', '#115E59']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#99F6E4', '#F0FDFA', '#115E59'], true)
+  },
+  {
+    id: 'pc-mc-sg27-2',
+    name: '2027 SG Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2027',
+    era: '2027 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2027 Seasons Greetings',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2027 SG • 2', ['#A7F3D0', '#ECFDF5', '#065F46']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
+  },
+  {
+    id: 'pc-mc-sg27-3',
+    name: '2027 SG Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-sg-2027',
+    era: '2027 Seasons Greetings',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Seasons Greetings',
+    store: '2027 Seasons Greetings',
+    year: 2026,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', '2027 SG • 3', ['#BBF7D0', '#F0FDF4', '#166534']),
+    backImage: createCardArt('Kim Jiwoong', 'SEASONS GREETINGS', ['#BBF7D0', '#F0FDF4', '#166534'], true)
+  },
+  // Superstar Wakeone
+  {
+    id: 'pc-mc-sswo-1',
+    name: 'Superstar Wakeone Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-superstar-wakeone',
+    era: 'Superstar Wakeone',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Game',
+    store: 'Superstar Wakeone',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'SSWO • 1', ['#FBCFE8', '#FDF2F8', '#9D174D']),
+    backImage: createCardArt('Kim Jiwoong', 'SUPERSTAR', ['#FBCFE8', '#FDF2F8', '#9D174D'], true)
+  },
+  {
+    id: 'pc-mc-sswo-2',
+    name: 'Superstar Wakeone Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-superstar-wakeone',
+    era: 'Superstar Wakeone',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Game',
+    store: 'Superstar Wakeone',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'SSWO • 2', ['#FCE7F3', '#FFF1F2', '#BE185D']),
+    backImage: createCardArt('Kim Jiwoong', 'SUPERSTAR', ['#FCE7F3', '#FFF1F2', '#BE185D'], true)
+  },
+  {
+    id: 'pc-mc-sswo-3',
+    name: 'Superstar Wakeone Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-superstar-wakeone',
+    era: 'Superstar Wakeone',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Game',
+    store: 'Superstar Wakeone',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'SSWO • 3', ['#FFE4E6', '#FFF1F2', '#9F1239']),
+    backImage: createCardArt('Kim Jiwoong', 'SUPERSTAR', ['#FFE4E6', '#FFF1F2', '#9F1239'], true)
+  },
+  // Official Merch
+  {
+    id: 'pc-mc-om-1',
+    name: 'Official Merch Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-official-merch',
+    era: 'Official Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Official Merch',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'OFFICIAL • 1', ['#E5E7EB', '#F9FAFB', '#374151']),
+    backImage: createCardArt('Kim Jiwoong', 'OFFICIAL MERCH', ['#E5E7EB', '#F9FAFB', '#374151'], true)
+  },
+  {
+    id: 'pc-mc-om-2',
+    name: 'Official Merch Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-official-merch',
+    era: 'Official Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Official Merch',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'OFFICIAL • 2', ['#CBD5E1', '#F8FAFC', '#0F172A']),
+    backImage: createCardArt('Kim Jiwoong', 'OFFICIAL MERCH', ['#CBD5E1', '#F8FAFC', '#0F172A'], true)
+  },
+  {
+    id: 'pc-mc-om-3',
+    name: 'Official Merch Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-official-merch',
+    era: 'Official Merch',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Merch',
+    store: 'Official Merch',
+    year: 2025,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'OFFICIAL • 3', ['#F1F5F9', '#FFFFFF', '#1E293B']),
+    backImage: createCardArt('Kim Jiwoong', 'OFFICIAL MERCH', ['#F1F5F9', '#FFFFFF', '#1E293B'], true)
+  },
+  // Magazines
+  {
+    id: 'pc-mc-mag-1',
+    name: 'Magazine Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-magazines',
+    era: 'Magazines',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Magazine',
+    store: 'Magazines',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MAGAZINE • 1', ['#FEF3C7', '#FFFBEB', '#92400E']),
+    backImage: createCardArt('Kim Jiwoong', 'MAGAZINE', ['#FEF3C7', '#FFFBEB', '#92400E'], true)
+  },
+  {
+    id: 'pc-mc-mag-2',
+    name: 'Magazine Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-magazines',
+    era: 'Magazines',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Magazine',
+    store: 'Magazines',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MAGAZINE • 2', ['#FDE68A', '#FFFBEB', '#78350F']),
+    backImage: createCardArt('Kim Jiwoong', 'MAGAZINE', ['#FDE68A', '#FFFBEB', '#78350F'], true)
+  },
+  {
+    id: 'pc-mc-mag-3',
+    name: 'Magazine Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-magazines',
+    era: 'Magazines',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Magazine',
+    store: 'Magazines',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'MAGAZINE • 3', ['#FED7AA', '#FFF7ED', '#9A3412']),
+    backImage: createCardArt('Kim Jiwoong', 'MAGAZINE', ['#FED7AA', '#FFF7ED', '#9A3412'], true)
+  },
+  // Collaborations
+  {
+    id: 'pc-mc-col-1',
+    name: 'Collaboration Card 1',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-collaborations',
+    era: 'Collaborations',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Collab',
+    store: 'Collaborations',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'COLLAB • 1', ['#DBEAFE', '#EFF6FF', '#1D4ED8']),
+    backImage: createCardArt('Kim Jiwoong', 'COLLABORATION', ['#DBEAFE', '#EFF6FF', '#1D4ED8'], true)
+  },
+  {
+    id: 'pc-mc-col-2',
+    name: 'Collaboration Card 2',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-collaborations',
+    era: 'Collaborations',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Collab',
+    store: 'Collaborations',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'COLLAB • 2', ['#BFDBFE', '#EFF6FF', '#1E3A8A']),
+    backImage: createCardArt('Kim Jiwoong', 'COLLABORATION', ['#BFDBFE', '#EFF6FF', '#1E3A8A'], true)
+  },
+  {
+    id: 'pc-mc-col-3',
+    name: 'Collaboration Card 3',
+    artistId: 'zb1',
+    memberId: 'jiwoong',
+    albumId: 'mc-collaborations',
+    era: 'Collaborations',
+    version: 'Standard Ver.',
+    categoryId: 'merch-collabs',
+    subcategory: 'Collab',
+    store: 'Collaborations',
+    year: 2024,
+    notes: '',
+    frontImage: createCardArt('Kim Jiwoong', 'COLLAB • 3', ['#BAE6FD', '#F0F9FF', '#075985']),
+    backImage: createCardArt('Kim Jiwoong', 'COLLABORATION', ['#BAE6FD', '#F0F9FF', '#075985'], true)
   }
 ];
 
@@ -2400,6 +3272,83 @@ export default function App() {
     }
   };
 
+  // Load catalog (photocards, albums, categories) saved in Supabase
+  useEffect(() => {
+    const fetchCatalogFromCloud = async () => {
+      try {
+        const [pcRes, albRes, catRes] = await Promise.all([
+          fetch(`${SUPABASE_URL}/rest/v1/photocards?select=*`, { headers: sbHeaders() }),
+          fetch(`${SUPABASE_URL}/rest/v1/albums?select=*`, { headers: sbHeaders() }),
+          fetch(`${SUPABASE_URL}/rest/v1/categories?select=*`, { headers: sbHeaders() })
+        ]);
+
+        if (catRes.ok) {
+          const rows = await catRes.json();
+          if (Array.isArray(rows) && rows.length > 0) {
+            setCategories((prev) => {
+              const existingIds = new Set(prev.map((c) => c.id));
+              const extra = rows.filter((r) => !existingIds.has(r.id));
+              return [...prev, ...extra];
+            });
+          }
+        }
+
+        if (albRes.ok) {
+          const rows = await albRes.json();
+          if (Array.isArray(rows) && rows.length > 0) {
+            setAlbums((prev) => {
+              const existingIds = new Set(prev.map((a) => a.id));
+              const extra = rows
+                .filter((r) => !existingIds.has(r.id))
+                .map((r) => ({
+                  id: r.id,
+                  artistId: r.artist_id || 'zb1',
+                  title: r.title,
+                  era: r.era || 'Release',
+                  releaseDate: r.release_date || '2026-12-01',
+                  versions: r.versions || ['Standard Ver.']
+                }));
+              return [...extra, ...prev];
+            });
+          }
+        }
+
+        if (pcRes.ok) {
+          const rows = await pcRes.json();
+          if (Array.isArray(rows) && rows.length > 0) {
+            setPhotocards((prev) => {
+              const existingIds = new Set(prev.map((c) => c.id));
+              const extra = rows
+                .filter((r) => !existingIds.has(r.id))
+                .map((r) => ({
+                  id: r.id,
+                  name: r.name,
+                  artistId: r.artist_id || 'zb1',
+                  memberId: r.member_id || 'jiwoong',
+                  albumId: r.album_id,
+                  era: r.era || '',
+                  version: r.version || 'Photobook',
+                  categoryId: r.category_id,
+                  subcategory: r.subcategory || 'Selfie',
+                  store: r.store || 'Album Inclusion',
+                  year: r.year || new Date().getFullYear(),
+                  notes: r.notes || '',
+                  merch: r.merch || '',
+                  region: r.region || '',
+                  frontImage: r.front_image,
+                  backImage: r.back_image
+                }));
+              return [...extra, ...prev];
+            });
+          }
+        }
+      } catch (err) {
+        console.error('Error loading catalog from Supabase:', err);
+      }
+    };
+    fetchCatalogFromCloud();
+  }, []);
+
   const SOLO_CATEGORIES = [
     { id: 'solo-albums', name: 'Albums', icon: 'albums' },
     { id: 'solo-pobs', name: 'Store Benefits and Lucky Draws', icon: 'pobs' },
@@ -2537,42 +3486,43 @@ export default function App() {
         body: JSON.stringify({
           email: cleanEmail,
           password: authPassword,
-          data: authMode === 'signup' ? { name: authName.trim() || cleanEmail.split('@')[0] } : undefined
+          ...(authMode === 'signup' ? { data: { name: authName.trim() || cleanEmail.split('@')[0] } } : {})
         })
       });
 
       const data = await res.json();
       if (!res.ok) {
-        setAuthError(data.error_description || data.msg || 'Authentication failed.');
+        setAuthError(data.error_description || data.msg || data.message || 'Authentication failed.');
         return;
       }
 
       if (authMode === 'signup' && !data.access_token) {
-        setAuthError('Account created! Please check your email to confirm, then log in.');
         setAuthMode('login');
+        setAuthError('');
+        showToast('Account created! Please check your email or log in.');
         return;
       }
 
-      const sessionObj = {
-        id: data.user.id,
-        email: data.user.email,
-        name: data.user.user_metadata?.name || data.user.email.split('@')[0],
+      const session = {
+        id: data.user?.id || '',
+        email: data.user?.email || cleanEmail,
+        name: data.user?.user_metadata?.name || authName.trim() || cleanEmail.split('@')[0],
         isAdmin: false,
         token: data.access_token
       };
 
-      setCurrentUser(sessionObj);
+      setCurrentUser(session);
       setRole('USER');
-      localStorage.setItem('kjt_session', JSON.stringify(sessionObj));
-      await fetchUserCollection(sessionObj.id, sessionObj.token);
-
+      localStorage.setItem('kjt_session', JSON.stringify(session));
+      fetchUserCollection(session.id, session.token);
       setShowAuthModal(false);
       setAuthName('');
       setAuthEmail('');
       setAuthPassword('');
       setAuthError('');
-      showToast(authMode === 'signup' ? 'Account created! Your collection is synced.' : 'Logged in! Collection loaded.');
+      showToast(`Welcome, ${session.name}!`);
     } catch (err) {
+      console.error('Auth error:', err);
       setAuthError('Network error. Please try again.');
     }
   };
@@ -2583,14 +3533,14 @@ export default function App() {
     setUserStatuses({});
     localStorage.removeItem('kjt_session');
     if (activePage === 'admin') setActivePage('home');
-    showToast('You have been logged out.');
+    showToast('Logged out');
   };
 
   const handleImageUpload = (e, side) => {
     const file = e.target.files?.[0];
     if (!file) return;
     const reader = new FileReader();
-    reader.onload = () => {
+    reader.onloadend = () => {
       setNewCard((prev) => ({
         ...prev,
         [side === 'front' ? 'frontPreview' : 'backPreview']: reader.result
@@ -2599,7 +3549,7 @@ export default function App() {
     reader.readAsDataURL(file);
   };
 
-  const handlePublishCard = (e) => {
+  const handlePublishCard = async (e) => {
     e.preventDefault();
     if (!newCard.name.trim()) return;
     const album = getAlbum(newCard.albumId);
@@ -2625,6 +3575,35 @@ export default function App() {
         newCard.backPreview ||
         createCardArt('Kim Jiwoong', album?.title?.toUpperCase() || 'NEW CARD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], true)
     };
+
+    // Save to Supabase so it persists across reloads and future deploys
+    try {
+      await fetch(`${SUPABASE_URL}/rest/v1/photocards`, {
+        method: 'POST',
+        headers: { ...sbHeaders(currentUser?.token), Prefer: 'return=minimal' },
+        body: JSON.stringify({
+          id: created.id,
+          name: created.name,
+          artist_id: created.artistId,
+          member_id: created.memberId,
+          album_id: created.albumId,
+          era: created.era,
+          version: created.version,
+          category_id: created.categoryId,
+          subcategory: created.subcategory,
+          store: created.store,
+          year: created.year,
+          notes: created.notes,
+          merch: created.merch,
+          region: created.region,
+          front_image: created.frontImage,
+          back_image: created.backImage
+        })
+      });
+    } catch (err) {
+      console.error('Error saving photocard to Supabase:', err);
+    }
+
     setPhotocards((prev) => [created, ...prev]);
     setNewCard({
       ...newCard,
@@ -2636,40 +3615,76 @@ export default function App() {
       frontPreview: null,
       backPreview: null
     });
-    showToast('Photocard published to catalog');
+    showToast('Photocard saved to Supabase!');
   };
 
-  const handleAddCategory = (e) => {
+  const handleAddCategory = async (e) => {
     e.preventDefault();
     if (!newCatName.trim()) return;
     const id = newCatName.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    setCategories((prev) => [...prev, { id, name: newCatName.trim(), description: newCatDesc.trim() }]);
+    const created = { id, name: newCatName.trim(), description: newCatDesc.trim() };
+
+    try {
+      await fetch(`${SUPABASE_URL}/rest/v1/categories`, {
+        method: 'POST',
+        headers: { ...sbHeaders(currentUser?.token), Prefer: 'return=minimal' },
+        body: JSON.stringify(created)
+      });
+    } catch (err) {
+      console.error('Error saving category to Supabase:', err);
+    }
+
+    setCategories((prev) => [...prev, created]);
     setNewCatName('');
     setNewCatDesc('');
-    showToast('Category created');
+    showToast('Category saved to Supabase!');
   };
 
-  const handleAddAlbum = (e) => {
+  const handleAddAlbum = async (e) => {
     e.preventDefault();
     if (!newAlbumTitle.trim()) return;
     const id = newAlbumTitle.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    setAlbums((prev) => [
-      {
-        id,
-        artistId: 'zb1',
-        title: newAlbumTitle.trim(),
-        era: newAlbumEra || 'Release',
-        releaseDate: '2026-12-01',
-        versions: ['Standard Ver.']
-      },
-      ...prev
-    ]);
+    const created = {
+      id,
+      artistId: 'zb1',
+      title: newAlbumTitle.trim(),
+      era: newAlbumEra || 'Release',
+      releaseDate: '2026-12-01',
+      versions: ['Standard Ver.']
+    };
+
+    try {
+      await fetch(`${SUPABASE_URL}/rest/v1/albums`, {
+        method: 'POST',
+        headers: { ...sbHeaders(currentUser?.token), Prefer: 'return=minimal' },
+        body: JSON.stringify({
+          id: created.id,
+          artist_id: created.artistId,
+          title: created.title,
+          era: created.era,
+          release_date: created.releaseDate,
+          versions: created.versions
+        })
+      });
+    } catch (err) {
+      console.error('Error saving album to Supabase:', err);
+    }
+
+    setAlbums((prev) => [created, ...prev]);
     setNewAlbumTitle('');
     setNewAlbumEra('');
-    showToast('Album created');
+    showToast('Album saved to Supabase!');
   };
 
-  const handleDeleteCard = (id) => {
+  const handleDeleteCard = async (id) => {
+    try {
+      await fetch(`${SUPABASE_URL}/rest/v1/photocards?id=eq.${id}`, {
+        method: 'DELETE',
+        headers: sbHeaders(currentUser?.token)
+      });
+    } catch (err) {
+      console.error('Error deleting photocard from Supabase:', err);
+    }
     setPhotocards((prev) => prev.filter((c) => c.id !== id));
     showToast('Photocard deleted');
   };
@@ -3416,9 +4431,11 @@ export default function App() {
                         if (activePage !== 'special' && album.id === 'special') return null;
                         if (activePage === 'fancon-tour' && !FANCON_TOUR_ALBUM_IDS.includes(album.id)) return null;
                         if (activePage !== 'fancon-tour' && FANCON_TOUR_ALBUM_IDS.includes(album.id)) return null;
+                        if (activePage === 'merch-collabs' && !MERCH_COLLABS_ALBUM_IDS.includes(album.id)) return null;
+                        if (activePage !== 'merch-collabs' && MERCH_COLLABS_ALBUM_IDS.includes(album.id)) return null;
                         if (selectedAlbumId !== 'ALL' && selectedAlbumId !== album.id) return null;
                         const groupCards = filteredCards.filter((c) => c.albumId === album.id);
-                        const alwaysShowAllEras = activePage === 'albums' || activePage === 'pobs' || activePage === 'special' || activePage === 'fancon-tour';
+                        const alwaysShowAllEras = activePage === 'albums' || activePage === 'pobs' || activePage === 'special' || activePage === 'fancon-tour' || activePage === 'merch-collabs';
                         if (groupCards.length === 0 && !alwaysShowAllEras) return null;
                         const isCollapsed = !!collapsedAlbums[album.id];
                         return (
