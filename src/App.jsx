@@ -1931,6 +1931,7 @@ const INITIAL_PHOTOCARDS = [
     categoryId: 'fancon-tour',
     subcategory: 'Tour',
     store: 'TIMELESS WORLD',
+    merch: 'Umbrella',
     year: 2024,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', 'TIMELESS • 1', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
@@ -2369,10 +2370,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2024',
     era: '2024 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2024 Seasons Greetings',
+    store: 'Apple Music',
     year: 2024,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2024 SG • 1', ['#FCE7F3', '#FFF1F2', '#9D174D']),
@@ -2385,10 +2386,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2024',
     era: '2024 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2024 Seasons Greetings',
+    store: 'Apple Music',
     year: 2024,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2024 SG • 2', ['#FBCFE8', '#FDF2F8', '#831843']),
@@ -2401,10 +2402,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2024',
     era: '2024 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2024 Seasons Greetings',
+    store: 'Apple Music',
     year: 2024,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2024 SG • 3', ['#FFE4E6', '#FFF1F2', '#9F1239']),
@@ -2472,7 +2473,7 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Pop-Up',
     store: 'Line Friends',
     year: 2024,
-    notes: '',
+    notes: 'Trading Card',
     frontImage: createCardArt('Kim Jiwoong', 'LINE FRIENDS • 1', ['#BBF7D0', '#F0FDF4', '#166534']),
     backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#BBF7D0', '#F0FDF4', '#166534'], true)
   },
@@ -2488,7 +2489,7 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Pop-Up',
     store: 'Line Friends',
     year: 2024,
-    notes: '',
+    notes: 'Trading Card',
     frontImage: createCardArt('Kim Jiwoong', 'LINE FRIENDS • 2', ['#A7F3D0', '#ECFDF5', '#065F46']),
     backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#A7F3D0', '#ECFDF5', '#065F46'], true)
   },
@@ -2504,7 +2505,7 @@ const INITIAL_PHOTOCARDS = [
     subcategory: 'Pop-Up',
     store: 'Line Friends',
     year: 2024,
-    notes: '',
+    notes: 'Trading Card',
     frontImage: createCardArt('Kim Jiwoong', 'LINE FRIENDS • 3', ['#99F6E4', '#F0FDFA', '#115E59']),
     backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#99F6E4', '#F0FDFA', '#115E59'], true)
   },
@@ -2516,10 +2517,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2025',
     era: '2025 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2025 Seasons Greetings',
+    store: 'Apple Music',
     year: 2025,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2025 SG • 1', ['#DDD6FE', '#F5F3FF', '#5B21B6']),
@@ -2532,10 +2533,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2025',
     era: '2025 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2025 Seasons Greetings',
+    store: 'Apple Music',
     year: 2025,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2025 SG • 2', ['#C7D2FE', '#EEF2FF', '#3730A3']),
@@ -2548,10 +2549,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2025',
     era: '2025 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2025 Seasons Greetings',
+    store: 'Apple Music',
     year: 2025,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2025 SG • 3', ['#E0E7FF', '#EEF2FF', '#1E3A8A']),
@@ -2565,12 +2566,12 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-blue-paradise-popup',
     era: 'Blue Paradise: Pop-Up Store',
-    version: 'Standard Ver.',
+    version: 'First Week',
     categoryId: 'merch-collabs',
     subcategory: 'Pop-Up',
     store: 'Blue Paradise Pop-Up',
     year: 2025,
-    notes: '',
+    notes: 'Trading Card',
     frontImage: createCardArt('Kim Jiwoong', 'BP POP-UP • 1', ['#BFDBFE', '#EFF6FF', '#1D4ED8']),
     backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], true)
   },
@@ -2581,12 +2582,12 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-blue-paradise-popup',
     era: 'Blue Paradise: Pop-Up Store',
-    version: 'Standard Ver.',
+    version: 'First Week',
     categoryId: 'merch-collabs',
     subcategory: 'Pop-Up',
     store: 'Blue Paradise Pop-Up',
     year: 2025,
-    notes: '',
+    notes: 'Trading Card',
     frontImage: createCardArt('Kim Jiwoong', 'BP POP-UP • 2', ['#BAE6FD', '#F0F9FF', '#075985']),
     backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#BAE6FD', '#F0F9FF', '#075985'], true)
   },
@@ -2597,12 +2598,12 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-blue-paradise-popup',
     era: 'Blue Paradise: Pop-Up Store',
-    version: 'Standard Ver.',
+    version: 'First Week',
     categoryId: 'merch-collabs',
     subcategory: 'Pop-Up',
     store: 'Blue Paradise Pop-Up',
     year: 2025,
-    notes: '',
+    notes: 'Trading Card',
     frontImage: createCardArt('Kim Jiwoong', 'BP POP-UP • 3', ['#DBEAFE', '#EFF6FF', '#1E40AF']),
     backImage: createCardArt('Kim Jiwoong', 'POP-UP STORE', ['#DBEAFE', '#EFF6FF', '#1E40AF'], true)
   },
@@ -2663,10 +2664,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2026',
     era: '2026 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2026 Seasons Greetings',
+    store: 'Apple Music',
     year: 2026,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2026 SG • 1', ['#F1F5F9', '#FFFFFF', '#0F172A']),
@@ -2679,10 +2680,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2026',
     era: '2026 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2026 Seasons Greetings',
+    store: 'Apple Music',
     year: 2026,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2026 SG • 2', ['#E2E8F0', '#F8FAFC', '#334155']),
@@ -2695,10 +2696,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2026',
     era: '2026 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2026 Seasons Greetings',
+    store: 'Apple Music',
     year: 2026,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2026 SG • 3', ['#CBD5E1', '#F8FAFC', '#1E293B']),
@@ -2859,10 +2860,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2027',
     era: '2027 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2027 Seasons Greetings',
+    store: 'Apple Music',
     year: 2026,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2027 SG • 1', ['#99F6E4', '#F0FDFA', '#115E59']),
@@ -2875,10 +2876,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2027',
     era: '2027 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2027 Seasons Greetings',
+    store: 'Apple Music',
     year: 2026,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2027 SG • 2', ['#A7F3D0', '#ECFDF5', '#065F46']),
@@ -2891,10 +2892,10 @@ const INITIAL_PHOTOCARDS = [
     memberId: 'jiwoong',
     albumId: 'mc-sg-2027',
     era: '2027 Seasons Greetings',
-    version: 'Standard Ver.',
+    version: 'Pre-Order Benefit',
     categoryId: 'merch-collabs',
     subcategory: 'Seasons Greetings',
-    store: '2027 Seasons Greetings',
+    store: 'Apple Music',
     year: 2026,
     notes: '',
     frontImage: createCardArt('Kim Jiwoong', '2027 SG • 3', ['#BBF7D0', '#F0FDF4', '#166534']),
@@ -3161,20 +3162,479 @@ export default function App() {
   const [adminTab, setAdminTab] = useState('cards');
   const [newCard, setNewCard] = useState({
     name: '',
+    artistId: 'zb1',
     albumId: 'youth-in-the-shade',
     categoryId: 'albums',
-    store: 'Album Inclusion',
-    version: 'Photobook',
+    store: '',
+    version: '',
     notes: '',
     merch: '',
     region: '',
     frontPreview: null,
     backPreview: null
   });
+
+  // Admin category / album creation inputs
   const [newCatName, setNewCatName] = useState('');
   const [newCatDesc, setNewCatDesc] = useState('');
   const [newAlbumTitle, setNewAlbumTitle] = useState('');
   const [newAlbumEra, setNewAlbumEra] = useState('');
+
+  // Inline custom option inputs (Version / Type / Store)
+  const [addingVersion, setAddingVersion] = useState(false);
+  const [newVersionInput, setNewVersionInput] = useState('');
+  const [addingType, setAddingType] = useState(false);
+  const [newTypeInput, setNewTypeInput] = useState('');
+  const [addingStore, setAddingStore] = useState(false);
+  const [newStoreInput, setNewStoreInput] = useState('');
+
+  // Persisted custom options & Info Fields configuration
+  const [customVersions, setCustomVersions] = useState(() => {
+    try {
+      const saved = localStorage.getItem('kjt_custom_versions');
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
+  const [customTypes, setCustomTypes] = useState(() => {
+    try {
+      const saved = localStorage.getItem('kjt_custom_types');
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
+  const [customStores, setCustomStores] = useState(() => {
+    try {
+      const saved = localStorage.getItem('kjt_custom_stores');
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
+  const [categoryInfoFields, setCategoryInfoFields] = useState(() => {
+    try {
+      const saved = localStorage.getItem('kjt_info_fields');
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
+  const [savedFieldValues, setSavedFieldValues] = useState(() => {
+    try {
+      const saved = localStorage.getItem('kjt_saved_field_values');
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
+
+  // Info Fields editor & modal inline editor state
+  const [editingInfoCatId, setEditingInfoCatId] = useState('albums');
+  const [editingInfoSubId, setEditingInfoSubId] = useState('ALL');
+  const [newInfoFieldLabel, setNewInfoFieldLabel] = useState('');
+  const [newInfoFieldKey, setNewInfoFieldKey] = useState('custom');
+  const [isEditingModalCard, setIsEditingModalCard] = useState(false);
+  const [modalNewFieldLabel, setModalNewFieldLabel] = useState('');
+
+  // Sync global settings (Info Fields, custom options & saved values) to Supabase app_settings
+  const syncSettingsToCloud = async (patch) => {
+    try {
+      const payload = {
+        customVersions: patch.customVersions ?? customVersions,
+        customTypes: patch.customTypes ?? customTypes,
+        customStores: patch.customStores ?? customStores,
+        categoryInfoFields: patch.categoryInfoFields ?? categoryInfoFields,
+        savedFieldValues: patch.savedFieldValues ?? savedFieldValues
+      };
+      await fetch(`${SUPABASE_URL}/rest/v1/app_settings`, {
+        method: 'POST',
+        headers: {
+          ...sbHeaders(currentUser?.token),
+          Prefer: 'resolution=merge-duplicates,return=minimal'
+        },
+        body: JSON.stringify({
+          id: 'global',
+          data: payload,
+          updated_at: new Date().toISOString()
+        })
+      });
+    } catch (err) {
+      console.error('Error syncing app_settings to Supabase:', err);
+    }
+  };
+
+  const handleExportBackup = () => {
+    const backup = {
+      exportedAt: new Date().toISOString(),
+      categories,
+      albums,
+      photocards,
+      settings: {
+        customVersions,
+        customTypes,
+        customStores,
+        categoryInfoFields,
+        savedFieldValues
+      }
+    };
+    const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `kim-jiwoong-tracker-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast('Backup (.json) exported!');
+  };
+
+  const handleImportBackup = (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(reader.result);
+        if (Array.isArray(data.categories)) setCategories(data.categories);
+        if (Array.isArray(data.albums)) setAlbums(data.albums);
+        if (Array.isArray(data.photocards)) setPhotocards(data.photocards);
+        if (data.settings) {
+          const s = data.settings;
+          if (Array.isArray(s.customVersions)) {
+            setCustomVersions(s.customVersions);
+            localStorage.setItem('kjt_custom_versions', JSON.stringify(s.customVersions));
+          }
+          if (Array.isArray(s.customTypes)) {
+            setCustomTypes(s.customTypes);
+            localStorage.setItem('kjt_custom_types', JSON.stringify(s.customTypes));
+          }
+          if (Array.isArray(s.customStores)) {
+            setCustomStores(s.customStores);
+            localStorage.setItem('kjt_custom_stores', JSON.stringify(s.customStores));
+          }
+          if (s.categoryInfoFields) {
+            setCategoryInfoFields(s.categoryInfoFields);
+            localStorage.setItem('kjt_info_fields', JSON.stringify(s.categoryInfoFields));
+          }
+          if (s.savedFieldValues) {
+            setSavedFieldValues(s.savedFieldValues);
+            localStorage.setItem('kjt_saved_field_values', JSON.stringify(s.savedFieldValues));
+          }
+          syncSettingsToCloud(s);
+        }
+        showToast('Backup restored successfully!');
+      } catch (err) {
+        console.error('Error importing backup:', err);
+        showToast('Invalid backup file');
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
+
+  const rememberFieldValue = (key, rawVal) => {
+    const val = String(rawVal || '').trim();
+    if (!val || val === '—') return;
+    setSavedFieldValues((prev) => {
+      const existing = Array.isArray(prev[key]) ? prev[key] : [];
+      if (existing.includes(val)) return prev;
+      const next = { ...prev, [key]: [...existing, val] };
+      try {
+        localStorage.setItem('kjt_saved_field_values', JSON.stringify(next));
+      } catch {}
+      syncSettingsToCloud({ savedFieldValues: next });
+      return next;
+    });
+  };
+
+  const getSuggestionsForField = (key) => {
+    const fromSaved = Array.isArray(savedFieldValues[key]) ? savedFieldValues[key] : [];
+    const fromCards = photocards
+      .map((c) => {
+        if (key === 'album') return getAlbum(c.albumId)?.title || c.era || '';
+        if (key === 'type') return c.notes || '';
+        return c[key] || '';
+      })
+      .map((v) => String(v || '').trim())
+      .filter((v) => v && v !== '—');
+    const hidden =
+      key === 'type'
+        ? new Set(['Music show recording gift.'])
+        : key === 'version'
+        ? new Set(['Standard Ver.'])
+        : new Set();
+    return Array.from(new Set([...fromSaved, ...fromCards])).filter((v) => !hidden.has(v));
+  };
+
+  const saveCardEditsToSupabase = async (card) => {
+    if (!card?.id) return;
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/photocards?id=eq.${card.id}`, {
+        method: 'PATCH',
+        headers: { ...sbHeaders(currentUser?.token), Prefer: 'return=minimal' },
+        body: JSON.stringify({
+          era: card.era || '',
+          version: card.version || '',
+          store: card.store || '',
+          notes: card.notes || '',
+          merch: card.merch || '',
+          region: card.region || ''
+        })
+      });
+      if (res.ok) {
+        showToast('Card changes saved!');
+      } else {
+        showToast('Saved locally (sync pending)');
+      }
+    } catch (err) {
+      console.error('Error updating photocard in Supabase:', err);
+      showToast('Saved locally');
+    }
+  };
+
+  const saveCategoryInfoFields = (next) => {
+    setCategoryInfoFields(next);
+    try {
+      localStorage.setItem('kjt_info_fields', JSON.stringify(next));
+    } catch {}
+    syncSettingsToCloud({ categoryInfoFields: next });
+  };
+
+  const getInfoConfigKey = (catId, subId = 'ALL') => {
+    return subId && subId !== 'ALL' ? `${catId}::${subId}` : catId;
+  };
+
+  const getSubcategoriesForCategory = (catId) => {
+    if (catId === 'merch-collabs') {
+      return albums.filter((a) => MERCH_COLLABS_ALBUM_IDS.includes(a.id));
+    }
+    if (catId === 'fancon-tour') {
+      return albums.filter((a) => FANCON_TOUR_ALBUM_IDS.includes(a.id));
+    }
+    if (catId === 'special') {
+      return albums.filter((a) => BROADCAST_SPECIAL_ALBUM_IDS.includes(a.id));
+    }
+    const matchingAlbumIds = new Set(
+      photocards.filter((c) => c.categoryId === catId).map((c) => c.albumId)
+    );
+    return albums.filter((a) => matchingAlbumIds.has(a.id));
+  };
+
+  const getFieldsForCategory = (catId, albumId = null) => {
+    if (albumId && categoryInfoFields[`${catId}::${albumId}`]) {
+      return categoryInfoFields[`${catId}::${albumId}`];
+    }
+    if (categoryInfoFields[catId]) {
+      return categoryInfoFields[catId];
+    }
+    if (catId === 'fancon-tour') {
+      if (albumId && albumId.startsWith('tour-')) {
+        return [
+          { key: 'event', label: 'Event', enabled: true },
+          { key: 'type', label: 'Type', enabled: true },
+          { key: 'version', label: 'Version', enabled: true },
+          { key: 'merch', label: 'Merch', enabled: true }
+        ];
+      }
+      return [
+        { key: 'event', label: 'Event', enabled: true },
+        { key: 'type', label: 'Type', enabled: true }
+      ];
+    }
+    if (catId === 'merch-collabs' && albumId && albumId.startsWith('mc-sg-')) {
+      return [
+        { key: 'album', label: 'Category', enabled: true },
+        { key: 'store', label: 'Store', enabled: true },
+        { key: 'version', label: 'Version', enabled: true }
+      ];
+    }
+    if (catId === 'merch-collabs' && albumId === 'mc-line-friends') {
+      return [
+        { key: 'album', label: 'Category', enabled: true },
+        { key: 'type', label: 'Type', enabled: true }
+      ];
+    }
+    if (catId === 'merch-collabs' && albumId === 'mc-blue-paradise-popup') {
+      return [
+        { key: 'album', label: 'Category', enabled: true },
+        { key: 'type', label: 'Type', enabled: true },
+        { key: 'version', label: 'Version', enabled: true }
+      ];
+    }
+    return [
+      { key: 'album', label: 'Album', enabled: true },
+      { key: 'store', label: 'Store', enabled: true },
+      { key: 'version', label: 'Version', enabled: true },
+      { key: 'type', label: 'Type', enabled: true }
+    ];
+  };
+
+  const getCardFieldValue = (card, key) => {
+    switch (key) {
+      case 'album':
+      case 'event':
+        return getAlbum(card.albumId)?.title || card.era || '—';
+      case 'store':
+        return card.store || '—';
+      case 'version':
+        return card.version || '—';
+      case 'type':
+        return card.notes || card.subcategory || '—';
+      case 'merch':
+        return card.merch || '—';
+      case 'region':
+        return card.region || '—';
+      case 'date':
+      case 'year':
+        return card.date || card.year || '—';
+      default:
+        return card[key] || card.notes || '—';
+    }
+  };
+
+  const versionOptions = useMemo(() => {
+    const base = [
+      'Photobook',
+      'Digipack',
+      'Set Benefit',
+      'Showcase Benefit',
+      'Pre-Order Benefit',
+      'Gift Pack',
+      'M Countdown Exclusive',
+      'Comeback Premiere Gift',
+      'Lottery Prize',
+      'Day 1',
+      'Day 2',
+      'Day 3',
+      'VIP Benefit',
+      'Trading Card',
+      'First Week',
+      'Second Week'
+    ];
+    const hiddenVersions = new Set([
+      'Standard Ver.',
+      'Youth Ver.',
+      'Shade Ver.',
+      'Fairytale Ver.',
+      'Mystery Ver.',
+      'Loyalty Ver.',
+      'Regular A',
+      'Limited B',
+      'Solo C',
+      'Eclipse Ver.',
+      'Sunshower Ver.',
+      'Solar Ver.',
+      'Romance Ver.',
+      'SF Ver.',
+      'Film Ver.',
+      'Blue Ver.',
+      'Paradise Ver.'
+    ]);
+    const fromCards = photocards
+      .map((c) => c.version)
+      .filter((v) => v && !hiddenVersions.has(v));
+    return Array.from(new Set([...base, ...customVersions, ...fromCards]));
+  }, [customVersions, photocards]);
+
+  const typeOptions = useMemo(() => {
+    const base = [
+      // POBs & Store Benefits
+      'Pre-Order Benefit',
+      'Lucky Draw',
+      'Fansign',
+      'Video Call',
+      'Benefit',
+      'CGV',
+      // Fancon & Tours
+      'Zerose Zone',
+      'Trading Card',
+      'Stand Card',
+      'Burst',
+      // Broadcast & Special
+      'Broadcast',
+      'Special',
+      'First Week',
+      'Second Week',
+      'Third Week',
+      'Showcase',
+      'Support Gift',
+      // General & Merch
+      'Merch',
+      'Pop-Up',
+      'Seasons Greetings',
+      'Event',
+      'Magazine',
+      'Collab',
+      'Fancon',
+      'Tour'
+    ];
+    const hiddenTypes = new Set([
+      'Selfie',
+      'Game',
+      'Cinema',
+      'Music show recording gift.',
+      'Round 2'
+    ]);
+    const fromNotes = photocards
+      .map((c) => c.notes)
+      .filter((n) => n && !hiddenTypes.has(n));
+    const fromSubcategories = photocards
+      .map((c) => c.subcategory)
+      .filter((s) => s && !hiddenTypes.has(s));
+    return Array.from(new Set([...base, ...customTypes, ...fromNotes, ...fromSubcategories]));
+  }, [customTypes, photocards]);
+
+  const handleAddCustomVersion = () => {
+    const val = newVersionInput.trim();
+    if (!val) return;
+    if (!customVersions.includes(val)) {
+      const next = [...customVersions, val];
+      setCustomVersions(next);
+      try {
+        localStorage.setItem('kjt_custom_versions', JSON.stringify(next));
+      } catch {}
+      syncSettingsToCloud({ customVersions: next });
+    }
+    setNewCard((prev) => ({ ...prev, version: val }));
+    setNewVersionInput('');
+    setAddingVersion(false);
+    showToast(`Added "${val}" to versions`);
+  };
+
+  const handleAddCustomType = () => {
+    const val = newTypeInput.trim();
+    if (!val) return;
+    if (!customTypes.includes(val)) {
+      const next = [...customTypes, val];
+      setCustomTypes(next);
+      try {
+        localStorage.setItem('kjt_custom_types', JSON.stringify(next));
+      } catch {}
+      syncSettingsToCloud({ customTypes: next });
+    }
+    setNewCard((prev) => ({ ...prev, notes: val }));
+    setNewTypeInput('');
+    setAddingType(false);
+    showToast(`Added "${val}" to types`);
+  };
+
+  const handleAddCustomStore = () => {
+    const val = newStoreInput.trim();
+    if (!val) return;
+    if (!customStores.includes(val)) {
+      const next = [...customStores, val];
+      setCustomStores(next);
+      try {
+        localStorage.setItem('kjt_custom_stores', JSON.stringify(next));
+      } catch {}
+      syncSettingsToCloud({ customStores: next });
+    }
+    setNewCard((prev) => ({ ...prev, store: val }));
+    setNewStoreInput('');
+    setAddingStore(false);
+    showToast(`Added "${val}" to stores`);
+  };
 
   // Toast notifications
   const [toast, setToast] = useState(null);
@@ -3211,11 +3671,11 @@ export default function App() {
   const getCategory = (id) => categories.find((c) => c.id === id);
 
   const uniqueStores = useMemo(() => {
-    const customStores = photocards
+    const storesFromCards = photocards
       .map((c) => c.store)
       .filter((s) => s && !INITIAL_STORES.includes(s) && s !== 'Album Inclusion' && s !== 'Mnet M Countdown');
-    return [...INITIAL_STORES, ...Array.from(new Set(customStores)).sort()];
-  }, [photocards]);
+    return [...INITIAL_STORES, ...Array.from(new Set([...customStores, ...storesFromCards])).sort()];
+  }, [photocards, customStores]);
 
   const counts = useMemo(() => {
     let have = 0;
@@ -3259,37 +3719,55 @@ export default function App() {
         `${SUPABASE_URL}/rest/v1/user_collection?user_id=eq.${userId}&select=card_id,status`,
         { headers: sbHeaders(token) }
       );
-      if (res.ok) {
-        const rows = await res.json();
-        const map = {};
+      if (!res.ok) return;
+      const rows = await res.json();
+      const map = {};
+      if (Array.isArray(rows)) {
         rows.forEach((r) => {
-          map[r.card_id] = r.status;
+          if (r.card_id && r.status) map[r.card_id] = r.status;
         });
-        setUserStatuses(map);
       }
+      setUserStatuses(map);
     } catch (err) {
-      console.error('Error loading collection:', err);
+      console.error('Error fetching user collection:', err);
     }
   };
 
-  // Load catalog (photocards, albums, categories) saved in Supabase
+  // Load catalog & global settings from Supabase on first render
   useEffect(() => {
     const fetchCatalogFromCloud = async () => {
       try {
-        const [pcRes, albRes, catRes] = await Promise.all([
+        const [pcRes, albRes, catRes, setRes] = await Promise.all([
           fetch(`${SUPABASE_URL}/rest/v1/photocards?select=*`, { headers: sbHeaders() }),
           fetch(`${SUPABASE_URL}/rest/v1/albums?select=*`, { headers: sbHeaders() }),
-          fetch(`${SUPABASE_URL}/rest/v1/categories?select=*`, { headers: sbHeaders() })
+          fetch(`${SUPABASE_URL}/rest/v1/categories?select=*`, { headers: sbHeaders() }),
+          fetch(`${SUPABASE_URL}/rest/v1/app_settings?id=eq.global&select=data`, { headers: sbHeaders() })
         ]);
 
-        if (catRes.ok) {
-          const rows = await catRes.json();
-          if (Array.isArray(rows) && rows.length > 0) {
-            setCategories((prev) => {
-              const existingIds = new Set(prev.map((c) => c.id));
-              const extra = rows.filter((r) => !existingIds.has(r.id));
-              return [...prev, ...extra];
-            });
+        if (setRes && setRes.ok) {
+          const rows = await setRes.json();
+          const s = rows?.[0]?.data;
+          if (s) {
+            if (Array.isArray(s.customVersions)) {
+              setCustomVersions(s.customVersions);
+              try { localStorage.setItem('kjt_custom_versions', JSON.stringify(s.customVersions)); } catch {}
+            }
+            if (Array.isArray(s.customTypes)) {
+              setCustomTypes(s.customTypes);
+              try { localStorage.setItem('kjt_custom_types', JSON.stringify(s.customTypes)); } catch {}
+            }
+            if (Array.isArray(s.customStores)) {
+              setCustomStores(s.customStores);
+              try { localStorage.setItem('kjt_custom_stores', JSON.stringify(s.customStores)); } catch {}
+            }
+            if (s.categoryInfoFields && Object.keys(s.categoryInfoFields).length > 0) {
+              setCategoryInfoFields(s.categoryInfoFields);
+              try { localStorage.setItem('kjt_info_fields', JSON.stringify(s.categoryInfoFields)); } catch {}
+            }
+            if (s.savedFieldValues && Object.keys(s.savedFieldValues).length > 0) {
+              setSavedFieldValues(s.savedFieldValues);
+              try { localStorage.setItem('kjt_saved_field_values', JSON.stringify(s.savedFieldValues)); } catch {}
+            }
           }
         }
 
@@ -3327,10 +3805,10 @@ export default function App() {
                   memberId: r.member_id || 'jiwoong',
                   albumId: r.album_id,
                   era: r.era || '',
-                  version: r.version || 'Photobook',
+                  version: r.version || '',
                   categoryId: r.category_id,
                   subcategory: r.subcategory || 'Selfie',
-                  store: r.store || 'Album Inclusion',
+                  store: r.store || '',
                   year: r.year || new Date().getFullYear(),
                   notes: r.notes || '',
                   merch: r.merch || '',
@@ -3556,14 +4034,14 @@ export default function App() {
     const created = {
       id: `pc-${Date.now()}`,
       name: newCard.name.trim(),
-      artistId: 'zb1',
+      artistId: newCard.artistId || 'zb1',
       memberId: 'jiwoong',
       albumId: newCard.albumId,
       era: album?.title?.toUpperCase() || 'RELEASE',
-      version: newCard.version || 'Photobook',
+      version: newCard.version || '',
       categoryId: newCard.categoryId,
       subcategory: newCard.notes || 'Selfie',
-      store: newCard.store || 'Album Inclusion',
+      store: newCard.store.trim(),
       year: new Date().getFullYear(),
       notes: newCard.notes,
       merch: newCard.merch.trim(),
@@ -3604,7 +4082,7 @@ export default function App() {
       if (!res.ok) {
         const errText = await res.text();
         console.error('Supabase error saving photocard:', res.status, errText);
-        showToast(`Erro ao salvar no Supabase (${res.status})`);
+        showToast(`Erro (${res.status}): ${errText.slice(0, 80)}`);
         return;
       }
     } catch (err) {
@@ -3617,7 +4095,7 @@ export default function App() {
     setNewCard({
       ...newCard,
       name: '',
-      version: 'Photobook',
+      version: '',
       notes: '',
       merch: '',
       region: '',
@@ -3642,7 +4120,7 @@ export default function App() {
       if (!res.ok) {
         const errText = await res.text();
         console.error('Supabase error saving category:', res.status, errText);
-        showToast(`Erro ao salvar categoria (${res.status})`);
+        showToast(`Erro categoria (${res.status}): ${errText.slice(0, 80)}`);
         return;
       }
     } catch (err) {
@@ -3686,7 +4164,7 @@ export default function App() {
       if (!res.ok) {
         const errText = await res.text();
         console.error('Supabase error saving album:', res.status, errText);
-        showToast(`Erro ao salvar álbum (${res.status})`);
+        showToast(`Erro álbum (${res.status}): ${errText.slice(0, 80)}`);
         return;
       }
     } catch (err) {
@@ -3721,7 +4199,10 @@ export default function App() {
       list = list.filter((c) => userStatuses[c.id] === 'HAVE');
     } else if (activePage === 'wishlist') {
       list = list.filter((c) => userStatuses[c.id] === 'WISHLIST');
-    } else if (categories.some((cat) => cat.id === activePage)) {
+    } else if (
+      categories.some((cat) => cat.id === activePage) ||
+      SOLO_CATEGORIES.some((cat) => cat.id === activePage)
+    ) {
       list = list.filter((c) => c.categoryId === activePage);
     }
 
@@ -3767,14 +4248,14 @@ export default function App() {
       >
         {/* Thumbnail wrapper (classic macOS Finder grey highlight when selected) */}
         <div
-          className={`relative w-full p-2 rounded-lg transition-colors ${
+          className={`relative w-full p-2.5 rounded-md transition-colors ${
             isSelected ? 'bg-[#E5E5E7]' : 'hover:bg-[#F2F2F7]'
           }`}
         >
           <div
-            className={`relative aspect-[5/7] w-full rounded overflow-hidden bg-[#F5F5F7] transition-all ${
+            className={`relative aspect-[5/7] w-full rounded-[3px] overflow-hidden bg-[#F5F5F7] transition-all ${
               isSelected
-                ? 'ring-2 ring-white shadow-sm'
+                ? 'ring-[3px] ring-white shadow-sm'
                 : 'border border-[#E5E5EA] group-hover:border-[#C7C7CC] group-hover:shadow-sm'
             }`}
           >
@@ -3826,10 +4307,10 @@ export default function App() {
         </div>
 
         {/* Classic macOS Finder label */}
-        <div className="mt-1 px-1 w-full text-center leading-none">
+        <div className="mt-1.5 px-1 w-full text-center leading-none">
           {card.categoryId === 'albums' ? (
             <div
-              className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+              className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
                 isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
               }`}
             >
@@ -3837,7 +4318,7 @@ export default function App() {
             </div>
           ) : card.categoryId === 'fancon-tour' && card.subcategory === 'Fancon' ? (
             <div
-              className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+              className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
                 isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
               }`}
             >
@@ -3846,39 +4327,39 @@ export default function App() {
           ) : card.categoryId === 'pobs' ? (
             <>
               <div
-                className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
                 {card.store}
               </div>
-              <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">
+              <div className="text-[10px] text-[#6E6E73] truncate leading-none mt-0.5">
                 {card.notes || card.subcategory}
               </div>
             </>
           ) : card.categoryId === 'special' ? (
             <>
               <div
-                className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
                 {getAlbum(card.albumId)?.title || card.era}
               </div>
-              <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">
+              <div className="text-[10px] text-[#6E6E73] truncate leading-none mt-0.5">
                 {card.notes || card.subcategory}
               </div>
             </>
           ) : (
             <>
               <div
-                className={`inline-block max-w-full truncate rounded px-1.5 text-[11px] font-semibold leading-[1.15] transition-colors ${
+                className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
                 Kim Jiwoong
               </div>
-              <div className="text-[10px] text-[#6E6E73] truncate leading-none -mt-0.5">{card.name}</div>
+              <div className="text-[10px] text-[#6E6E73] truncate leading-none mt-0.5">{card.name}</div>
             </>
           )}
         </div>
@@ -3902,8 +4383,8 @@ export default function App() {
         }}
         className={`flex items-center gap-3 px-3 py-1.5 cursor-pointer transition-colors select-none ${
           isSelected
-            ? 'bg-[#0066E0] text-white'
-            : 'bg-white text-[#1D1D1F] odd:bg-[#F7F7F9] hover:bg-[#ECECF0]'
+            ? 'bg-[#0066E0] text-white border-b border-[#0059C4]/40'
+            : 'bg-white text-[#1D1D1F] even:bg-[#F5F5F7] hover:bg-[#ECECF0]'
         }`}
       >
         <img
@@ -4228,32 +4709,18 @@ export default function App() {
             </aside>
 
             {/* Main Content Area */}
-            <section className="flex-1 p-5 overflow-y-auto">
+            <section className="flex-1 min-w-0 p-4 sm:p-6 overflow-y-auto bg-white">
               {/* HOME VIEW */}
               {activePage === 'home' && (
-                <div className="space-y-7">
-                  <div className="rounded-xl border border-[#D1D1D6] bg-[#F5F5F7] p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
-                    <div className="max-w-xl">
-                      <h1 className="text-2xl font-semibold tracking-tight text-[#1D1D1F]">
-                        Welcome to Kim Jiwoong Tracker
+                <div className="space-y-6">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-xl border border-[#D1D1D6] bg-[#F5F5F7] p-5">
+                    <div>
+                      <h1 className="text-xl font-semibold tracking-tight text-[#1D1D1F]">
+                        Kim Jiwoong Tracker
                       </h1>
-                      <p className="mt-1.5 text-[13px] text-[#6E6E73] leading-relaxed">
-                        Organize your collection like a classic macOS desktop archive. Browse Albums, POBs, Lucky Draws, and Specials, and quickly mark the cards you <strong>Have</strong> or <strong>Want</strong>.
+                      <p className="text-[12px] text-[#6E6E73] mt-1">
+                        Organize and track your Zerobaseone and Solo photocards, POBs, and Lucky Draws.
                       </p>
-                      <div className="mt-4 flex flex-wrap gap-2">
-                        <button
-                          onClick={() => setActivePage('albums')}
-                          className="rounded-md bg-[#007AFF] px-4 py-1.5 text-[12px] font-medium text-white shadow-sm hover:bg-[#0062CC]"
-                        >
-                          Explore Albums
-                        </button>
-                        <button
-                          onClick={() => setActivePage('wishlist')}
-                          className="rounded-md border border-[#C7C7CC] bg-white px-4 py-1.5 text-[12px] font-medium text-[#1D1D1F] shadow-sm hover:bg-[#F2F2F7]"
-                        >
-                          Open Wishlist ({counts.wish})
-                        </button>
-                      </div>
                     </div>
                     <div className="grid grid-cols-2 gap-3 shrink-0">
                       <div className="rounded-lg border border-[#D1D1D6] bg-white px-4 py-3 text-center">
@@ -4490,7 +4957,7 @@ export default function App() {
                                   {groupCards.map(renderCardGridItem)}
                                 </div>
                               ) : (
-                                <div className="rounded-lg border border-[#E5E5EA] overflow-hidden divide-y divide-[#E5E5EA]/60">
+                                <div className="rounded-lg border border-[#E5E5EA] overflow-hidden">
                                   {groupCards.map(renderCardListItem)}
                                 </div>
                               )
@@ -4511,8 +4978,8 @@ export default function App() {
                       <h2 className="text-[16px] font-semibold text-[#1D1D1F]">Admin Panel</h2>
                       <p className="text-[12px] text-[#6E6E73]">Manage photocards, categories, and albums.</p>
                     </div>
-                    <div className="flex items-center gap-1.5">
-                      {['cards', 'categories', 'albums'].map((t) => (
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {['cards', 'categories', 'albums', 'info'].map((t) => (
                         <button
                           key={t}
                           onClick={() => setAdminTab(t)}
@@ -4520,9 +4987,26 @@ export default function App() {
                             adminTab === t ? 'bg-[#007AFF] text-white border-[#0062CC]' : 'bg-white border-[#C7C7CC] text-[#1D1D1F]'
                           }`}
                         >
-                          {t === 'cards' ? 'Photocards' : t === 'categories' ? 'Categories' : 'Albums'}
+                          {t === 'cards' ? 'Photocards' : t === 'categories' ? 'Categories' : t === 'albums' ? 'Albums' : 'Info Fields'}
                         </button>
                       ))}
+                      <button
+                        type="button"
+                        onClick={handleExportBackup}
+                        className="rounded-md px-2.5 py-1.5 text-[12px] font-medium border border-[#C7C7CC] bg-white text-[#1D1D1F] hover:bg-[#F2F2F7]"
+                        title="Download a .json backup of all data and settings"
+                      >
+                        Export Backup
+                      </button>
+                      <label className="rounded-md px-2.5 py-1.5 text-[12px] font-medium border border-[#C7C7CC] bg-white text-[#1D1D1F] hover:bg-[#F2F2F7] cursor-pointer">
+                        Import Backup
+                        <input
+                          type="file"
+                          accept=".json,application/json"
+                          className="hidden"
+                          onChange={handleImportBackup}
+                        />
+                      </label>
                     </div>
                   </div>
 
@@ -4530,148 +5014,373 @@ export default function App() {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
                       <form onSubmit={handlePublishCard} className="lg:col-span-5 rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-3 h-fit">
                         <h3 className="text-[13px] font-semibold">Add Photocard</h3>
-                        <input
-                          type="text"
-                          required
-                          value={newCard.name}
-                          onChange={(e) => setNewCard({ ...newCard, name: e.target.value })}
-                          placeholder="Name / Identification"
-                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
-                        />
-                        <select
-                          value={newCard.albumId}
-                          onChange={(e) => setNewCard({ ...newCard, albumId: e.target.value })}
-                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
-                        >
-                          {albums.map((a) => (
-                            <option key={a.id} value={a.id}>{a.title}</option>
-                          ))}
-                        </select>
-                        <select
-                          value={newCard.categoryId}
-                          onChange={(e) => setNewCard({ ...newCard, categoryId: e.target.value })}
-                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
-                        >
-                          {categories.map((c) => (
-                            <option key={c.id} value={c.id}>{c.name}</option>
-                          ))}
-                        </select>
-                        <select
-                          value={newCard.version}
-                          onChange={(e) => setNewCard({ ...newCard, version: e.target.value })}
-                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
-                        >
-                          {newCard.categoryId === 'fancon-tour' ? (
-                            <>
-                              <option value="Day 1">Day 1</option>
-                              <option value="Day 2">Day 2</option>
-                              <option value="Day 3">Day 3</option>
-                              <option value="VIP Benefit">VIP Benefit</option>
-                            </>
-                          ) : (
-                            <>
-                              <option value="Photobook">Photobook</option>
-                              <option value="Digipack">Digipack</option>
-                              <option value="Set Benefit">Set Benefit</option>
-                              <option value="Showcase Benefit">Showcase Benefit</option>
-                              <option value="Gift Pack">Gift Pack</option>
-                              <option value="M Countdown Exclusive">M Countdown Exclusive</option>
-                              <option value="Comeback Premiere Gift">Comeback Premiere Gift</option>
-                              <option value="Lottery Prize">Lottery Prize</option>
-                            </>
+
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Section</label>
+                          <select
+                            value={newCard.artistId}
+                            onChange={(e) => {
+                              const nextArtist = e.target.value;
+                              const nextCat =
+                                nextArtist === 'solo'
+                                  ? SOLO_CATEGORIES[0].id
+                                  : categories[0]?.id || 'albums';
+                              setNewCard({ ...newCard, artistId: nextArtist, categoryId: nextCat });
+                            }}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                          >
+                            <option value="zb1">Zerobaseone</option>
+                            <option value="solo">Solo Content</option>
+                          </select>
+                        </div>
+
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Name</label>
+                          <input
+                            type="text"
+                            required
+                            value={newCard.name}
+                            onChange={(e) => setNewCard({ ...newCard, name: e.target.value })}
+                            placeholder="Name / Identification"
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                          />
+                        </div>
+
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Album</label>
+                          <select
+                            value={newCard.albumId}
+                            onChange={(e) => setNewCard({ ...newCard, albumId: e.target.value })}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                          >
+                            {albums.map((a) => (
+                              <option key={a.id} value={a.id}>
+                                {a.title}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Category</label>
+                          <select
+                            value={newCard.categoryId}
+                            onChange={(e) => {
+                              const nextCat = e.target.value;
+                              const subs = getSubcategoriesForCategory(nextCat);
+                              const nextAlbumId = subs.length > 0 ? subs[0].id : newCard.albumId;
+                              setNewCard({ ...newCard, categoryId: nextCat, albumId: nextAlbumId });
+                            }}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                          >
+                            {(newCard.artistId === 'solo' ? SOLO_CATEGORIES : categories).map((cat) => (
+                              <option key={cat.id} value={cat.id}>
+                                {cat.name}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+
+                        {(newCard.artistId === 'solo' || getSubcategoriesForCategory(newCard.categoryId).length > 0) && (
+                          <div className="space-y-1">
+                            <label className="block text-[11px] font-medium text-[#6E6E73]">Subcategory</label>
+                            <select
+                              value={
+                                getSubcategoriesForCategory(newCard.categoryId).some((s) => s.id === newCard.albumId)
+                                  ? newCard.albumId
+                                  : ''
+                              }
+                              onChange={(e) => setNewCard({ ...newCard, albumId: e.target.value })}
+                              className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                            >
+                              {getSubcategoriesForCategory(newCard.categoryId).length === 0 ? (
+                                <option value="">(None)</option>
+                              ) : (
+                                getSubcategoriesForCategory(newCard.categoryId).map((sub) => (
+                                  <option key={sub.id} value={sub.id}>
+                                    {sub.title}
+                                  </option>
+                                ))
+                              )}
+                            </select>
+                          </div>
+                        )}
+
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Store</label>
+                          <select
+                            value={newCard.store}
+                            onChange={(e) => {
+                              if (e.target.value === '__ADD_NEW__') {
+                                setAddingStore(true);
+                              } else {
+                                setAddingStore(false);
+                                setNewCard({ ...newCard, store: e.target.value });
+                              }
+                            }}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                          >
+                            <option value="">(Optional)</option>
+                            {uniqueStores.map((opt) => (
+                              <option key={opt} value={opt}>
+                                {opt}
+                              </option>
+                            ))}
+                            <option value="__ADD_NEW__">+ Add new store...</option>
+                          </select>
+                          {addingStore && (
+                            <div className="flex items-center gap-1.5 pt-1">
+                              <input
+                                type="text"
+                                autoFocus
+                                value={newStoreInput}
+                                onChange={(e) => setNewStoreInput(e.target.value)}
+                                onKeyDown={(e) => {
+                                  if (e.key === 'Enter') {
+                                    e.preventDefault();
+                                    handleAddCustomStore();
+                                  }
+                                }}
+                                placeholder="New store / event name..."
+                                className="flex-1 rounded-md border border-[#007AFF] bg-white px-2.5 py-1 text-[12px] focus:outline-none"
+                              />
+                              <button
+                                type="button"
+                                onClick={handleAddCustomStore}
+                                className="rounded-md bg-[#007AFF] px-2.5 py-1 text-[11px] font-medium text-white hover:bg-[#0062CC]"
+                              >
+                                Add
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setAddingStore(false);
+                                  setNewStoreInput('');
+                                }}
+                                className="rounded-md border border-[#C7C7CC] bg-white px-2 py-1 text-[11px] text-[#6E6E73] hover:bg-[#F2F2F7]"
+                              >
+                                Cancel
+                              </button>
+                            </div>
                           )}
-                        </select>
-                        <input
-                          type="text"
-                          value={newCard.store}
-                          onChange={(e) => setNewCard({ ...newCard, store: e.target.value })}
-                          placeholder="Store / Event"
-                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
-                        />
-                        <select
-                          value={newCard.notes}
-                          onChange={(e) => setNewCard({ ...newCard, notes: e.target.value })}
-                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
-                        >
-                          <option value="">
-                            {newCard.categoryId === 'special' ? 'Week / Type (optional)' : 'Type / Benefit (optional)'}
-                          </option>
-                          {newCard.categoryId === 'special' ? (
-                            <>
-                              <option value="First Week">First Week</option>
-                              <option value="Second Week">Second Week</option>
-                              <option value="Third Week">Third Week</option>
-                              <option value="Showcase">Showcase</option>
-                              <option value="Support Gift">Support Gift</option>
-                            </>
-                          ) : newCard.categoryId === 'fancon-tour' ? (
-                            <>
-                              <option value="Zerose Zone">Zerose Zone</option>
-                              <option value="Trading Card">Trading Card</option>
-                              <option value="Stand Card">Stand Card</option>
-                              <option value="Benefit">Benefit</option>
-                              <option value="CGV">CGV</option>
-                            </>
-                          ) : (
-                            <>
-                              <option value="Pre-Order Benefit">Pre-Order Benefit</option>
-                              <option value="Lucky Draw">Lucky Draw</option>
-                              <option value="Fansign">Fansign</option>
-                              <option value="Video Call">Video Call</option>
-                              <option value="Benefit">Benefit</option>
-                              <option value="CGV">CGV</option>
-                            </>
+                        </div>
+
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Version</label>
+                          <select
+                            value={newCard.version}
+                            onChange={(e) => {
+                              if (e.target.value === '__ADD_NEW__') {
+                                setAddingVersion(true);
+                              } else {
+                                setAddingVersion(false);
+                                setNewCard({ ...newCard, version: e.target.value });
+                              }
+                            }}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                          >
+                            <option value="">(Optional)</option>
+                            {versionOptions.map((opt) => (
+                              <option key={opt} value={opt}>
+                                {opt}
+                              </option>
+                            ))}
+                            <option value="__ADD_NEW__">+ Add new version...</option>
+                          </select>
+                          {addingVersion && (
+                            <div className="flex items-center gap-1.5 pt-1">
+                              <input
+                                type="text"
+                                autoFocus
+                                value={newVersionInput}
+                                onChange={(e) => setNewVersionInput(e.target.value)}
+                                onKeyDown={(e) => {
+                                  if (e.key === 'Enter') {
+                                    e.preventDefault();
+                                    handleAddCustomVersion();
+                                  }
+                                }}
+                                placeholder="New version name..."
+                                className="flex-1 rounded-md border border-[#007AFF] bg-white px-2.5 py-1 text-[12px] focus:outline-none"
+                              />
+                              <button
+                                type="button"
+                                onClick={handleAddCustomVersion}
+                                className="rounded-md bg-[#007AFF] px-2.5 py-1 text-[11px] font-medium text-white hover:bg-[#0062CC]"
+                              >
+                                Add
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setAddingVersion(false);
+                                  setNewVersionInput('');
+                                }}
+                                className="rounded-md border border-[#C7C7CC] bg-white px-2 py-1 text-[11px] text-[#6E6E73] hover:bg-[#F2F2F7]"
+                              >
+                                Cancel
+                              </button>
+                            </div>
                           )}
-                        </select>
+                        </div>
+
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">
+                            {newCard.categoryId === 'special' ? 'Week / Type' : 'Type'}
+                          </label>
+                          <select
+                            value={newCard.notes}
+                            onChange={(e) => {
+                              if (e.target.value === '__ADD_NEW__') {
+                                setAddingType(true);
+                              } else {
+                                setAddingType(false);
+                                setNewCard({ ...newCard, notes: e.target.value });
+                              }
+                            }}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2 py-1.5 text-[12px]"
+                          >
+                            <option value="">(Optional)</option>
+                            {typeOptions.map((opt) => (
+                              <option key={opt} value={opt}>
+                                {opt}
+                              </option>
+                            ))}
+                            <option value="__ADD_NEW__">+ Add new type...</option>
+                          </select>
+                          {addingType && (
+                            <div className="flex items-center gap-1.5 pt-1">
+                              <input
+                                type="text"
+                                autoFocus
+                                value={newTypeInput}
+                                onChange={(e) => setNewTypeInput(e.target.value)}
+                                onKeyDown={(e) => {
+                                  if (e.key === 'Enter') {
+                                    e.preventDefault();
+                                    handleAddCustomType();
+                                  }
+                                }}
+                                placeholder="New type / benefit..."
+                                className="flex-1 rounded-md border border-[#007AFF] bg-white px-2.5 py-1 text-[12px] focus:outline-none"
+                              />
+                              <button
+                                type="button"
+                                onClick={handleAddCustomType}
+                                className="rounded-md bg-[#007AFF] px-2.5 py-1 text-[11px] font-medium text-white hover:bg-[#0062CC]"
+                              >
+                                Add
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setAddingType(false);
+                                  setNewTypeInput('');
+                                }}
+                                className="rounded-md border border-[#C7C7CC] bg-white px-2 py-1 text-[11px] text-[#6E6E73] hover:bg-[#F2F2F7]"
+                              >
+                                Cancel
+                              </button>
+                            </div>
+                          )}
+                        </div>
+
                         {newCard.categoryId === 'fancon-tour' && (
                           <>
-                            <input
-                              type="text"
-                              value={newCard.merch}
-                              onChange={(e) => setNewCard({ ...newCard, merch: e.target.value })}
-                              placeholder="Merch item (optional, e.g., Candle, Necklace)"
-                              className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
-                            />
-                            <input
-                              type="text"
-                              value={newCard.region}
-                              onChange={(e) => setNewCard({ ...newCard, region: e.target.value })}
-                              placeholder="Region (optional, e.g., Seoul, Japan, Global)"
-                              className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
-                            />
+                            <div className="space-y-1">
+                              <label className="block text-[11px] font-medium text-[#6E6E73]">Merch</label>
+                              <input
+                                type="text"
+                                value={newCard.merch}
+                                onChange={(e) => setNewCard({ ...newCard, merch: e.target.value })}
+                                placeholder="Optional (e.g., Candle, Necklace)"
+                                className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                              />
+                            </div>
+                            <div className="space-y-1">
+                              <label className="block text-[11px] font-medium text-[#6E6E73]">Region</label>
+                              <input
+                                type="text"
+                                value={newCard.region}
+                                onChange={(e) => setNewCard({ ...newCard, region: e.target.value })}
+                                placeholder="Optional (e.g., Seoul, Japan, Global)"
+                                className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                              />
+                            </div>
                           </>
                         )}
-                        <div className="grid grid-cols-2 gap-2">
-                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#AEAEB2] bg-white p-3 cursor-pointer text-[11px] text-[#6E6E73]">
-                            {newCard.frontPreview ? <img src={newCard.frontPreview} alt="Front" className="h-16 rounded" /> : <><Upload className="h-4 w-4 mb-1" />Front</>}
-                            <input type="file" accept="image/*" className="hidden" onChange={(e) => handleImageUpload(e, 'front')} />
+
+                        <div className="grid grid-cols-2 gap-2 pt-1">
+                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#C7C7CC] bg-white p-2.5 text-[11px] text-[#6E6E73] cursor-pointer hover:bg-[#F2F2F7] overflow-hidden h-20">
+                            {newCard.frontPreview ? (
+                              <img src={newCard.frontPreview} alt="Front preview" className="h-full w-auto object-cover rounded" />
+                            ) : (
+                              <>
+                                <Upload className="h-4 w-4 mb-1" />
+                                Front
+                              </>
+                            )}
+                            <input
+                              type="file"
+                              accept="image/*"
+                              className="hidden"
+                              onChange={(e) => handleImageUpload(e, 'front')}
+                            />
                           </label>
-                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#AEAEB2] bg-white p-3 cursor-pointer text-[11px] text-[#6E6E73]">
-                            {newCard.backPreview ? <img src={newCard.backPreview} alt="Back" className="h-16 rounded" /> : <><ImageIcon className="h-4 w-4 mb-1" />Back</>}
-                            <input type="file" accept="image/*" className="hidden" onChange={(e) => handleImageUpload(e, 'back')} />
+                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#C7C7CC] bg-white p-2.5 text-[11px] text-[#6E6E73] cursor-pointer hover:bg-[#F2F2F7] overflow-hidden h-20">
+                            {newCard.backPreview ? (
+                              <img src={newCard.backPreview} alt="Back preview" className="h-full w-auto object-cover rounded" />
+                            ) : (
+                              <>
+                                <ImageIcon className="h-4 w-4 mb-1" />
+                                Back
+                              </>
+                            )}
+                            <input
+                              type="file"
+                              accept="image/*"
+                              className="hidden"
+                              onChange={(e) => handleImageUpload(e, 'back')}
+                            />
                           </label>
                         </div>
-                        <button type="submit" className="w-full rounded-md bg-[#007AFF] py-1.5 text-[12px] font-medium text-white shadow-sm hover:bg-[#0062CC]">
+
+                        <button
+                          type="submit"
+                          className="w-full rounded-md bg-[#007AFF] py-1.5 text-[12px] font-medium text-white shadow-sm hover:bg-[#0062CC]"
+                        >
                           Publish Photocard
                         </button>
                       </form>
 
-                      <div className="lg:col-span-7 space-y-2 max-h-[520px] overflow-y-auto pr-1">
-                        {photocards.map((c) => (
-                          <div key={c.id} className="flex items-center justify-between gap-3 rounded-lg border border-[#E5E5EA] bg-white px-3 py-2">
+                      <div className="lg:col-span-7 space-y-2 max-h-[620px] overflow-y-auto pr-1">
+                        {photocards.map((card) => (
+                          <div
+                            key={card.id}
+                            className="flex items-center justify-between gap-3 rounded-lg border border-[#E5E5EA] bg-white px-3 py-2"
+                          >
                             <div className="flex items-center gap-3 min-w-0">
-                              <img src={c.frontImage} alt={c.name} className="h-10 w-8 rounded object-cover border border-[#E5E5EA]" />
+                              <img
+                                src={card.frontImage}
+                                alt={card.name}
+                                className="h-10 w-8 rounded object-cover border border-[#D1D1D6] shrink-0"
+                              />
                               <div className="min-w-0">
-                                <div className="text-[12px] font-semibold truncate">{c.name}</div>
-                                <div className="text-[11px] text-[#6E6E73] truncate">{getAlbum(c.albumId)?.title} • {c.store}</div>
+                                <div className="text-[12px] font-semibold truncate">{card.name}</div>
+                                <div className="text-[11px] text-[#6E6E73] truncate">
+                                  {getAlbum(card.albumId)?.title || card.era}
+                                  {card.store ? ` • ${card.store}` : ''}
+                                  {card.version ? ` • ${card.version}` : ''}
+                                </div>
                               </div>
                             </div>
                             <button
-                              onClick={() => handleDeleteCard(c.id)}
-                              className="p-1.5 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded-md"
-                              title="Delete"
+                              type="button"
+                              onClick={() => handleDeleteCard(card.id)}
+                              className="p-1.5 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded shrink-0"
+                              title="Delete photocard"
                             >
-                              <Trash2 className="h-3.5 w-3.5" />
+                              <Trash2 className="h-4 w-4" />
                             </button>
                           </div>
                         ))}
@@ -4719,6 +5428,170 @@ export default function App() {
                       </div>
                     </div>
                   )}
+
+                  {adminTab === 'info' && (
+                    <div className="rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-4">
+                      <div className="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                          <h3 className="text-[13px] font-semibold">Edit Card Preview Info Fields</h3>
+                          <p className="text-[11px] text-[#6E6E73]">
+                            Choose a category (and optional subcategory/album) to rename, show/hide, or add labels shown in the photocard detail window.
+                          </p>
+                        </div>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <select
+                            value={editingInfoCatId}
+                            onChange={(e) => {
+                              setEditingInfoCatId(e.target.value);
+                              setEditingInfoSubId('ALL');
+                            }}
+                            className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
+                          >
+                            {categories.map((cat) => (
+                              <option key={cat.id} value={cat.id}>{cat.name}</option>
+                            ))}
+                          </select>
+                          <select
+                            value={editingInfoSubId}
+                            onChange={(e) => setEditingInfoSubId(e.target.value)}
+                            className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
+                          >
+                            <option value="ALL">All subcategories (default)</option>
+                            {getSubcategoriesForCategory(editingInfoCatId).map((sub) => (
+                              <option key={sub.id} value={sub.id}>{sub.title}</option>
+                            ))}
+                          </select>
+                        </div>
+                      </div>
+
+                      {(() => {
+                        const activeKey = getInfoConfigKey(editingInfoCatId, editingInfoSubId);
+                        const currentFields = getFieldsForCategory(
+                          editingInfoCatId,
+                          editingInfoSubId !== 'ALL' ? editingInfoSubId : null
+                        );
+                        return (
+                          <>
+                            <div className="space-y-2">
+                              {currentFields.map((field, idx) => (
+                                <div key={field.key} className="rounded-md border border-[#E5E5EA] bg-white px-3 py-2 space-y-1.5">
+                                  <div className="flex items-center gap-2">
+                                    <input
+                                      type="checkbox"
+                                      checked={field.enabled}
+                                      onChange={(e) => {
+                                        const list = [...currentFields];
+                                        list[idx] = { ...list[idx], enabled: e.target.checked };
+                                        saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
+                                      }}
+                                      className="h-3.5 w-3.5 accent-[#007AFF]"
+                                    />
+                                    <input
+                                      type="text"
+                                      value={field.label}
+                                      onChange={(e) => {
+                                        const list = [...currentFields];
+                                        list[idx] = { ...list[idx], label: e.target.value };
+                                        saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
+                                      }}
+                                      className="flex-1 rounded border border-[#C7C7CC] px-2 py-1 text-[12px] focus:outline-none focus:border-[#007AFF]"
+                                    />
+                                    <span className="text-[10px] text-[#8E8E93] font-mono hidden sm:inline">
+                                      {field.key}
+                                    </span>
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        const list = currentFields.filter((_, i) => i !== idx);
+                                        saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
+                                      }}
+                                      className="p-1 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded"
+                                      title="Remove field"
+                                    >
+                                      <Trash2 className="h-3.5 w-3.5" />
+                                    </button>
+                                  </div>
+                                  {getSuggestionsForField(field.key).length > 0 && (
+                                    <div className="flex flex-wrap items-center gap-1 pl-5">
+                                      <span className="text-[10px] text-[#8E8E93] mr-0.5">Saved values:</span>
+                                      {getSuggestionsForField(field.key).slice(0, 12).map((val) => (
+                                        <span
+                                          key={val}
+                                          className="rounded-full bg-[#F2F2F7] border border-[#E5E5EA] px-2 py-0.5 text-[10px] text-[#1D1D1F]"
+                                        >
+                                          {val}
+                                        </span>
+                                      ))}
+                                    </div>
+                                  )}
+                                </div>
+                              ))}
+                            </div>
+
+                            <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-[#E5E5EA]">
+                              <select
+                                value={newInfoFieldKey}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  setNewInfoFieldKey(val);
+                                  if (val !== 'custom' && !newInfoFieldLabel.trim()) {
+                                    const labels = {
+                                      album: 'Album',
+                                      event: 'Event',
+                                      store: 'Store',
+                                      version: 'Version',
+                                      type: 'Type',
+                                      merch: 'Merch',
+                                      region: 'Region',
+                                      date: 'Date'
+                                    };
+                                    setNewInfoFieldLabel(labels[val] || '');
+                                  }
+                                }}
+                                className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
+                              >
+                                <option value="custom">Custom field</option>
+                                <option value="album">Album</option>
+                                <option value="event">Event</option>
+                                <option value="store">Store</option>
+                                <option value="version">Version</option>
+                                <option value="type">Type</option>
+                                <option value="merch">Merch</option>
+                                <option value="region">Region</option>
+                                <option value="date">Date / Year</option>
+                              </select>
+                              <input
+                                type="text"
+                                value={newInfoFieldLabel}
+                                onChange={(e) => setNewInfoFieldLabel(e.target.value)}
+                                placeholder="Field label (e.g., Date, Region, Merch)..."
+                                className="flex-1 min-w-[180px] rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                              />
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  const label = newInfoFieldLabel.trim();
+                                  if (!label) return;
+                                  const key =
+                                    newInfoFieldKey === 'custom'
+                                      ? label.toLowerCase().replace(/[^a-z0-9]+/g, '_')
+                                      : newInfoFieldKey;
+                                  const list = [...currentFields, { key, label, enabled: true }];
+                                  saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
+                                  setNewInfoFieldLabel('');
+                                  setNewInfoFieldKey('custom');
+                                  showToast(`Added "${label}" (${key}) field`);
+                                }}
+                                className="inline-flex items-center gap-1 rounded-md bg-[#007AFF] px-3 py-1.5 text-[12px] font-medium text-white hover:bg-[#0062CC]"
+                              >
+                                <Plus className="h-3.5 w-3.5" /> Add Field
+                              </button>
+                            </div>
+                          </>
+                        );
+                      })()}
+                    </div>
+                  )}
                 </div>
               )}
             </section>
@@ -4729,7 +5602,10 @@ export default function App() {
       {/* Card Preview Modal */}
       {activeCard && (
         <div
-          onClick={() => setActiveCard(null)}
+          onClick={() => {
+            setActiveCard(null);
+            setIsEditingModalCard(false);
+          }}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/35 backdrop-blur-[2px] p-4"
         >
           <div
@@ -4740,13 +5616,26 @@ export default function App() {
               className="h-10 px-3.5 flex items-center justify-between border-b border-[#D1D1D6]"
               style={{ background: 'linear-gradient(180deg, #F6F6F8 0%, #E7E7EB 100%)' }}
             >
-              <button onClick={() => setActiveCard(null)} className="flex items-center gap-1.5" title="Close window">
+              <button
+                onClick={() => {
+                  setActiveCard(null);
+                  setIsEditingModalCard(false);
+                }}
+                className="flex items-center gap-1.5"
+                title="Close window"
+              >
                 <span className="h-3 w-3 rounded-full bg-[#FF5F57] border border-[#E0443E]" />
                 <span className="h-3 w-3 rounded-full bg-[#FEBC2E] border border-[#D89E24]" />
                 <span className="h-3 w-3 rounded-full bg-[#28C840] border border-[#1AAB29]" />
               </button>
               <span className="text-[12px] font-semibold text-[#1D1D1F] truncate px-2">IMG.png</span>
-              <button onClick={() => setActiveCard(null)} className="text-[#6E6E73] hover:text-[#1D1D1F]">
+              <button
+                onClick={() => {
+                  setActiveCard(null);
+                  setIsEditingModalCard(false);
+                }}
+                className="text-[#6E6E73] hover:text-[#1D1D1F]"
+              >
                 <X className="h-4 w-4" />
               </button>
             </div>
@@ -4762,142 +5651,173 @@ export default function App() {
 
               <div className="flex flex-col justify-between h-full">
                 <div>
-                  <div className="pb-3 border-b border-[#E5E5EA]">
-                    <h3 className="text-[16px] font-semibold text-[#1D1D1F]">Kim Jiwoong</h3>
-                    <p className="text-[12px] text-[#6E6E73]">Information</p>
-                  </div>
-
-                  <dl className="mt-4 space-y-2.5 text-[12px]">
-                    {activeCard.albumId === 'special' ? (
-                      <>
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Event</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.store || activeCard.name || '—'}</dd>
-                        </div>
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Date</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.date || activeCard.year || '—'}</dd>
-                        </div>
-                      </>
-                    ) : activeCard.categoryId === 'fancon-tour' && activeCard.subcategory === 'Tour' ? (
-                      <>
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Event</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">{getAlbum(activeCard.albumId)?.title || activeCard.store || '—'}</dd>
-                        </div>
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Type</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.notes || 'Zerose Zone'}</dd>
-                        </div>
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Version</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.version || '—'}</dd>
-                        </div>
-                        {activeCard.merch && (
-                          <div className="flex justify-between gap-4">
-                            <dt className="text-[#6E6E73] shrink-0">Merch</dt>
-                            <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.merch}</dd>
-                          </div>
+                  <div className="pb-3 border-b border-[#E5E5EA] flex items-center justify-between gap-2">
+                    <div>
+                      <h3 className="text-[16px] font-semibold text-[#1D1D1F]">Kim Jiwoong</h3>
+                      <p className="text-[12px] text-[#6E6E73]">Information</p>
+                    </div>
+                    {role === 'ADMIN' && (
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            if (isEditingModalCard && activeCard) {
+                              const fields = getFieldsForCategory(activeCard.categoryId, activeCard.albumId);
+                              fields.forEach((f) => {
+                                const val =
+                                  f.key === 'album'
+                                    ? activeCard.era || getAlbum(activeCard.albumId)?.title || ''
+                                    : f.key === 'type'
+                                    ? activeCard.notes || ''
+                                    : activeCard[f.key] || '';
+                                rememberFieldValue(f.key, val);
+                              });
+                              saveCardEditsToSupabase(activeCard);
+                            }
+                            setIsEditingModalCard((prev) => !prev);
+                          }}
+                          className={`rounded-md px-2.5 py-1 text-[11px] font-medium border transition-colors ${
+                            isEditingModalCard
+                              ? 'bg-[#007AFF] text-white border-[#0062CC]'
+                              : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+                          }`}
+                        >
+                          {isEditingModalCard ? 'Done' : 'Edit'}
+                        </button>
+                        {isEditingModalCard && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              handleDeleteCard(activeCard.id);
+                              setActiveCard(null);
+                              setIsEditingModalCard(false);
+                            }}
+                            className="p-1 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded border border-[#FF3B30]/30"
+                            title="Delete photocard"
+                          >
+                            <Trash2 className="h-3.5 w-3.5" />
+                          </button>
                         )}
-                        {(activeCard.version === 'VIP Benefit' && activeCard.region) && (
-                          <div className="flex justify-between gap-4">
-                            <dt className="text-[#6E6E73] shrink-0">Region</dt>
-                            <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.region}</dd>
-                          </div>
-                        )}
-                      </>
-                    ) : activeCard.categoryId === 'fancon-tour' ? (
-                      <>
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Event</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">{getAlbum(activeCard.albumId)?.title || activeCard.store || '—'}</dd>
-                        </div>
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Type</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.notes || (activeCard.subcategory === 'Fancon' ? 'Trading Card' : activeCard.name) || '—'}</dd>
-                        </div>
-                        {activeCard.merch && (
-                          <div className="flex justify-between gap-4">
-                            <dt className="text-[#6E6E73] shrink-0">Merch</dt>
-                            <dd className="font-medium text-[#1D1D1F] text-right">{activeCard.merch}</dd>
-                          </div>
-                        )}
-                      </>
-                    ) : activeCard.categoryId === 'special' ? (
-                      <>
-                        <div className="flex justify-between">
-                          <dt className="text-[#6E6E73]">Album</dt>
-                          <dd className="font-medium text-[#1D1D1F]">{getAlbum(activeCard.albumId)?.title}</dd>
-                        </div>
-                        <div className="flex justify-between">
-                          <dt className="text-[#6E6E73]">Version</dt>
-                          <dd className="font-medium text-[#1D1D1F]">{activeCard.notes || activeCard.subcategory || '—'}</dd>
-                        </div>
-                        {((activeCard.notes || '').toLowerCase().includes('showcase') ||
-                          (activeCard.subcategory || '').toLowerCase().includes('showcase')) && (
-                          <div className="flex justify-between">
-                            <dt className="text-[#6E6E73]">Event</dt>
-                            <dd className="font-medium text-[#1D1D1F]">{activeCard.store || 'Showcase'}</dd>
-                          </div>
-                        )}
-                      </>
-                    ) : (
-                      <>
-                        <div className="flex justify-between">
-                          <dt className="text-[#6E6E73]">Album</dt>
-                          <dd className="font-medium text-[#1D1D1F]">{getAlbum(activeCard.albumId)?.title}</dd>
-                        </div>
-                        <div className="flex justify-between">
-                          <dt className="text-[#6E6E73]">Store</dt>
-                          <dd className="font-medium text-[#1D1D1F]">{activeCard.store || '—'}</dd>
-                        </div>
-                        <div className="flex justify-between">
-                          <dt className="text-[#6E6E73]">Version</dt>
-                          <dd className="font-medium text-[#1D1D1F]">{activeCard.version || '—'}</dd>
-                        </div>
-                        {activeCard.categoryId !== 'albums' && (
-                          <div className="flex justify-between">
-                            <dt className="text-[#6E6E73]">Type</dt>
-                            <dd className="font-medium text-[#1D1D1F]">{activeCard.notes || activeCard.subcategory || '—'}</dd>
-                          </div>
-                        )}
-                      </>
+                      </div>
                     )}
-                  </dl>
-                </div>
-
-                <div className="mt-6 pt-4 border-t border-[#E5E5EA] space-y-2">
-                  <div className="grid grid-cols-2 gap-2">
-                    <button
-                      onClick={() => setCardStatus(activeCard.id, 'HAVE')}
-                      className={`inline-flex items-center justify-center gap-1.5 rounded-md border py-2 text-[12px] font-medium transition-colors ${
-                        userStatuses[activeCard.id] === 'HAVE'
-                          ? 'bg-[#007AFF] text-white border-[#0062CC]'
-                          : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
-                      }`}
-                    >
-                      <Check className="h-3.5 w-3.5" />
-                      Have
-                    </button>
-                    <button
-                      onClick={() => setCardStatus(activeCard.id, 'WISHLIST')}
-                      className={`inline-flex items-center justify-center gap-1.5 rounded-md border py-2 text-[12px] font-medium transition-colors ${
-                        userStatuses[activeCard.id] === 'WISHLIST'
-                          ? 'bg-[#FF3B30] text-white border-[#D70015]'
-                          : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
-                      }`}
-                    >
-                      <Heart className="h-3.5 w-3.5" />
-                      Want
-                    </button>
                   </div>
-                  {userStatuses[activeCard.id] && (
-                    <button
-                      onClick={() => setCardStatus(activeCard.id, null)}
-                      className="w-full text-[11px] text-[#6E6E73] hover:text-[#1D1D1F]"
-                    >
-                      Remove status
-                    </button>
+
+                  {!isEditingModalCard ? (
+                    <dl className="mt-4 space-y-2.5 text-[12px]">
+                      {getFieldsForCategory(activeCard.categoryId, activeCard.albumId)
+                        .filter((f) => f.enabled)
+                        .map((field) => (
+                          <div key={field.key} className="flex justify-between gap-4">
+                            <dt className="text-[#6E6E73] shrink-0">{field.label}</dt>
+                            <dd className="font-medium text-[#1D1D1F] text-right">
+                              {getCardFieldValue(activeCard, field.key)}
+                            </dd>
+                          </div>
+                        ))}
+                    </dl>
+                  ) : (
+                    (() => {
+                      const configKey = getInfoConfigKey(activeCard.categoryId, activeCard.albumId);
+                      const fields = getFieldsForCategory(activeCard.categoryId, activeCard.albumId);
+                      const updateCardField = (key, val) => {
+                        setPhotocards((prev) =>
+                          prev.map((c) => (c.id === activeCard.id ? { ...c, [key]: val } : c))
+                        );
+                        setActiveCard((prev) => (prev ? { ...prev, [key]: val } : prev));
+                      };
+                      return (
+                        <div className="mt-3 space-y-2 text-[12px]">
+                          {fields.map((field, idx) => (
+                            <div key={field.key} className="flex items-center gap-1.5">
+                              <input
+                                type="checkbox"
+                                checked={field.enabled}
+                                onChange={(e) => {
+                                  const next = [...fields];
+                                  next[idx] = { ...next[idx], enabled: e.target.checked };
+                                  saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
+                                }}
+                                className="h-3.5 w-3.5 accent-[#007AFF] shrink-0"
+                                title="Show or hide this field"
+                              />
+                              <input
+                                type="text"
+                                value={field.label}
+                                onChange={(e) => {
+                                  const next = [...fields];
+                                  next[idx] = { ...next[idx], label: e.target.value };
+                                  saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
+                                }}
+                                placeholder="Label"
+                                className="w-24 shrink-0 rounded border border-[#D1D1D6] bg-[#F5F5F7] px-1.5 py-0.5 text-[11px] font-medium text-[#6E6E73] focus:outline-none focus:border-[#007AFF] focus:bg-white focus:text-[#1D1D1F]"
+                              />
+                              <input
+                                type="text"
+                                list={`kjt-list-${field.key}`}
+                                value={
+                                  field.key === 'album'
+                                    ? activeCard.era || getAlbum(activeCard.albumId)?.title || ''
+                                    : field.key === 'type'
+                                    ? activeCard.notes || ''
+                                    : activeCard[field.key] || ''
+                                }
+                                onChange={(e) => {
+                                  const targetKey =
+                                    field.key === 'album'
+                                      ? 'era'
+                                      : field.key === 'type'
+                                      ? 'notes'
+                                      : field.key;
+                                  updateCardField(targetKey, e.target.value);
+                                }}
+                                onBlur={(e) => rememberFieldValue(field.key, e.target.value)}
+                                placeholder={`${field.label}...`}
+                                className="flex-1 min-w-0 rounded border border-[#C7C7CC] px-1.5 py-0.5 text-[11px] font-medium text-[#1D1D1F] focus:outline-none focus:border-[#007AFF]"
+                              />
+                              <datalist id={`kjt-list-${field.key}`}>
+                                {getSuggestionsForField(field.key).map((opt) => (
+                                  <option key={opt} value={opt} />
+                                ))}
+                              </datalist>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  const next = fields.filter((_, i) => i !== idx);
+                                  saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
+                                }}
+                                className="p-0.5 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded shrink-0"
+                                title="Remove field"
+                              >
+                                <Trash2 className="h-3 w-3" />
+                              </button>
+                            </div>
+                          ))}
+                          <div className="flex items-center gap-1.5 pt-2 border-t border-[#E5E5EA]">
+                            <input
+                              type="text"
+                              value={modalNewFieldLabel}
+                              onChange={(e) => setModalNewFieldLabel(e.target.value)}
+                              placeholder="New field label..."
+                              className="flex-1 rounded border border-[#C7C7CC] px-2 py-1 text-[11px] focus:outline-none focus:border-[#007AFF]"
+                            />
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const label = modalNewFieldLabel.trim();
+                                if (!label) return;
+                                const key = label.toLowerCase().replace(/[^a-z0-9]+/g, '_');
+                                const next = [...fields, { key, label, enabled: true }];
+                                saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
+                                setModalNewFieldLabel('');
+                              }}
+                              className="inline-flex items-center gap-1 rounded bg-[#007AFF] px-2 py-1 text-[11px] font-medium text-white hover:bg-[#0062CC]"
+                            >
+                              <Plus className="h-3 w-3" /> Add
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })()
                   )}
                 </div>
               </div>
