@@ -4963,7 +4963,7 @@ export default function App() {
         </div>
 
         {/* Classic macOS Finder label */}
-        <div className="mt-1.5 px-1 w-full text-center leading-none">
+        <div className="mt-1 px-1 w-full flex flex-col items-center text-center leading-none">
           {card.categoryId === 'albums' || card.categoryId === 'solo-albums' ? (
             <div
               className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
@@ -4983,39 +4983,39 @@ export default function App() {
           ) : card.categoryId === 'pobs' || card.categoryId === 'solo-pobs' ? (
             <>
               <div
-                className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
+                className={`max-w-full truncate rounded-[4px] px-2 py-0 text-[11px] font-medium leading-[1.15] transition-colors ${
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
                 {card.store}
               </div>
-              <div className="text-[10px] text-[#6E6E73] truncate leading-none mt-0.5">
+              <div className="max-w-full text-[10px] text-[#6E6E73] truncate leading-[1.15] mt-0">
                 {card.notes || card.subcategory}
               </div>
             </>
           ) : card.categoryId === 'special' ? (
             <>
               <div
-                className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
+                className={`max-w-full truncate rounded-[4px] px-2 py-0 text-[11px] font-medium leading-[1.15] transition-colors ${
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
                 {getAlbum(card.albumId)?.title || card.era}
               </div>
-              <div className="text-[10px] text-[#6E6E73] truncate leading-none mt-0.5">
+              <div className="max-w-full text-[10px] text-[#6E6E73] truncate leading-[1.15] mt-0">
                 {card.notes || card.subcategory}
               </div>
             </>
           ) : (
             <>
               <div
-                className={`inline-block max-w-full truncate rounded-[4px] px-2 py-0.5 text-[11px] font-medium leading-[1.2] transition-colors ${
+                className={`max-w-full truncate rounded-[4px] px-2 py-0 text-[11px] font-medium leading-[1.15] transition-colors ${
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
                 Kim Jiwoong
               </div>
-              <div className="text-[10px] text-[#6E6E73] truncate leading-none mt-0.5">{card.name}</div>
+              <div className="max-w-full text-[10px] text-[#6E6E73] truncate leading-[1.15] mt-0">{card.name}</div>
             </>
           )}
         </div>
@@ -5386,7 +5386,7 @@ export default function App() {
 
                   <div>
                     <h2 className="text-[13px] font-semibold text-[#1D1D1F] mb-3">Recently Added</h2>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+                    <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-2.5">
                       {albums.map((album) => {
                         const albumCards = photocards.filter((c) => c.albumId === album.id);
                         if (albumCards.length === 0) return null;
@@ -5413,14 +5413,14 @@ export default function App() {
                               <img
                                 src={topCard.frontImage}
                                 alt={album.title}
-                                className="relative z-10 w-[94%] h-[94%] ml-auto rounded-xl object-cover border border-[#D1D1D6] bg-white shadow-md transition-transform duration-300 group-hover:-translate-y-1"
+                                className="relative z-10 w-[94%] h-[94%] ml-auto rounded-lg object-cover border border-[#D1D1D6] bg-white shadow-sm transition-transform duration-300 group-hover:-translate-y-1"
                               />
                             </div>
-                            <div className="mt-2.5 text-center">
-                              <div className="text-[12px] font-semibold text-[#1D1D1F] truncate">
+                            <div className="mt-1.5 text-center">
+                              <div className="text-[11px] font-semibold text-[#1D1D1F] truncate">
                                 {album.title}
                               </div>
-                              <div className="text-[11px] text-[#6E6E73]">
+                              <div className="text-[10px] text-[#6E6E73]">
                                 {albumCards.length} {albumCards.length === 1 ? 'photocard' : 'photocards'}
                               </div>
                             </div>
