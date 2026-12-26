@@ -3578,7 +3578,7 @@ export default function App() {
 
     // Save to Supabase so it persists across reloads and future deploys
     try {
-      await fetch(`${SUPABASE_URL}/rest/v1/photocards`, {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/photocards`, {
         method: 'POST',
         headers: { ...sbHeaders(currentUser?.token), Prefer: 'return=minimal' },
         body: JSON.stringify({
@@ -3600,8 +3600,17 @@ export default function App() {
           back_image: created.backImage
         })
       });
+
+      if (!res.ok) {
+        const errText = await res.text();
+        console.error('Supabase error saving photocard:', res.status, errText);
+        showToast(`Erro ao salvar no Supabase (${res.status})`);
+        return;
+      }
     } catch (err) {
       console.error('Error saving photocard to Supabase:', err);
+      showToast('Erro de rede ao salvar no Supabase');
+      return;
     }
 
     setPhotocards((prev) => [created, ...prev]);
@@ -3625,13 +3634,21 @@ export default function App() {
     const created = { id, name: newCatName.trim(), description: newCatDesc.trim() };
 
     try {
-      await fetch(`${SUPABASE_URL}/rest/v1/categories`, {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/categories`, {
         method: 'POST',
         headers: { ...sbHeaders(currentUser?.token), Prefer: 'return=minimal' },
         body: JSON.stringify(created)
       });
+      if (!res.ok) {
+        const errText = await res.text();
+        console.error('Supabase error saving category:', res.status, errText);
+        showToast(`Erro ao salvar categoria (${res.status})`);
+        return;
+      }
     } catch (err) {
       console.error('Error saving category to Supabase:', err);
+      showToast('Erro de rede ao salvar categoria');
+      return;
     }
 
     setCategories((prev) => [...prev, created]);
@@ -3654,7 +3671,7 @@ export default function App() {
     };
 
     try {
-      await fetch(`${SUPABASE_URL}/rest/v1/albums`, {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/albums`, {
         method: 'POST',
         headers: { ...sbHeaders(currentUser?.token), Prefer: 'return=minimal' },
         body: JSON.stringify({
@@ -3666,8 +3683,16 @@ export default function App() {
           versions: created.versions
         })
       });
+      if (!res.ok) {
+        const errText = await res.text();
+        console.error('Supabase error saving album:', res.status, errText);
+        showToast(`Erro ao salvar álbum (${res.status})`);
+        return;
+      }
     } catch (err) {
       console.error('Error saving album to Supabase:', err);
+      showToast('Erro de rede ao salvar álbum');
+      return;
     }
 
     setAlbums((prev) => [created, ...prev]);
