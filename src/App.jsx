@@ -4486,7 +4486,6 @@ export default function App() {
           </button>
           <div className="hidden sm:flex items-center gap-4 text-[#1D1D1F]/85">
             <button onClick={() => { setActivePage('home'); resetFilters(); }} className="hover:text-[#007AFF]">Home</button>
-            <button onClick={() => { setActivePage('albums'); resetFilters(); }} className="hover:text-[#007AFF]">Albums</button>
           </div>
         </div>
 
@@ -4786,11 +4785,11 @@ export default function App() {
               {activePage !== 'home' && activePage !== 'admin' && (
                 <div className="space-y-4">
                   {/* Inline Filter Bar */}
-                  <div className="flex flex-wrap items-center gap-2 pb-3 border-b border-[#E5E5EA]">
+                  <div className="flex flex-wrap lg:flex-nowrap items-center gap-2 pb-3 border-b border-[#E5E5EA]">
                     <select
                       value={sortOrder}
                       onChange={(e) => setSortOrder(e.target.value)}
-                      className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1 text-[12px] text-[#1D1D1F]"
+                      className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1 text-[12px] text-[#1D1D1F] shrink-0"
                     >
                       <option value="recent">Recently Added</option>
                       <option value="oldest">Oldest First</option>
@@ -4798,33 +4797,41 @@ export default function App() {
                     <select
                       value={selectedAlbumId}
                       onChange={(e) => setSelectedAlbumId(e.target.value)}
-                      className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1 text-[12px] text-[#1D1D1F]"
+                      className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1 text-[12px] text-[#1D1D1F] max-w-[280px] sm:max-w-[330px] truncate"
                     >
-                      <option value="ALL">All Albums</option>
-                      {albums.map((a) => (
-                        <option key={a.id} value={a.id}>{a.title}</option>
-                      ))}
+                      <option value="ALL">Category</option>
+                      {albums
+                        .filter((a) => {
+                          if (activePage === 'special') return BROADCAST_SPECIAL_ALBUM_IDS.includes(a.id);
+                          if (activePage === 'fancon-tour') return FANCON_TOUR_ALBUM_IDS.includes(a.id);
+                          if (activePage === 'merch-collabs') return MERCH_COLLABS_ALBUM_IDS.includes(a.id);
+                          if (activePage === 'albums' || activePage === 'pobs') {
+                            return (
+                              a.id !== 'special' &&
+                              !FANCON_TOUR_ALBUM_IDS.includes(a.id) &&
+                              !MERCH_COLLABS_ALBUM_IDS.includes(a.id)
+                            );
+                          }
+                          return true;
+                        })
+                        .map((a) => (
+                          <option key={a.id} value={a.id}>{a.title}</option>
+                        ))}
                     </select>
-                    <select
-                      value={selectedStore}
-                      onChange={(e) => setSelectedStore(e.target.value)}
-                      className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1 text-[12px] text-[#1D1D1F]"
-                    >
-                      <option value="ALL">All Stores</option>
-                      {uniqueStores.map((s) => (
-                        <option key={s} value={s}>{s}</option>
-                      ))}
-                    </select>
-                    {(sortOrder !== 'recent' || selectedAlbumId !== 'ALL' || selectedStore !== 'ALL' || searchQuery) && (
-                      <button
-                        onClick={resetFilters}
-                        className="text-[11px] font-medium text-[#007AFF] hover:underline ml-1"
+                    {activePage === 'pobs' && (
+                      <select
+                        value={selectedStore}
+                        onChange={(e) => setSelectedStore(e.target.value)}
+                        className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1 text-[12px] text-[#1D1D1F] max-w-[170px] sm:max-w-[190px] truncate"
                       >
-                        Clear filters
-                      </button>
+                        <option value="ALL">Stores</option>
+                        {uniqueStores.map((s) => (
+                          <option key={s} value={s}>{s}</option>
+                        ))}
+                      </select>
                     )}
 
-                    <div className="ml-auto flex items-center gap-2">
+                    <div className="flex items-center gap-2 shrink-0">
                       <select
                         value={selectionMode ? 'select' : 'off'}
                         onChange={(e) => {
@@ -4840,9 +4847,9 @@ export default function App() {
                         }}
                         className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1 text-[12px] text-[#1D1D1F]"
                       >
-                        <option value="off">Mark cards</option>
+                        <option value="off">Select</option>
                         <option value="select">
-                          {selectionMode ? `Selecting (${selectedCardIds.length})` : 'Select cards...'}
+                          {selectionMode ? `Selecting (${selectedCardIds.length})` : 'Select Multiple'}
                         </option>
                         {selectionMode && selectedCardIds.length > 0 && (
                           <>
@@ -4852,6 +4859,14 @@ export default function App() {
                           </>
                         )}
                       </select>
+                      {(sortOrder !== 'recent' || selectedAlbumId !== 'ALL' || selectedStore !== 'ALL' || searchQuery) && (
+                        <button
+                          onClick={resetFilters}
+                          className="text-[11px] font-medium text-[#007AFF] hover:underline shrink-0"
+                        >
+                          Clear Filters
+                        </button>
+                      )}
                       <span className="text-[11px] text-[#8E8E93]">
                         {filteredCards.length} item(s)
                       </span>
@@ -4927,7 +4942,14 @@ export default function App() {
                         if (activePage !== 'merch-collabs' && MERCH_COLLABS_ALBUM_IDS.includes(album.id)) return null;
                         if (selectedAlbumId !== 'ALL' && selectedAlbumId !== album.id) return null;
                         const groupCards = filteredCards.filter((c) => c.albumId === album.id);
-                        const alwaysShowAllEras = activePage === 'albums' || activePage === 'pobs' || activePage === 'special' || activePage === 'fancon-tour' || activePage === 'merch-collabs';
+                        const hasActiveFilter = Boolean(searchQuery.trim()) || selectedStore !== 'ALL';
+                        const alwaysShowAllEras =
+                          !hasActiveFilter &&
+                          (activePage === 'albums' ||
+                            activePage === 'pobs' ||
+                            activePage === 'special' ||
+                            activePage === 'fancon-tour' ||
+                            activePage === 'merch-collabs');
                         if (groupCards.length === 0 && !alwaysShowAllEras) return null;
                         const isCollapsed = !!collapsedAlbums[album.id];
                         return (
