@@ -71,6 +71,7 @@ const INITIAL_STORES = [
   'Starriver',
   'House Of Kpop',
   'Tower Records',
+  'HMV',
   'Yes24',
   'Music & Drama',
   'Yizhiyu',
@@ -558,8 +559,10 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-yy-1', 'Tower Records Pre-Order Benefit', 'yura-yura', 'YURA YURA', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2024, 'TOWER • POB', ['#FCE7F3', '#FFF1F2', '#BE185D']],
     ['pc-pob-yy-2', 'Tower Records Lucky Draw', 'yura-yura', 'YURA YURA', 'Photobook', 'Lucky Draw', 'Tower Records', 2024, 'TOWER • LD', ['#FBCFE8', '#FDF2F8', '#9D174D']],
     ['pc-pob-yy-3', 'Tower Records Lucky Draw', 'yura-yura', 'YURA YURA', 'Photobook', 'Lucky Draw', 'Tower Records', 2024, 'TOWER • LD', ['#FFE4E6', '#FFF1F2', '#9F1239']],
-    ['pc-pob-yy-4', 'Japan Fanclub', 'yura-yura', 'YURA YURA', 'Photobook', 'Fanclub', 'Japan Fanclub', 2024, 'JP FANCLUB', ['#FCE7F3', '#FFF1F2', '#BE185D']],
-    ['pc-pob-yy-5', 'Japan Fanclub', 'yura-yura', 'YURA YURA', 'Photobook', 'Fanclub', 'Japan Fanclub', 2024, 'JP FANCLUB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-yy-4', 'HMV Pre-Order Benefit', 'yura-yura', 'YURA YURA', 'Photobook', 'Pre-Order Benefit', 'HMV', 2024, 'HMV • POB', ['#FCE7F3', '#FFF1F2', '#BE185D']],
+    ['pc-pob-yy-5', 'HMV Lucky Draw', 'yura-yura', 'YURA YURA', 'Photobook', 'Lucky Draw', 'HMV', 2024, 'HMV • LD', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-yy-6', 'Japan Fanclub', 'yura-yura', 'YURA YURA', 'Photobook', 'Loterry', 'Japan Fanclub', 2024, 'JP FANCLUB', ['#FCE7F3', '#FFF1F2', '#BE185D']],
+    ['pc-pob-yy-7', 'Japan Fanclub', 'yura-yura', 'YURA YURA', 'Photobook', 'Loterry', 'Japan Fanclub', 2024, 'JP FANCLUB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
     ['pc-pob-yhmah-1', 'Makestar Pre-Order Benefit', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2024, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
     ['pc-pob-yhmah-2', 'Makestar Pre-Order Benefit', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2024, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
     ['pc-pob-yhmah-3', 'Makestar Pre-Order Benefit', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2024, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
@@ -601,10 +604,10 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-yhmah-39', 'Counting Stars Videocall', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Videocall', 'Counting Stars', 2024, 'COUNTING STARS • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
     ['pc-pob-yhmah-40', 'Counting Stars Videocall', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Videocall', 'Counting Stars', 2024, 'COUNTING STARS • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
     ['pc-pob-yhmah-41', 'Counting Stars Fansign Winner', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Fansign', 'Counting Stars China', 2024, 'COUNTING STARS CN • FS', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-yhmah-42', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '2 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-yhmah-43', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '3 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46']],
-    ['pc-pob-yhmah-44', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '4 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59']],
-    ['pc-pob-yhmah-45', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '5 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46']],
+    ['pc-pob-yhmah-42', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '2 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-yhmah-43', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '3 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-yhmah-44', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '4 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59']],
+    ['pc-pob-yhmah-45', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '5 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46']],
     ['pc-pob-yhmah-46', 'Japan Venue Limited', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D']],
     ['pc-pob-yhmah-47', 'Japan Venue Limited', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D']],
     ['pc-pob-yhmah-48', 'Japan Venue Limited', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D']],
@@ -660,15 +663,228 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-cp-29', 'Withmuu Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Withmuu', 2024, 'WITHMUU • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
     ['pc-pob-cp-30', 'Withmuu Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Withmuu', 2024, 'WITHMUU • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
     ['pc-pob-cp-31', 'Withmuu Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Zerose Version', 'Lucky Draw', 'Withmuu', 2024, 'WITHMUU • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
-    ['pc-pob-pz-1', 'Tower Records POB', 'prezent', 'PREZENT', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2025, 'TOWER • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
-    ['pc-pob-pz-2', 'Aladdin Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Aladdin', 2025, 'ALADDIN • LD', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-pz-3', 'K-Monstar POB', 'prezent', 'PREZENT', 'Digipack', 'Pre-Order Benefit', 'K-Monstar', 2025, 'K-MONSTAR • POB', ['#FDE68A', '#FFFBEB', '#92400E']],
-    ['pc-pob-bp-1', 'Soundwave POB', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    ['pc-pob-bp-2', 'Withmuu Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD', ['#99F6E4', '#F0FDFA', '#115E59']],
-    ['pc-pob-bp-3', 'Ktown4u POB', 'blue-paradise', 'BLUE PARADISE', 'Digipack', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#BAE6FD', '#F0F9FF', '#0369A1']],
-    ['pc-pob-nsn-1', 'Soundwave POB', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FECDD3', '#FFF1F2', '#9F1239']],
-    ['pc-pob-nsn-2', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD', ['#E2E8F0', '#F8FAFC', '#1E293B']],
-    ['pc-pob-nsn-3', 'MMT POB', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Pre-Order Benefit', 'MMT', 2025, 'MMT • POB', ['#FDE68A', '#FFFBEB', '#92400E']],
+    ['pc-pob-cp-32', 'Everline Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Everline', 2024, 'EVERLINE • POB', ['#E2E8F0', '#F8FAFC', '#334155']],
+    ['pc-pob-cp-33', 'Everline Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Everline', 2024, 'EVERLINE • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-cp-34', 'Everline Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Everline', 2024, 'EVERLINE • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-pob-cp-35', 'Everline Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Zerose Version', 'Lucky Draw', 'Everline', 2024, 'EVERLINE • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
+    ['pc-pob-cp-36', 'Makestar Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2024, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-cp-37', 'Makestar Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Makestar', 2024, 'MAKESTAR • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-cp-38', 'Makestar Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Makestar', 2024, 'MAKESTAR • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-cp-39', 'Makestar Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Makestar', 2024, 'MAKESTAR • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-pob-cp-40', 'Makestar Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Zerose Version', 'Lucky Draw', 'Makestar', 2024, 'MAKESTAR • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
+    ['pc-pob-cp-41', 'Tower Records Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2024, 'TOWER • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
+    ['pc-pob-cp-42', 'Music Plant Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2024, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-cp-43', 'Jump Up Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Jump Up', 2024, 'JUMP UP • POB', ['#FED7AA', '#FFF7ED', '#9A3412']],
+    ['pc-pob-cp-44', 'Starriver Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2024, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-cp-45', 'QQ Music Starlight Card', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • STARLIGHT', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-cp-46', 'Music Art Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Art', 2024, 'MUSIC ART • POB', ['#C7D2FE', '#EEF2FF', '#3730A3']],
+    ['pc-pob-cp-47', 'Music Art Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Music Art', 2024, 'MUSIC ART • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-cp-48', 'Music Art Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Music Art', 2024, 'MUSIC ART • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-pob-cp-49', 'Music Art Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Zerose Version', 'Lucky Draw', 'Music Art', 2024, 'MUSIC ART • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
+    ['pc-pob-cp-50', 'Music Plant Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2024, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-cp-51', 'Music Plant Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Music Plant', 2024, 'MUSIC PLANT • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-cp-52', 'Music Plant Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Music Plant', 2024, 'MUSIC PLANT • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-pob-cp-53', 'Music Plant Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Zerose Version', 'Lucky Draw', 'Music Plant', 2024, 'MUSIC PLANT • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
+    ['pc-pob-cp-54', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '2 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-cp-55', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '3 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-cp-56', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '4 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59']],
+    ['pc-pob-cp-57', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '5 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46']],
+    ['pc-pob-cp-58', 'Starriver Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2024, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-cp-59', 'Starriver Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Starriver', 2024, 'STARRIVER • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-cp-60', 'Starriver Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Starriver', 2024, 'STARRIVER • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-cp-61', 'House Of Kpop Fansign', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Fansign', 'House Of Kpop', 2024, 'HOUSE OF KPOP • FS', ['#E0E7FF', '#EEF2FF', '#3730A3'], undefined, 'Singapure'],
+    ['pc-pob-cp-62', 'House Of Kpop Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'House Of Kpop', 2024, 'HOUSE OF KPOP • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Singapure'],
+    ['pc-pob-cp-63', 'House Of Kpop Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'House Of Kpop', 2024, 'HOUSE OF KPOP • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Singapure'],
+    ['pc-pob-cp-64', 'Japan Retail Stores', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Japan Retail Stores', 2024, 'JP RETAIL • POB', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-cp-65', 'Japan Retail Stores', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Japan Retail Stores', 2024, 'JP RETAIL • POB', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-cp-66', 'Yes24 Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yes24', 2024, 'YES24 • POB', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-cp-67', 'Yes24 Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yes24', 2024, 'YES24 • POB', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-cp-68', 'Music & Drama Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music & Drama', 2024, 'MUSIC & DRAMA • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
+    ['pc-pob-cp-69', 'Music & Drama Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Music & Drama', 2024, 'MUSIC & DRAMA • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-cp-70', 'Yizhiyu Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2024, 'YIZHIYU • VC 1.0', ['#FDE68A', '#FFFBEB', '#78350F'], '1.0', 'China'],
+    ['pc-pob-cp-71', 'Yizhiyu Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2024, 'YIZHIYU • VC 2.0', ['#FDE68A', '#FFFBEB', '#78350F'], '2.0', 'China'],
+    ['pc-pob-cp-71a', 'Japan Venue Limited', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-cp-71b', 'Japan Venue Limited', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-cp-72', 'Tower Records Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2024, 'TOWER • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
+    ['pc-pob-cp-73', 'Blue Dream Media Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Blue Dream Media', 2024, 'BDM • POB', ['#BAE6FD', '#F0F9FF', '#0369A1']],
+    ['pc-pob-cp-74', 'Plus Chat Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Plus Chat', 2024, 'PLUS CHAT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-cp-75', 'Aladdin Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Aladdin', 2024, 'ALADDIN • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-cp-76', 'Everline Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Everline', 2024, 'EVERLINE • POB', ['#E2E8F0', '#F8FAFC', '#334155']],
+    ['pc-pob-cp-77', 'MMT Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'MMT', 2024, 'MMT • POB', ['#FDE68A', '#FFFBEB', '#92400E']],
+    ['pc-pob-cp-78', 'Olive Young Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Olive Young', 2024, 'OLIVE YOUNG • POB', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-cp-79', 'GS25 Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'GS25', 2024, 'GS25 • POB', ['#99F6E4', '#F0FDFA', '#115E59']],
+    ['pc-pob-cp-80', 'Yetimall Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yetimall', 2024, 'YETIMALL • POB', ['#DBEAFE', '#EFF6FF', '#1E40AF'], undefined, 'China'],
+    ['pc-pob-cp-81', '4Nologue Fansign', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Fansign', '4Nologue', 2024, '4NOLOGUE • FS', ['#FED7AA', '#FFF7ED', '#9A3412'], undefined, 'Bangkok'],
+    ['pc-pob-cp-82', 'K-Monstar Fansign', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Fansign', 'K-Monstar', 2024, 'K-MONSTAR • FS', ['#FDE68A', '#FFFBEB', '#92400E'], undefined, 'Jakarta'],
+    ['pc-pob-pz-1', 'Tower Records Pre-Order Benefit', 'prezent', 'PREZENT', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2025, 'TOWER • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
+    ['pc-pob-pz-2', 'Tower Records Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B']],
+    ['pc-pob-pz-3', 'Tower Records Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B']],
+    ['pc-pob-pz-4', 'HMV Pre-Order Benefit', 'prezent', 'PREZENT', 'Photobook', 'Pre-Order Benefit', 'HMV', 2025, 'HMV • POB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-pz-5', 'HMV Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'HMV', 2025, 'HMV • LD', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-pz-6', 'Japan Retail Stores Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-pz-7', 'Japan Retail Stores Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-pz-8', 'Japan Retail Stores Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-pz-9', 'Japan Venue Limited', 'prezent', 'PREZENT', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2025, 'JP VENUE • OFFLINE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
+    ['pc-pob-pz-10', 'Japan Venue Limited', 'prezent', 'PREZENT', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2025, 'JP VENUE • OFFLINE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
+    ['pc-pob-pz-11', 'Japan Venue Limited', 'prezent', 'PREZENT', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2025, 'JP VENUE • OFFLINE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
+    ['pc-pob-pz-12', 'Japan Fanclub', 'prezent', 'PREZENT', 'Photobook', 'Loterry', 'Japan Fanclub', 2025, 'JP FANCLUB', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-pz-13', 'Japan Fanclub', 'prezent', 'PREZENT', 'Photobook', 'Loterry', 'Japan Fanclub', 2025, 'JP FANCLUB', ['#FBCFE8', '#FDF2F8', '#9D174D'], undefined, 'Japan'],
+    ['pc-pob-pz-14', 'Japan Serial Prize', 'prezent', 'PREZENT', 'Photobook', 'Loterry Signed Prize', 'Japan Serial Prize', 2025, 'JP SERIAL PRIZE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
+    // Blue Paradise - Apple Music
+    ['pc-pob-bp-1', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-bp-2', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-bp-3', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-bp-4', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-bp-5', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-bp-6', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0'],
+    ['pc-pob-bp-7', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 4.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '4.0'],
+    ['pc-pob-bp-8', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp-9', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Digipack', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-pob-bp-10', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Zerose Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
+    ['pc-pob-bp-11', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Key Cap Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD KEYCAP', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    // Blue Paradise - Makestar
+    ['pc-pob-bp-12', 'Makestar Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp-13', 'Makestar Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-bp-14', 'Makestar Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-bp-15', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp-16', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Zerose Version', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
+    ['pc-pob-bp-17', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Special Gift', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • GIFT', ['#FEF08A', '#FEFCE8', '#854D0E']],
+    // Blue Paradise - Starriver (Region: China)
+    ['pc-pob-bp-18', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-bp-19', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-bp-20', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-bp-21', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0', 'China'],
+    ['pc-pob-bp-22', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0', 'China'],
+    ['pc-pob-bp-23', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0', 'China'],
+    ['pc-pob-bp-24', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 4.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '4.0', 'China'],
+    // Blue Paradise - Withmuu
+    ['pc-pob-bp-25', 'Withmuu Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-pob-bp-26', 'Withmuu Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-pob-bp-27', 'Withmuu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-bp-28', 'Withmuu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-bp-29', 'Withmuu Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD PB', ['#99F6E4', '#F0FDFA', '#115E59']],
+    ['pc-pob-bp-30', 'Withmuu Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Digipack', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD DIGI', ['#BAE6FD', '#F0F9FF', '#0369A1']],
+    // Blue Paradise - Yizhiyu (Region: China)
+    ['pc-pob-bp-31', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 1.0', ['#FDE68A', '#FFFBEB', '#78350F'], '1.0', 'China'],
+    ['pc-pob-bp-32', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 2.0', ['#FDE68A', '#FFFBEB', '#78350F'], '2.0', 'China'],
+    ['pc-pob-bp-33', 'Yizhiyu Fansign', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign', 'Yizhiyu', 2025, 'YIZHIYU • FS', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    ['pc-pob-bp-34', 'Yizhiyu Fansign Winner', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign Winner', 'Yizhiyu', 2025, 'YIZHIYU • WINNER', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    ['pc-pob-bp-35', 'Yizhiyu Photo Event', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Photo Event', 'Yizhiyu', 2025, 'YIZHIYU • PHOTO', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    // Blue Paradise - QQ Music (Region: China)
+    ['pc-pob-bp-36', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '2 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    ['pc-pob-bp-37', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '3 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46'], undefined, 'China'],
+    ['pc-pob-bp-38', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '4 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59'], undefined, 'China'],
+    ['pc-pob-bp-39', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '5 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46'], undefined, 'China'],
+    ['pc-pob-bp-40', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', 'Group', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • GROUP', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    // Blue Paradise - Soundwave
+    ['pc-pob-bp-41', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
+    ['pc-pob-bp-42', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
+    ['pc-pob-bp-43', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
+    ['pc-pob-bp-44', 'Soundwave Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Soundwave', 2025, 'SOUNDWAVE • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    // Blue Paradise - Tower Records & Japan Retail Stores
+    ['pc-pob-bp-45', 'Tower Records Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
+    ['pc-pob-bp-46', 'Tower Records Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
+    ['pc-pob-bp-47', 'Japan Retail Stores Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-bp-48', 'Japan Retail Stores Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    // Blue Paradise - Ktown4u & Other Stores
+    ['pc-pob-bp-49', 'Ktown4u Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-pob-bp-50', 'Ktown4u Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-pob-bp-51', 'Plus Chat Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Plus Chat', 2025, 'PLUS CHAT • LD', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-bp-52', 'Yes24 Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yes24', 2025, 'YES24 • POB', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-bp-53', 'Music Art Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Art', 2025, 'MUSIC ART • POB', ['#C7D2FE', '#EEF2FF', '#3730A3']],
+    ['pc-pob-bp-54', 'Music Korea Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Korea', 2025, 'MUSIC KOREA • POB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-bp-55', 'Music Plant Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2025, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-bp-56', 'Target Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Target', 2025, 'TARGET • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
+    ['pc-pob-bp-57', 'Barnes & Noble Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Barnes & Noble', 2025, 'B&N • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-bp-58', 'Japan Serial Prize', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Loterry Signed Prize', 'Japan Serial Prize', 2025, 'JP SERIAL PRIZE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
+    // Never Say Never - Makestar
+    ['pc-pob-nsn-1', 'Makestar Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-nsn-2', 'Makestar Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-nsn-3', 'Makestar Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-nsn-4', 'Makestar Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-nsn-5', 'Makestar Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-nsn-6', 'Makestar Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-pob-nsn-7', 'Makestar Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Set Version', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD SET', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
+    ['pc-pob-nsn-8', 'Makestar Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Makestar', 2025, 'MAKESTAR • FS', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    ['pc-pob-nsn-9', 'Makestar Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Makestar', 2025, 'MAKESTAR • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E'], undefined, 'Shanghai'],
+    // Never Say Never - Muuve
+    ['pc-pob-nsn-10', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#FED7AA', '#FFF7ED', '#9A3412'], undefined, 'Bangkok'],
+    ['pc-pob-nsn-11', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E'], undefined, 'Bangkok'],
+    ['pc-pob-nsn-12', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#DDD6FE', '#F5F3FF', '#5B21B6'], undefined, 'Kuala Lumpur'],
+    ['pc-pob-nsn-13', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#C7D2FE', '#EEF2FF', '#3730A3'], undefined, 'Kuala Lumpur'],
+    ['pc-pob-nsn-14', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#BAE6FD', '#F0F9FF', '#075985'], undefined, 'Singapore'],
+    ['pc-pob-nsn-15', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], undefined, 'Singapore'],
+    ['pc-pob-nsn-16', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#FBCFE8', '#FDF2F8', '#9D174D'], undefined, 'Hong Kong'],
+    ['pc-pob-nsn-17', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Hong Kong'],
+    // Never Say Never - Apple Music
+    ['pc-pob-nsn-18', 'Apple Music Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-nsn-19', 'Apple Music Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-nsn-20', 'Apple Music Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-nsn-21', 'Apple Music Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-nsn-22', 'Apple Music Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-nsn-23', 'Apple Music Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-pob-nsn-24', 'Apple Music Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Set Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD SET', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
+    // Never Say Never - Starriver
+    ['pc-pob-nsn-25', 'Starriver Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-nsn-26', 'Starriver Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-nsn-27', 'Starriver Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0', 'China'],
+    ['pc-pob-nsn-28', 'Starriver Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0', 'China'],
+    ['pc-pob-nsn-29', 'Starriver Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0', 'China'],
+    ['pc-pob-nsn-30', 'Starriver Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Starriver', 2025, 'STARRIVER • FS', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    ['pc-pob-nsn-31', 'Starriver Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Starriver', 2025, 'STARRIVER • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E'], undefined, 'Shanghai'],
+    // Never Say Never - Withmuu
+    ['pc-pob-nsn-32', 'Withmuu Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-pob-nsn-33', 'Withmuu Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-pob-nsn-34', 'Withmuu Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-nsn-35', 'Withmuu Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-nsn-36', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD PB', ['#99F6E4', '#F0FDFA', '#115E59']],
+    ['pc-pob-nsn-37', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD DIGI', ['#BAE6FD', '#F0F9FF', '#0369A1']],
+    ['pc-pob-nsn-38', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Set Version', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD SET', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
+    // Never Say Never - Music Plant
+    ['pc-pob-nsn-39', 'Music Plant Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2025, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-nsn-40', 'Music Plant Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2025, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-nsn-41', 'Music Plant Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Music Plant', 2025, 'MUSIC PLANT • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-nsn-42', 'Music Plant Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Music Plant', 2025, 'MUSIC PLANT • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    // Never Say Never - QQ Music
+    ['pc-pob-nsn-43', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '2 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    ['pc-pob-nsn-44', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '3 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46'], undefined, 'China'],
+    ['pc-pob-nsn-45', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '4 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59'], undefined, 'China'],
+    ['pc-pob-nsn-46', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '5 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46'], undefined, 'China'],
+    // Never Say Never - Plus Chat
+    ['pc-pob-nsn-47', 'Plus Chat Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Plus Chat', 2025, 'PLUS CHAT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-nsn-48', 'Plus Chat Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Plus Chat', 2025, 'PLUS CHAT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
+    ['pc-pob-nsn-49', 'Plus Chat Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Plus Chat', 2025, 'PLUS CHAT • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-nsn-50', 'Plus Chat Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Plus Chat', 2025, 'PLUS CHAT • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    // Never Say Never - Soundwave
+    ['pc-pob-nsn-51', 'Soundwave Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
+    ['pc-pob-nsn-52', 'Soundwave Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
+    ['pc-pob-nsn-53', 'Soundwave Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Soundwave', 2025, 'SOUNDWAVE • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    // Never Say Never - Mnet Plus Merch
+    ['pc-pob-nsn-54', 'Mnet Plus Merch Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Mnet Plus Merch', 2025, 'MNET PLUS • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
+    ['pc-pob-nsn-55', 'Mnet Plus Merch Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Mnet Plus Merch', 2025, 'MNET PLUS • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
+    ['pc-pob-nsn-56', 'Mnet Plus Merch Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Mnet Plus Merch', 2025, 'MNET PLUS • LD', ['#C7D2FE', '#EEF2FF', '#3730A3']],
+    // Never Say Never - Ktown4u
+    ['pc-pob-nsn-57', 'Ktown4u Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-pob-nsn-58', 'Ktown4u Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    // Never Say Never - Music Art
+    ['pc-pob-nsn-59', 'Music Art Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Music Art', 2025, 'MUSIC ART • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-nsn-60', 'Music Art Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Music Art', 2025, 'MUSIC ART • LD PB', ['#C7D2FE', '#EEF2FF', '#3730A3']],
+    // Never Say Never - Tower Records & Japan Retail Stores
+    ['pc-pob-nsn-61', 'Tower Records Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
+    ['pc-pob-nsn-62', 'Tower Records Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
+    ['pc-pob-nsn-63', 'Japan Retail Stores Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    ['pc-pob-nsn-64', 'Japan Retail Stores Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
+    // Never Say Never - Yizhiyu & Fanme
+    ['pc-pob-nsn-65', 'Yizhiyu Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Yizhiyu', 2025, 'YIZHIYU • FS', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-nsn-66', 'Yizhiyu Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Yizhiyu', 2025, 'YIZHIYU • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E']],
+    ['pc-pob-nsn-67', 'Fanme Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Fanme', 2025, 'FANME • FS', ['#BAE6FD', '#F0F9FF', '#075985'], undefined, 'Taipei'],
+    ['pc-pob-nsn-68', 'Fanme Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Fanme', 2025, 'FANME • WINNER', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], undefined, 'Taipei'],
+    // Never Say Never - Other Stores
+    ['pc-pob-nsn-69', 'Music Korea Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Music Korea', 2025, 'MUSIC KOREA • POB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-nsn-70', 'Amazon Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Amazon', 2025, 'AMAZON • POB', ['#FED7AA', '#FFF7ED', '#9A3412']],
+    ['pc-pob-nsn-71', 'Target Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Target', 2025, 'TARGET • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
+    ['pc-pob-nsn-72', 'Barnes & Noble Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Barnes & Noble', 2025, 'B&N • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-nsn-73', 'Kpop Nara Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Kpop Nara', 2025, 'KPOP NARA • POB', ['#E2E8F0', '#F8FAFC', '#334155']],
     ['pc-pob-ico-1', 'Soundwave POB', 'iconik', 'ICONIK', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
     ['pc-pob-ico-2', 'Withmuu Lucky Draw', 'iconik', 'ICONIK', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD', ['#C7D2FE', '#EEF2FF', '#3730A3']],
     ['pc-pob-ico-3', 'Everline POB', 'iconik', 'ICONIK', 'Digipack', 'Pre-Order Benefit', 'Everline', 2025, 'EVERLINE • POB', ['#F1F5F9', '#FFFFFF', '#0F172A']],
@@ -682,7 +898,7 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-kai-2', 'Withmuu Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'Withmuu', 2026, 'WITHMUU • LD', ['#FFE4E6', '#FFF1F2', '#BE123C']],
     ['pc-pob-kai-3', 'Everline POB', 'kaikilove', 'KAIKILOVE', 'Digipack', 'Pre-Order Benefit', 'Everline', 2026, 'EVERLINE • POB', ['#FCE7F3', '#FFF1F2', '#831843']],
     ['pc-pob-fc-3', 'Yetimall POB', 'fine-control', 'FINE CONTROL', 'Digipack', 'Pre-Order Benefit', 'Yetimall', 2026, 'YETIMALL • POB', ['#DBEAFE', '#EFF6FF', '#1E40AF']]
-  ].map(([id, name, albumId, era, version, subcategory, store, year, label, colors, round]) => ({
+  ].map(([id, name, albumId, era, version, subcategory, store, year, label, colors, round, region]) => ({
     id,
     name,
     artistId: 'zb1',
@@ -694,6 +910,7 @@ const INITIAL_PHOTOCARDS = [
     subcategory,
     store,
     ...(round ? { round } : {}),
+    ...(region ? { region } : {}),
     year,
     notes: subcategory,
     frontImage: createCardArt('Kim Jiwoong', label, colors),
@@ -1292,7 +1509,35 @@ export default function App() {
     ];
   };
 
+  const isQQMusicCard = (card) => {
+    if (!card) return false;
+    const text = `${card.name || ''} ${card.store || ''}`.toLowerCase();
+    return text.includes('qq music');
+  };
+
+  const isJapanSerialPrizeCard = (card) => {
+    if (!card) return false;
+    const text = `${card.name || ''} ${card.store || ''} ${card.notes || ''}`.toLowerCase();
+    return text.includes('japan serial prize') || text.includes('japan serial') || text.includes('serial prize');
+  };
+
+  const getQQMusicStarVersion = (card) => {
+    const STAR_ORDER = ['2 Stars', '3 Stars', '4 Stars', '5 Stars'];
+    const raw = String(card?.version || '').trim();
+    if (raw.toLowerCase() === 'group') return 'Group';
+    if (STAR_ORDER.includes(raw)) return raw;
+    const match = String(card?.id || '').match(/(\d+)$/);
+    if (match) {
+      const num = parseInt(match[1], 10);
+      if (num >= 1) return STAR_ORDER[(num - 1) % STAR_ORDER.length];
+    }
+    return STAR_ORDER[0];
+  };
+
   const getCardFieldValue = (card, key) => {
+    if (key === 'version' && isQQMusicCard(card)) {
+      return getQQMusicStarVersion(card);
+    }
     switch (key) {
       case 'album':
       case 'event':
@@ -1302,11 +1547,23 @@ export default function App() {
       case 'version':
         return card.version || '—';
       case 'type':
+        if (isQQMusicCard(card)) return 'Starlight Card';
+        if (isJapanSerialPrizeCard(card)) return 'Loterry Signed Prize';
+        if (
+          [card.name, card.notes, card.subcategory]
+            .filter(Boolean)
+            .some((v) => String(v).toLowerCase().includes('fansign winner'))
+        ) {
+          return 'Winner';
+        }
         return card.notes || card.subcategory || '—';
       case 'merch':
         return card.merch || '—';
+      case 'round':
+        return card.round || '—';
       case 'region': {
         const JP_ALBUM_IDS = ['yura-yura', 'prezent', 'iconik', 'kaikilove'];
+        if (isJapanSerialPrizeCard(card)) return 'Japan';
         if (card.region) return card.region;
         const storeRegionMatch = card.store?.match(/\s+(China|Japan|Korea|USA|US|Global|Taiwan|Thailand)$/i);
         if (storeRegionMatch) return storeRegionMatch[1];
@@ -1330,9 +1587,22 @@ export default function App() {
         ) {
           return 'China';
         }
+        const isStarriver =
+          (card.name && card.name.toLowerCase().includes('starriver')) ||
+          (card.store && card.store.toLowerCase().includes('starriver'));
+        const isCardFansign = [card.name, card.notes, card.subcategory]
+          .filter(Boolean)
+          .some((v) => String(v).toLowerCase().includes('fansign'));
+        if (isStarriver && !isCardFansign) {
+          return 'China';
+        }
+        const lowerStoreText = `${card.name || ''} ${card.store || ''}`.toLowerCase();
         if (
-          (card.name && card.name.toLowerCase().includes('hello82')) ||
-          (card.store && card.store.toLowerCase().includes('hello82'))
+          lowerStoreText.includes('hello82') ||
+          lowerStoreText.includes('amazon') ||
+          lowerStoreText.includes('target') ||
+          lowerStoreText.includes('barnes & noble') ||
+          lowerStoreText.includes('kpop nara')
         ) {
           return 'USA';
         }
@@ -2187,10 +2457,10 @@ export default function App() {
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
-                {card.store}
+                {isJapanSerialPrizeCard(card) ? 'Japan Serial Prize' : card.store}
               </div>
               <div className="max-w-full text-[10px] text-[#6E6E73] truncate leading-[1.15] mt-0">
-                {card.notes || card.subcategory}
+                {isJapanSerialPrizeCard(card) ? 'Loterry' : (card.notes || card.subcategory)}
               </div>
             </>
           ) : card.categoryId === 'special' ? (
@@ -2272,10 +2542,10 @@ export default function App() {
           ) : card.categoryId === 'pobs' || card.categoryId === 'solo-pobs' ? (
             <>
               <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
-                {card.store}
+                {isJapanSerialPrizeCard(card) ? 'Japan Serial Prize' : card.store}
               </span>
               <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
-                — {card.notes || card.subcategory} • {getAlbum(card.albumId)?.title || card.era}
+                — {isJapanSerialPrizeCard(card) ? 'Loterry' : (card.notes || card.subcategory)} • {getAlbum(card.albumId)?.title || card.era}
               </span>
             </>
           ) : card.categoryId === 'special' ? (
@@ -3170,120 +3440,119 @@ export default function App() {
                         </div>
 
                         {newCard.categoryId === 'fancon-tour' && (
-                          <>
-                            <div className="space-y-1">
-                              <label className="block text-[11px] font-medium text-[#6E6E73]">Merch</label>
-                              <input
-                                type="text"
-                                value={newCard.merch}
-                                onChange={(e) => setNewCard({ ...newCard, merch: e.target.value })}
-                                placeholder="Optional (e.g., Candle, Necklace)"
-                                className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
-                              />
-                            </div>
-                            <div className="space-y-1">
-                              <label className="block text-[11px] font-medium text-[#6E6E73]">Region</label>
-                              <input
-                                type="text"
-                                value={newCard.region}
-                                onChange={(e) => setNewCard({ ...newCard, region: e.target.value })}
-                                placeholder="Optional (e.g., Seoul, Japan, Global)"
-                                className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
-                              />
-                            </div>
-                          </>
+                          <div className="space-y-1">
+                            <label className="block text-[11px] font-medium text-[#6E6E73]">Merch</label>
+                            <input
+                              type="text"
+                              value={newCard.merch}
+                              onChange={(e) => setNewCard({ ...newCard, merch: e.target.value })}
+                              placeholder="e.g., Umbrella, Lightstick..."
+                              className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                            />
+                          </div>
                         )}
 
-                        <div className="grid grid-cols-2 gap-2 pt-1">
-                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#C7C7CC] bg-white p-2.5 text-[11px] text-[#6E6E73] cursor-pointer hover:bg-[#F2F2F7] overflow-hidden h-20">
+                        {(newCard.categoryId === 'albums' || newCard.categoryId === 'solo-albums') && (
+                          <div className="space-y-1">
+                            <label className="block text-[11px] font-medium text-[#6E6E73]">Region</label>
+                            <input
+                              type="text"
+                              value={newCard.region}
+                              onChange={(e) => setNewCard({ ...newCard, region: e.target.value })}
+                              placeholder="e.g., Korea, Japan, China, USA..."
+                              className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                            />
+                          </div>
+                        )}
+
+                        <div className="grid grid-cols-2 gap-2">
+                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#C7C7CC] bg-white p-3 cursor-pointer hover:border-[#007AFF]">
                             {newCard.frontPreview ? (
-                              <img src={newCard.frontPreview} alt="Front preview" className="h-full w-auto object-cover rounded" />
+                              <img src={newCard.frontPreview} alt="Front" className="h-16 w-12 object-cover rounded" />
                             ) : (
                               <>
-                                <Upload className="h-4 w-4 mb-1" />
-                                Front
+                                <Upload className="h-4 w-4 text-[#6E6E73]" />
+                                <span className="text-[11px] text-[#6E6E73] mt-1">Front Image</span>
                               </>
                             )}
-                            <input
-                              type="file"
-                              accept="image/*"
-                              className="hidden"
-                              onChange={(e) => handleImageUpload(e, 'front')}
-                            />
+                            <input type="file" accept="image/*" className="hidden" onChange={(e) => handleImageUpload(e, 'front')} />
                           </label>
-                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#C7C7CC] bg-white p-2.5 text-[11px] text-[#6E6E73] cursor-pointer hover:bg-[#F2F2F7] overflow-hidden h-20">
+                          <label className="flex flex-col items-center justify-center rounded-md border border-dashed border-[#C7C7CC] bg-white p-3 cursor-pointer hover:border-[#007AFF]">
                             {newCard.backPreview ? (
-                              <img src={newCard.backPreview} alt="Back preview" className="h-full w-auto object-cover rounded" />
+                              <img src={newCard.backPreview} alt="Back" className="h-16 w-12 object-cover rounded" />
                             ) : (
                               <>
-                                <ImageIcon className="h-4 w-4 mb-1" />
-                                Back
+                                <ImageIcon className="h-4 w-4 text-[#6E6E73]" />
+                                <span className="text-[11px] text-[#6E6E73] mt-1">Back Image</span>
                               </>
                             )}
-                            <input
-                              type="file"
-                              accept="image/*"
-                              className="hidden"
-                              onChange={(e) => handleImageUpload(e, 'back')}
-                            />
+                            <input type="file" accept="image/*" className="hidden" onChange={(e) => handleImageUpload(e, 'back')} />
                           </label>
                         </div>
 
                         <button
                           type="submit"
-                          className="w-full rounded-md bg-[#007AFF] py-1.5 text-[12px] font-medium text-white shadow-sm hover:bg-[#0062CC]"
+                          className="w-full flex items-center justify-center gap-1.5 rounded-md bg-[#007AFF] py-2 text-[12px] font-medium text-white hover:bg-[#0062CC]"
                         >
-                          Publish Photocard
+                          <Plus className="h-3.5 w-3.5" /> Publish Photocard
                         </button>
                       </form>
 
-                      <div className="lg:col-span-7 space-y-2 max-h-[620px] overflow-y-auto pr-1">
-                        {photocards.map((card) => (
-                          <div
-                            key={card.id}
-                            className="flex items-center justify-between gap-3 rounded-lg border border-[#E5E5EA] bg-white px-3 py-2"
-                          >
-                            <div className="flex items-center gap-3 min-w-0">
-                              <img
-                                src={card.frontImage}
-                                alt={card.name}
-                                className="h-10 w-8 rounded object-cover border border-[#D1D1D6] shrink-0"
-                              />
-                              <div className="min-w-0">
-                                <div className="text-[12px] font-semibold truncate">{card.name}</div>
-                                <div className="text-[11px] text-[#6E6E73] truncate">
-                                  {getAlbum(card.albumId)?.title || card.era}
-                                  {card.store ? ` • ${card.store}` : ''}
-                                  {card.version ? ` • ${card.version}` : ''}
+                      <div className="lg:col-span-7 rounded-lg border border-[#D1D1D6] overflow-hidden">
+                        <div className="px-3 py-2 bg-[#F5F5F7] border-b border-[#D1D1D6] text-[12px] font-semibold">
+                          Catalog ({photocards.length})
+                        </div>
+                        <div className="max-h-[480px] overflow-y-auto divide-y divide-[#E5E5EA]">
+                          {photocards.map((card) => (
+                            <div key={card.id} className="flex items-center justify-between px-3 py-2 text-[12px]">
+                              <div className="flex items-center gap-2.5 min-w-0">
+                                <img src={card.frontImage} alt={card.name} className="h-9 w-7 rounded object-cover border border-[#D1D1D6]" />
+                                <div className="min-w-0">
+                                  <div className="font-medium truncate">{card.name}</div>
+                                  <div className="text-[11px] text-[#6E6E73] truncate">{card.era} • {card.store}</div>
                                 </div>
                               </div>
+                              <button
+                                onClick={() => handleDeleteCard(card.id)}
+                                className="p-1.5 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded"
+                                title="Delete"
+                              >
+                                <Trash2 className="h-3.5 w-3.5" />
+                              </button>
                             </div>
-                            <button
-                              type="button"
-                              onClick={() => handleDeleteCard(card.id)}
-                              className="p-1.5 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded shrink-0"
-                              title="Delete photocard"
-                            >
-                              <Trash2 className="h-4 w-4" />
-                            </button>
-                          </div>
-                        ))}
+                          ))}
+                        </div>
                       </div>
                     </div>
                   )}
 
                   {adminTab === 'categories' && (
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-                      <form onSubmit={handleAddCategory} className="lg:col-span-5 rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-3 h-fit">
-                        <h3 className="text-[13px] font-semibold">New Category</h3>
-                        <input type="text" required value={newCatName} onChange={(e) => setNewCatName(e.target.value)} placeholder="Category name" className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]" />
-                        <textarea value={newCatDesc} onChange={(e) => setNewCatDesc(e.target.value)} placeholder="Description" rows={2} className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]" />
-                        <button type="submit" className="w-full rounded-md bg-[#007AFF] py-1.5 text-[12px] font-medium text-white">Add Category</button>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                      <form onSubmit={handleAddCategory} className="rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-3 h-fit">
+                        <h3 className="text-[13px] font-semibold">Create Category</h3>
+                        <input
+                          type="text"
+                          required
+                          value={newCatName}
+                          onChange={(e) => setNewCatName(e.target.value)}
+                          placeholder="Category name"
+                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                        />
+                        <input
+                          type="text"
+                          value={newCatDesc}
+                          onChange={(e) => setNewCatDesc(e.target.value)}
+                          placeholder="Description (optional)"
+                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                        />
+                        <button type="submit" className="w-full rounded-md bg-[#007AFF] py-2 text-[12px] font-medium text-white">
+                          Add Category
+                        </button>
                       </form>
-                      <div className="lg:col-span-7 space-y-2">
+                      <div className="rounded-lg border border-[#D1D1D6] divide-y divide-[#E5E5EA]">
                         {categories.map((cat) => (
-                          <div key={cat.id} className="rounded-lg border border-[#E5E5EA] bg-white px-3.5 py-2.5">
-                            <div className="text-[12px] font-semibold">{cat.name}</div>
+                          <div key={cat.id} className="px-4 py-2.5 text-[12px]">
+                            <div className="font-medium">{cat.name}</div>
                             <div className="text-[11px] text-[#6E6E73]">{cat.description}</div>
                           </div>
                         ))}
@@ -3292,18 +3561,33 @@ export default function App() {
                   )}
 
                   {adminTab === 'albums' && (
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-                      <form onSubmit={handleAddAlbum} className="lg:col-span-5 rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-3 h-fit">
-                        <h3 className="text-[13px] font-semibold">New Album</h3>
-                        <input type="text" required value={newAlbumTitle} onChange={(e) => setNewAlbumTitle(e.target.value)} placeholder="Album title" className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]" />
-                        <input type="text" value={newAlbumEra} onChange={(e) => setNewAlbumEra(e.target.value)} placeholder="Era (e.g., 3rd Mini Album)" className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]" />
-                        <button type="submit" className="w-full rounded-md bg-[#007AFF] py-1.5 text-[12px] font-medium text-white">Create Album</button>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                      <form onSubmit={handleAddAlbum} className="rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-3 h-fit">
+                        <h3 className="text-[13px] font-semibold">Create Album</h3>
+                        <input
+                          type="text"
+                          required
+                          value={newAlbumTitle}
+                          onChange={(e) => setNewAlbumTitle(e.target.value)}
+                          placeholder="Album title"
+                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                        />
+                        <input
+                          type="text"
+                          value={newAlbumEra}
+                          onChange={(e) => setNewAlbumEra(e.target.value)}
+                          placeholder="Era (e.g., 6th Mini Album)"
+                          className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                        />
+                        <button type="submit" className="w-full rounded-md bg-[#007AFF] py-2 text-[12px] font-medium text-white">
+                          Add Album
+                        </button>
                       </form>
-                      <div className="lg:col-span-7 space-y-2">
+                      <div className="rounded-lg border border-[#D1D1D6] divide-y divide-[#E5E5EA] max-h-[360px] overflow-y-auto">
                         {albums.map((alb) => (
-                          <div key={alb.id} className="rounded-lg border border-[#E5E5EA] bg-white px-3.5 py-2.5 flex items-center justify-between">
+                          <div key={alb.id} className="px-4 py-2.5 text-[12px] flex items-center justify-between">
                             <div>
-                              <div className="text-[12px] font-semibold">{alb.title}</div>
+                              <div className="font-medium">{alb.title}</div>
                               <div className="text-[11px] text-[#6E6E73]">{alb.era}</div>
                             </div>
                             <span className="text-[11px] text-[#8E8E93]">{alb.releaseDate}</span>
@@ -3314,166 +3598,178 @@ export default function App() {
                   )}
 
                   {adminTab === 'info' && (
-                    <div className="rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-4">
-                      <div className="flex flex-wrap items-center justify-between gap-3">
-                        <div>
-                          <h3 className="text-[13px] font-semibold">Edit Card Preview Info Fields</h3>
-                          <p className="text-[11px] text-[#6E6E73]">
-                            Choose a category (and optional subcategory/album) to rename, show/hide, or add labels shown in the photocard detail window.
-                          </p>
-                        </div>
-                        <div className="flex flex-wrap items-center gap-2">
+                    <div className="grid grid-cols-1 md:grid-cols-12 gap-5">
+                      <div className="md:col-span-5 rounded-lg border border-[#D1D1D6] bg-[#F5F5F7] p-4 space-y-3 h-fit">
+                        <h3 className="text-[13px] font-semibold">Add Info Field</h3>
+                        <p className="text-[11px] text-[#6E6E73]">
+                          Choose which details appear inside the photocard modal for each category (and optionally a specific subcategory).
+                        </p>
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Category</label>
                           <select
                             value={editingInfoCatId}
                             onChange={(e) => {
                               setEditingInfoCatId(e.target.value);
                               setEditingInfoSubId('ALL');
                             }}
-                            className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
                           >
-                            {categories.map((cat) => (
-                              <option key={cat.id} value={cat.id}>{cat.name}</option>
-                            ))}
-                          </select>
-                          <select
-                            value={editingInfoSubId}
-                            onChange={(e) => setEditingInfoSubId(e.target.value)}
-                            className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
-                          >
-                            <option value="ALL">All subcategories (default)</option>
-                            {getSubcategoriesForCategory(editingInfoCatId).map((sub) => (
-                              <option key={sub.id} value={sub.id}>{sub.title}</option>
+                            {[...categories, ...SOLO_CATEGORIES].map((cat) => (
+                              <option key={cat.id} value={cat.id}>
+                                {cat.name}
+                              </option>
                             ))}
                           </select>
                         </div>
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Subcategory (optional)</label>
+                          <select
+                            value={editingInfoSubId}
+                            onChange={(e) => setEditingInfoSubId(e.target.value)}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
+                          >
+                            <option value="ALL">All subcategories in this category</option>
+                            {getSubcategoriesForCategory(editingInfoCatId).map((sub) => (
+                              <option key={sub.id} value={sub.id}>
+                                {sub.title}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Field Type</label>
+                          <select
+                            value={newInfoFieldKey}
+                            onChange={(e) => setNewInfoFieldKey(e.target.value)}
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
+                          >
+                            <option value="custom">Custom Field</option>
+                            <option value="album">Album / Era</option>
+                            <option value="store">Store</option>
+                            <option value="version">Version</option>
+                            <option value="type">Type</option>
+                            <option value="merch">Merch</option>
+                            <option value="region">Region</option>
+                            <option value="date">Release Date</option>
+                          </select>
+                        </div>
+                        <div className="space-y-1">
+                          <label className="block text-[11px] font-medium text-[#6E6E73]">Field Label</label>
+                          <input
+                            type="text"
+                            value={newInfoFieldLabel}
+                            onChange={(e) => setNewInfoFieldLabel(e.target.value)}
+                            placeholder="e.g., Region, Round, Release Date..."
+                            className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
+                          />
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            const label = newInfoFieldLabel.trim();
+                            if (!label) return;
+                            const configKey = getInfoConfigKey(editingInfoCatId, editingInfoSubId);
+                            const current = getFieldsForCategory(
+                              editingInfoCatId,
+                              editingInfoSubId === 'ALL' ? null : editingInfoSubId
+                            );
+                            const key =
+                              newInfoFieldKey === 'custom'
+                                ? label.toLowerCase().replace(/[^a-z0-9]+/g, '_') || `field_${Date.now()}`
+                                : newInfoFieldKey;
+                            const next = {
+                              ...categoryInfoFields,
+                              [configKey]: [...current, { key, label, enabled: true }]
+                            };
+                            saveCategoryInfoFields(next);
+                            setNewInfoFieldLabel('');
+                            showToast(`Added "${label}" field`);
+                          }}
+                          className="w-full rounded-md bg-[#007AFF] py-2 text-[12px] font-medium text-white hover:bg-[#0062CC]"
+                        >
+                          Add Field
+                        </button>
                       </div>
 
-                      {(() => {
-                        const activeKey = getInfoConfigKey(editingInfoCatId, editingInfoSubId);
-                        const currentFields = getFieldsForCategory(
-                          editingInfoCatId,
-                          editingInfoSubId !== 'ALL' ? editingInfoSubId : null
-                        );
-                        return (
-                          <>
-                            <div className="space-y-2">
-                              {currentFields.map((field, idx) => (
-                                <div key={field.key} className="rounded-md border border-[#E5E5EA] bg-white px-3 py-2 space-y-1.5">
-                                  <div className="flex items-center gap-2">
-                                    <input
-                                      type="checkbox"
-                                      checked={field.enabled}
-                                      onChange={(e) => {
-                                        const list = [...currentFields];
-                                        list[idx] = { ...list[idx], enabled: e.target.checked };
-                                        saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
-                                      }}
-                                      className="h-3.5 w-3.5 accent-[#007AFF]"
-                                    />
-                                    <input
-                                      type="text"
-                                      value={field.label}
-                                      onChange={(e) => {
-                                        const list = [...currentFields];
-                                        list[idx] = { ...list[idx], label: e.target.value };
-                                        saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
-                                      }}
-                                      className="flex-1 rounded border border-[#C7C7CC] px-2 py-1 text-[12px] focus:outline-none focus:border-[#007AFF]"
-                                    />
-                                    <span className="text-[10px] text-[#8E8E93] font-mono hidden sm:inline">
-                                      {field.key}
-                                    </span>
-                                    <button
-                                      type="button"
-                                      onClick={() => {
-                                        const list = currentFields.filter((_, i) => i !== idx);
-                                        saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
-                                      }}
-                                      className="p-1 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded"
-                                      title="Remove field"
-                                    >
-                                      <Trash2 className="h-3.5 w-3.5" />
-                                    </button>
-                                  </div>
-                                  {getSuggestionsForField(field.key).length > 0 && (
-                                    <div className="flex flex-wrap items-center gap-1 pl-5">
-                                      <span className="text-[10px] text-[#8E8E93] mr-0.5">Saved values:</span>
-                                      {getSuggestionsForField(field.key).slice(0, 12).map((val) => (
-                                        <span
-                                          key={val}
-                                          className="rounded-full bg-[#F2F2F7] border border-[#E5E5EA] px-2 py-0.5 text-[10px] text-[#1D1D1F]"
-                                        >
-                                          {val}
-                                        </span>
-                                      ))}
-                                    </div>
-                                  )}
-                                </div>
-                              ))}
-                            </div>
-
-                            <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-[#E5E5EA]">
-                              <select
-                                value={newInfoFieldKey}
-                                onChange={(e) => {
-                                  const val = e.target.value;
-                                  setNewInfoFieldKey(val);
-                                  if (val !== 'custom' && !newInfoFieldLabel.trim()) {
-                                    const labels = {
-                                      album: 'Album',
-                                      event: 'Event',
-                                      store: 'Store',
-                                      version: 'Version',
-                                      type: 'Type',
-                                      merch: 'Merch',
-                                      region: 'Region',
-                                      date: 'Date'
-                                    };
-                                    setNewInfoFieldLabel(labels[val] || '');
-                                  }
-                                }}
-                                className="rounded-md border border-[#C7C7CC] bg-white px-2.5 py-1.5 text-[12px]"
-                              >
-                                <option value="custom">Custom field</option>
-                                <option value="album">Album</option>
-                                <option value="event">Event</option>
-                                <option value="store">Store</option>
-                                <option value="version">Version</option>
-                                <option value="type">Type</option>
-                                <option value="merch">Merch</option>
-                                <option value="region">Region</option>
-                                <option value="date">Date / Year</option>
-                              </select>
-                              <input
-                                type="text"
-                                value={newInfoFieldLabel}
-                                onChange={(e) => setNewInfoFieldLabel(e.target.value)}
-                                placeholder="Field label (e.g., Date, Region, Merch)..."
-                                className="flex-1 min-w-[180px] rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px]"
-                              />
+                      <div className="md:col-span-7 rounded-lg border border-[#D1D1D6] overflow-hidden">
+                        <div className="px-4 py-2.5 bg-[#F5F5F7] border-b border-[#D1D1D6] flex items-center justify-between">
+                          <span className="text-[12px] font-semibold">
+                            Fields for{' '}
+                            {[...categories, ...SOLO_CATEGORIES].find((c) => c.id === editingInfoCatId)?.name}
+                            {editingInfoSubId !== 'ALL' && (
+                              <span className="text-[#007AFF]">
+                                {' '}
+                                • {getAlbum(editingInfoSubId)?.title}
+                              </span>
+                            )}
+                          </span>
+                          {categoryInfoFields[getInfoConfigKey(editingInfoCatId, editingInfoSubId)] && (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const configKey = getInfoConfigKey(editingInfoCatId, editingInfoSubId);
+                                const next = { ...categoryInfoFields };
+                                delete next[configKey];
+                                saveCategoryInfoFields(next);
+                                showToast('Reset to default fields');
+                              }}
+                              className="text-[11px] text-[#007AFF] hover:underline"
+                            >
+                              Reset Default
+                            </button>
+                          )}
+                        </div>
+                        <div className="divide-y divide-[#E5E5EA]">
+                          {getFieldsForCategory(
+                            editingInfoCatId,
+                            editingInfoSubId === 'ALL' ? null : editingInfoSubId
+                          ).map((field, idx) => (
+                            <div
+                              key={`${field.key}-${idx}`}
+                              className="px-4 py-2.5 flex items-center justify-between text-[12px]"
+                            >
+                              <div className="flex items-center gap-2.5">
+                                <input
+                                  type="checkbox"
+                                  checked={field.enabled !== false}
+                                  onChange={() => {
+                                    const configKey = getInfoConfigKey(editingInfoCatId, editingInfoSubId);
+                                    const current = getFieldsForCategory(
+                                      editingInfoCatId,
+                                      editingInfoSubId === 'ALL' ? null : editingInfoSubId
+                                    );
+                                    const updated = current.map((f, i) =>
+                                      i === idx ? { ...f, enabled: f.enabled === false ? true : false } : f
+                                    );
+                                    saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: updated });
+                                  }}
+                                  className="rounded border-[#C7C7CC]"
+                                />
+                                <span className={field.enabled === false ? 'text-[#8E8E93] line-through' : 'font-medium'}>
+                                  {field.label}
+                                </span>
+                              </div>
                               <button
                                 type="button"
                                 onClick={() => {
-                                  const label = newInfoFieldLabel.trim();
-                                  if (!label) return;
-                                  const key =
-                                    newInfoFieldKey === 'custom'
-                                      ? label.toLowerCase().replace(/[^a-z0-9]+/g, '_')
-                                      : newInfoFieldKey;
-                                  const list = [...currentFields, { key, label, enabled: true }];
-                                  saveCategoryInfoFields({ ...categoryInfoFields, [activeKey]: list });
-                                  setNewInfoFieldLabel('');
-                                  setNewInfoFieldKey('custom');
-                                  showToast(`Added "${label}" (${key}) field`);
+                                  const configKey = getInfoConfigKey(editingInfoCatId, editingInfoSubId);
+                                  const current = getFieldsForCategory(
+                                    editingInfoCatId,
+                                    editingInfoSubId === 'ALL' ? null : editingInfoSubId
+                                  );
+                                  const updated = current.filter((_, i) => i !== idx);
+                                  saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: updated });
+                                  showToast(`Removed "${field.label}"`);
                                 }}
-                                className="inline-flex items-center gap-1 rounded-md bg-[#007AFF] px-3 py-1.5 text-[12px] font-medium text-white hover:bg-[#0062CC]"
+                                className="p-1 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded"
+                                title="Remove field"
                               >
-                                <Plus className="h-3.5 w-3.5" /> Add Field
+                                <Trash2 className="h-3.5 w-3.5" />
                               </button>
                             </div>
-                          </>
-                        );
-                      })()}
+                          ))}
+                        </div>
+                      </div>
                     </div>
                   )}
                 </div>
@@ -3483,307 +3779,222 @@ export default function App() {
         </div>
       </main>
 
-      {/* Card Preview Modal */}
+      {/* Photocard Detail Modal (macOS Quick Look Style) */}
       {activeCard && (
         <div
-          onClick={() => {
-            setActiveCard(null);
-            setIsEditingModalCard(false);
-          }}
+          onClick={() => { setActiveCard(null); setIsEditingModalCard(false); setModalNewFieldLabel(''); }}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/35 backdrop-blur-[2px] p-4"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-2xl rounded-xl bg-white border border-[#B8B8BE] shadow-[0_28px_70px_-15px_rgba(0,0,0,0.35)] overflow-hidden"
+            className="w-full max-w-[680px] rounded-xl bg-white border border-[#B8B8BE] shadow-2xl overflow-hidden"
           >
-            <div
-              className="h-10 px-3.5 flex items-center justify-between border-b border-[#D1D1D6]"
-              style={{ background: 'linear-gradient(180deg, #F6F6F8 0%, #E7E7EB 100%)' }}
-            >
-              <button
-                onClick={() => {
-                  setActiveCard(null);
-                  setIsEditingModalCard(false);
-                }}
-                className="flex items-center gap-1.5"
-                title="Close window"
-              >
+            {/* Titlebar */}
+            <div className="h-10 px-3.5 grid grid-cols-3 items-center border-b border-[#D1D1D6] bg-[#F2F2F7]">
+              <div className="flex items-center gap-2">
                 <span className="h-3 w-3 rounded-full bg-[#FF5F57] border border-[#E0443E]" />
                 <span className="h-3 w-3 rounded-full bg-[#FEBC2E] border border-[#D89E24]" />
                 <span className="h-3 w-3 rounded-full bg-[#28C840] border border-[#1AAB29]" />
-              </button>
-              <span className="text-[12px] font-semibold text-[#1D1D1F] truncate px-2">IMG.png</span>
-              <button
-                onClick={() => {
-                  setActiveCard(null);
-                  setIsEditingModalCard(false);
-                }}
-                className="text-[#6E6E73] hover:text-[#1D1D1F]"
-              >
-                <X className="h-4 w-4" />
-              </button>
+              </div>
+              <div className="text-[12px] font-semibold text-center text-[#1D1D1F] truncate">
+                IMG.png
+              </div>
+              <div className="flex justify-end">
+                <button
+                  onClick={() => { setActiveCard(null); setIsEditingModalCard(false); setModalNewFieldLabel(''); }}
+                  className="text-[#6E6E73] hover:text-[#1D1D1F]"
+                >
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
             </div>
 
-            <div className="p-5 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="flex flex-col items-center gap-3">
+            <div className="p-6 grid grid-cols-1 sm:grid-cols-2 gap-8 items-stretch">
+              <div className="flex items-center justify-center">
                 <img
-                  src={activeCard.frontImage}
+                  src={showBack ? activeCard.backImage : activeCard.frontImage}
                   alt={activeCard.name}
-                  className="w-56 aspect-[5/7] rounded-xl object-cover border border-[#E5E5EA] shadow-sm"
+                  onClick={() => setShowBack((p) => !p)}
+                  title="Click to flip card"
+                  className="w-full max-w-[260px] aspect-[5/7] rounded-xl object-cover border border-[#E5E5EA] shadow-sm cursor-pointer"
                 />
               </div>
 
-              <div className="flex flex-col justify-between h-full">
+              <div className="flex flex-col justify-between py-1">
                 <div>
-                  <div className="pb-3 border-b border-[#E5E5EA] flex items-center justify-between gap-2">
-                    <div>
-                      <h3 className="text-[16px] font-semibold text-[#1D1D1F]">Kim Jiwoong</h3>
-                      <p className="text-[12px] text-[#6E6E73]">Information</p>
-                    </div>
-                    {role === 'ADMIN' && (
-                      <div className="flex items-center gap-1.5">
-                        <button
-                          type="button"
-                          onClick={() => {
-                            if (isEditingModalCard && activeCard) {
-                              const fields = getFieldsForCategory(activeCard.categoryId, activeCard.albumId);
-                              fields.forEach((f) => {
-                                const val =
-                                  f.key === 'album'
-                                    ? activeCard.era || getAlbum(activeCard.albumId)?.title || ''
-                                    : f.key === 'type'
-                                    ? activeCard.notes || ''
-                                    : activeCard[f.key] || '';
-                                rememberFieldValue(f.key, val);
-                              });
-                              saveCardEditsToSupabase(activeCard);
-                            }
-                            setIsEditingModalCard((prev) => !prev);
-                          }}
-                          className={`rounded-md px-2.5 py-1 text-[11px] font-medium border transition-colors ${
-                            isEditingModalCard
-                              ? 'bg-[#007AFF] text-white border-[#0062CC]'
-                              : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
-                          }`}
-                        >
-                          {isEditingModalCard ? 'Done' : 'Edit'}
-                        </button>
-                        {isEditingModalCard && (
-                          <button
-                            type="button"
-                            onClick={() => {
-                              handleDeleteCard(activeCard.id);
-                              setActiveCard(null);
-                              setIsEditingModalCard(false);
-                            }}
-                            className="p-1 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded border border-[#FF3B30]/30"
-                            title="Delete photocard"
-                          >
-                            <Trash2 className="h-3.5 w-3.5" />
-                          </button>
-                        )}
-                      </div>
-                    )}
+                  <div className="pb-3 border-b border-[#E5E5EA]">
+                    <h3 className="text-[18px] font-semibold text-[#1D1D1F] leading-tight">
+                      Kim Jiwoong
+                    </h3>
+                    <p className="text-[12px] text-[#6E6E73] mt-0.5">Information</p>
                   </div>
 
-                  {!isEditingModalCard ? (
-                    <dl className="mt-4 space-y-2.5 text-[12px]">
+                  {role === 'ADMIN' && isEditingModalCard ? (
+                    <div className="space-y-2.5 text-[12px] pt-4">
                       {getFieldsForCategory(activeCard.categoryId, activeCard.albumId)
-                        .filter((f) => {
-                          if (!f.enabled) return false;
-                          if (f.key === 'region') return false;
-                          const isPreOrderBenefit =
-                            (activeCard.name && activeCard.name.toLowerCase().includes('pre-order benefit')) ||
-                            (activeCard.notes && activeCard.notes.toLowerCase().includes('pre-order benefit')) ||
-                            (activeCard.subcategory && activeCard.subcategory.toLowerCase().includes('pre-order benefit'));
-                          if (f.key === 'version' && isPreOrderBenefit) return false;
-                          const isFansign =
-                            (activeCard.name && activeCard.name.toLowerCase().includes('fansign')) ||
-                            (activeCard.notes && activeCard.notes.toLowerCase().includes('fansign')) ||
-                            (activeCard.subcategory && activeCard.subcategory.toLowerCase().includes('fansign'));
-                          if (f.key === 'version' && isFansign) return false;
-                          const isJapanFanclub =
-                            (activeCard.name && activeCard.name.toLowerCase().includes('japan fanclub')) ||
-                            (activeCard.store && activeCard.store.toLowerCase().includes('japan fanclub'));
-                          if ((f.key === 'store' || f.key === 'version') && isJapanFanclub) return false;
-                          const isJapanVenueLimited =
-                            (activeCard.name && activeCard.name.toLowerCase().includes('japan venue limited')) ||
-                            (activeCard.store && activeCard.store.toLowerCase().includes('japan venue limited'));
-                          if (f.key === 'store' && isJapanVenueLimited) return false;
-                          return true;
-                        })
-                        .map((field) => (
-                          <div key={field.key} className="flex justify-between gap-4">
-                            <dt className="text-[#6E6E73] shrink-0">{field.label}</dt>
-                            <dd className="font-medium text-[#1D1D1F] text-right">
-                              {getCardFieldValue(activeCard, field.key)}
-                            </dd>
-                          </div>
-                        ))}
-                      {activeCard.name &&
-                        activeCard.name.toLowerCase().includes('ktown4u pop-up store') && (
-                          <div className="flex justify-between gap-4">
-                            <dt className="text-[#6E6E73] shrink-0">Event</dt>
-                            <dd className="font-medium text-[#1D1D1F] text-right">Ktown4u Cafe</dd>
-                          </div>
-                        )}
-                      {activeCard.name &&
-                        activeCard.name.toLowerCase().includes('japan fanclub') &&
-                        activeCard.albumId === 'yura-yura' && (
-                          <div className="flex justify-between gap-4">
-                            <dt className="text-[#6E6E73] shrink-0">Event</dt>
-                            <dd className="font-medium text-[#1D1D1F] text-right">Rock Paper Scissors</dd>
-                          </div>
-                        )}
-                      {activeCard.round && (
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Round</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">
-                            {activeCard.round}
-                          </dd>
-                        </div>
-                      )}
-                      {getCardFieldValue(activeCard, 'region') !== '—' && (
-                        <div className="flex justify-between gap-4">
-                          <dt className="text-[#6E6E73] shrink-0">Region</dt>
-                          <dd className="font-medium text-[#1D1D1F] text-right">
-                            {getCardFieldValue(activeCard, 'region')}
-                          </dd>
-                        </div>
-                      )}
-                    </dl>
-                  ) : (
-                    (() => {
-                      const configKey = getInfoConfigKey(activeCard.categoryId, activeCard.albumId);
-                      const fields = getFieldsForCategory(activeCard.categoryId, activeCard.albumId);
-                      const updateCardField = (key, val) => {
-                        setPhotocards((prev) =>
-                          prev.map((c) => (c.id === activeCard.id ? { ...c, [key]: val } : c))
-                        );
-                        setActiveCard((prev) => (prev ? { ...prev, [key]: val } : prev));
-                      };
-                      return (
-                        <div className="mt-3 space-y-2 text-[12px]">
-                          {fields.map((field, idx) => (
-                            <div key={field.key} className="flex items-center gap-1.5">
-                              <input
-                                type="checkbox"
-                                checked={field.enabled}
-                                onChange={(e) => {
-                                  const next = [...fields];
-                                  next[idx] = { ...next[idx], enabled: e.target.checked };
-                                  saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
-                                }}
-                                className="h-3.5 w-3.5 accent-[#007AFF] shrink-0"
-                                title="Show or hide this field"
-                              />
+                        .filter((f) => f.enabled !== false)
+                        .map((field, idx) => {
+                          const listId = `suggest-${activeCard.id}-${field.key}-${idx}`;
+                          const suggestions = getSuggestionsForField(field.key);
+                          const currentVal =
+                            field.key === 'album' || field.key === 'event'
+                              ? getAlbum(activeCard.albumId)?.title || activeCard.era || ''
+                              : field.key === 'type'
+                              ? activeCard.notes || ''
+                              : field.key === 'version' && isQQMusicCard(activeCard)
+                              ? getQQMusicStarVersion(activeCard)
+                              : activeCard[field.key] || '';
+                          return (
+                            <div key={`${field.key}-${idx}`} className="flex items-center justify-between gap-2">
+                              <span className="text-[#6E6E73] shrink-0">{field.label}</span>
                               <input
                                 type="text"
-                                value={field.label}
+                                list={listId}
+                                value={currentVal}
                                 onChange={(e) => {
-                                  const next = [...fields];
-                                  next[idx] = { ...next[idx], label: e.target.value };
-                                  saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
-                                }}
-                                placeholder="Label"
-                                className="w-24 shrink-0 rounded border border-[#D1D1D6] bg-[#F5F5F7] px-1.5 py-0.5 text-[11px] font-medium text-[#6E6E73] focus:outline-none focus:border-[#007AFF] focus:bg-white focus:text-[#1D1D1F]"
-                              />
-                              <input
-                                type="text"
-                                list={`kjt-list-${field.key}`}
-                                value={
-                                  field.key === 'album'
-                                    ? activeCard.era || getAlbum(activeCard.albumId)?.title || ''
-                                    : field.key === 'type'
-                                    ? activeCard.notes || ''
-                                    : activeCard[field.key] || ''
-                                }
-                                onChange={(e) => {
-                                  const targetKey =
-                                    field.key === 'album'
-                                      ? 'era'
+                                  const val = e.target.value;
+                                  const updated =
+                                    field.key === 'album' || field.key === 'event'
+                                      ? { ...activeCard, era: val }
                                       : field.key === 'type'
-                                      ? 'notes'
-                                      : field.key;
-                                  updateCardField(targetKey, e.target.value);
+                                      ? { ...activeCard, notes: val }
+                                      : { ...activeCard, [field.key]: val };
+                                  setActiveCard(updated);
+                                  setPhotocards((prev) => prev.map((c) => (c.id === updated.id ? updated : c)));
                                 }}
                                 onBlur={(e) => rememberFieldValue(field.key, e.target.value)}
-                                placeholder={`${field.label}...`}
-                                className="flex-1 min-w-0 rounded border border-[#C7C7CC] px-1.5 py-0.5 text-[11px] font-medium text-[#1D1D1F] focus:outline-none focus:border-[#007AFF]"
+                                className="w-40 rounded-md border border-[#C7C7CC] bg-white px-2 py-0.5 text-[12px] font-medium text-right focus:outline-none focus:border-[#007AFF]"
                               />
-                              <datalist id={`kjt-list-${field.key}`}>
-                                {getSuggestionsForField(field.key).map((opt) => (
+                              <datalist id={listId}>
+                                {suggestions.map((opt) => (
                                   <option key={opt} value={opt} />
                                 ))}
                               </datalist>
-                              <button
-                                type="button"
-                                onClick={() => {
-                                  const next = fields.filter((_, i) => i !== idx);
-                                  saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
-                                }}
-                                className="p-0.5 text-[#FF3B30] hover:bg-[#FF3B30]/10 rounded shrink-0"
-                                title="Remove field"
-                              >
-                                <Trash2 className="h-3 w-3" />
-                              </button>
                             </div>
-                          ))}
-                          <div className="flex items-center gap-1.5 pt-2 border-t border-[#E5E5EA]">
-                            <input
-                              type="text"
-                              value={modalNewFieldLabel}
-                              onChange={(e) => setModalNewFieldLabel(e.target.value)}
-                              placeholder="New field label..."
-                              className="flex-1 rounded border border-[#C7C7CC] px-2 py-1 text-[11px] focus:outline-none focus:border-[#007AFF]"
-                            />
-                            <button
-                              type="button"
-                              onClick={() => {
-                                const label = modalNewFieldLabel.trim();
-                                if (!label) return;
-                                const key = label.toLowerCase().replace(/[^a-z0-9]+/g, '_');
-                                const next = [...fields, { key, label, enabled: true }];
-                                saveCategoryInfoFields({ ...categoryInfoFields, [configKey]: next });
-                                setModalNewFieldLabel('');
-                              }}
-                              className="inline-flex items-center gap-1 rounded bg-[#007AFF] px-2 py-1 text-[11px] font-medium text-white hover:bg-[#0062CC]"
-                            >
-                              <Plus className="h-3 w-3" /> Add
-                            </button>
+                          );
+                        })}
+                      <div className="flex items-center gap-1.5 pt-1">
+                        <input
+                          type="text"
+                          value={modalNewFieldLabel}
+                          onChange={(e) => setModalNewFieldLabel(e.target.value)}
+                          placeholder="+ Add info field (e.g. Region)..."
+                          className="flex-1 rounded-md border border-[#C7C7CC] bg-white px-2 py-1 text-[11px] focus:outline-none focus:border-[#007AFF]"
+                        />
+                        <button
+                          type="button"
+                          onClick={() => {
+                            const label = modalNewFieldLabel.trim();
+                            if (!label) return;
+                            const key = label.toLowerCase().replace(/[^a-z0-9]+/g, '_') || `field_${Date.now()}`;
+                            const configKey = getInfoConfigKey(activeCard.categoryId, activeCard.albumId);
+                            const current = getFieldsForCategory(activeCard.categoryId, activeCard.albumId);
+                            const next = {
+                              ...categoryInfoFields,
+                              [configKey]: [...current, { key, label, enabled: true }]
+                            };
+                            saveCategoryInfoFields(next);
+                            setModalNewFieldLabel('');
+                            showToast(`Added "${label}"`);
+                          }}
+                          className="rounded-md border border-[#C7C7CC] bg-[#F2F2F7] px-2.5 py-1 text-[11px] font-medium hover:bg-[#E5E5EA]"
+                        >
+                          Add
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <dl className="space-y-3 text-[12px] pt-4">
+                      {(() => {
+                        const baseFields = getFieldsForCategory(activeCard.categoryId, activeCard.albumId).filter(
+                          (f) => f.enabled !== false
+                        );
+                        const hasVersion = baseFields.some((f) => f.key === 'version');
+                        const hasType = baseFields.some((f) => f.key === 'type');
+                        const hasRegion = baseFields.some((f) => f.key === 'region');
+                        const hasRound = baseFields.some((f) => f.key === 'round');
+                        const JP_ALBUM_IDS = ['yura-yura', 'prezent', 'iconik', 'kaikilove'];
+                        const isFansignOrPhotoEvent = [activeCard.name, activeCard.notes, activeCard.subcategory]
+                          .filter(Boolean)
+                          .some((v) => {
+                            const t = String(v).toLowerCase();
+                            return t.includes('fansign') || t.includes('photo event');
+                          });
+                        let fields = baseFields;
+                        if (isFansignOrPhotoEvent) {
+                          fields = fields.filter((f) => f.key !== 'version');
+                        }
+                        if (isJapanSerialPrizeCard(activeCard)) {
+                          fields = fields.filter((f) => f.key !== 'store');
+                        }
+                        const lowerActiveStoreText = `${activeCard.name || ''} ${activeCard.store || ''}`.toLowerCase();
+                        const isUSStore =
+                          lowerActiveStoreText.includes('hello82') ||
+                          lowerActiveStoreText.includes('amazon') ||
+                          lowerActiveStoreText.includes('target') ||
+                          lowerActiveStoreText.includes('barnes & noble') ||
+                          lowerActiveStoreText.includes('kpop nara');
+                        if (
+                          (activeCard.region ||
+                            isJapanSerialPrizeCard(activeCard) ||
+                            isUSStore ||
+                            (lowerActiveStoreText.includes('starriver') && !isFansignOrPhotoEvent)) &&
+                          !hasRegion
+                        ) {
+                          fields = [...fields, { key: 'region', label: 'Region', enabled: true }];
+                        }
+                        return fields.map((field, idx) => (
+                          <div key={`${field.key}-${idx}`} className="flex justify-between gap-2">
+                            <dt className="text-[#6E6E73]">{field.label}</dt>
+                            <dd className="font-semibold text-[#1D1D1F] text-right">{getCardFieldValue(activeCard, field.key)}</dd>
                           </div>
-                        </div>
-                      );
-                    })()
+                        ));
+                      })()}
+                    </dl>
                   )}
                 </div>
 
-                {/* Have / Want actions in preview modal */}
-                <div className="mt-5 pt-4 border-t border-[#E5E5EA] flex items-center gap-2">
+                <div className="flex gap-2.5 pt-4 mt-6 border-t border-[#E5E5EA]">
                   <button
-                    type="button"
                     onClick={() => setCardStatus(activeCard.id, 'HAVE')}
-                    className={`flex-1 flex items-center justify-center gap-1.5 rounded-md py-1.5 text-[12px] font-medium border shadow-sm transition-colors ${
+                    className={`flex-1 flex items-center justify-center gap-1.5 rounded-md py-2 text-[12px] font-medium border transition-colors ${
                       userStatuses[activeCard.id] === 'HAVE'
                         ? 'bg-[#007AFF] text-white border-[#0062CC]'
-                        : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+                        : 'bg-white border-[#C7C7CC] text-[#1D1D1F] hover:bg-[#F2F2F7]'
                     }`}
                   >
-                    <Check className="h-3.5 w-3.5" />
-                    {userStatuses[activeCard.id] === 'HAVE' ? 'Have (Selected)' : 'Have'}
+                    <Check className="h-3.5 w-3.5" /> Have
                   </button>
                   <button
-                    type="button"
                     onClick={() => setCardStatus(activeCard.id, 'WISHLIST')}
-                    className={`flex-1 flex items-center justify-center gap-1.5 rounded-md py-1.5 text-[12px] font-medium border shadow-sm transition-colors ${
+                    className={`flex-1 flex items-center justify-center gap-1.5 rounded-md py-2 text-[12px] font-medium border transition-colors ${
                       userStatuses[activeCard.id] === 'WISHLIST'
                         ? 'bg-[#FF3B30] text-white border-[#D70015]'
-                        : 'bg-white text-[#1D1D1F] border-[#C7C7CC] hover:bg-[#F2F2F7]'
+                        : 'bg-white border-[#C7C7CC] text-[#1D1D1F] hover:bg-[#F2F2F7]'
                     }`}
                   >
-                    <Heart className={`h-3.5 w-3.5 ${userStatuses[activeCard.id] === 'WISHLIST' ? 'fill-white' : ''}`} />
-                    {userStatuses[activeCard.id] === 'WISHLIST' ? 'Want (Selected)' : 'Want'}
+                    <Heart className="h-3.5 w-3.5" /> Want
                   </button>
+                  {role === 'ADMIN' && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (isEditingModalCard) {
+                          saveCardEditsToSupabase(activeCard);
+                          setIsEditingModalCard(false);
+                        } else {
+                          setIsEditingModalCard(true);
+                        }
+                      }}
+                      className={`rounded-md px-3 py-2 text-[12px] font-medium border ${
+                        isEditingModalCard
+                          ? 'bg-[#34C759] text-white border-[#248A3D]'
+                          : 'bg-white border-[#C7C7CC] text-[#1D1D1F] hover:bg-[#F2F2F7]'
+                      }`}
+                    >
+                      {isEditingModalCard ? 'Save' : 'Edit'}
+                    </button>
+                  )}
                 </div>
               </div>
             </div>
@@ -3800,24 +4011,11 @@ export default function App() {
           <form
             onSubmit={handleAuthSubmit}
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-sm rounded-xl bg-white border border-[#B8B8BE] shadow-[0_28px_70px_-15px_rgba(0,0,0,0.35)] overflow-hidden"
+            className="w-full max-w-sm rounded-xl bg-white border border-[#B8B8BE] shadow-2xl overflow-hidden"
           >
-            <div
-              className="h-10 px-3.5 flex items-center justify-between border-b border-[#D1D1D6]"
-              style={{ background: 'linear-gradient(180deg, #F6F6F8 0%, #E7E7EB 100%)' }}
-            >
-              <div className="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  onClick={() => setShowAuthModal(false)}
-                  className="h-3 w-3 rounded-full bg-[#FF5F57] border border-[#E0443E]"
-                  title="Close"
-                />
-                <span className="h-3 w-3 rounded-full bg-[#FEBC2E] border border-[#D89E24]" />
-                <span className="h-3 w-3 rounded-full bg-[#28C840] border border-[#1AAB29]" />
-              </div>
-              <span className="text-[12px] font-semibold text-[#1D1D1F]">
-                {authMode === 'login' ? 'Log in to Account' : 'Create Account'}
+            <div className="h-10 px-4 flex items-center justify-between border-b border-[#D1D1D6] bg-[#F2F2F7]">
+              <span className="text-[12px] font-semibold">
+                {authMode === 'login' ? 'Log in' : 'Create Account'}
               </span>
               <button
                 type="button"
@@ -3851,63 +4049,60 @@ export default function App() {
               </div>
 
               {authMode === 'signup' && (
+                <div className="space-y-1">
+                  <label className="block text-[11px] font-medium text-[#6E6E73]">Name</label>
+                  <input
+                    type="text"
+                    value={authName}
+                    onChange={(e) => setAuthName(e.target.value)}
+                    placeholder="Your name"
+                    className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-2 text-[12px] focus:outline-none focus:border-[#007AFF]"
+                  />
+                </div>
+              )}
+
+              <div className="space-y-1">
+                <label className="block text-[11px] font-medium text-[#6E6E73]">Email</label>
                 <input
-                  type="text"
-                  value={authName}
-                  onChange={(e) => setAuthName(e.target.value)}
-                  placeholder="Your name or nickname"
+                  type="email"
+                  required
+                  value={authEmail}
+                  onChange={(e) => setAuthEmail(e.target.value)}
+                  placeholder="you@example.com"
                   className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-2 text-[12px] focus:outline-none focus:border-[#007AFF]"
                 />
-              )}
-              <input
-                type="email"
-                autoFocus
-                required
-                value={authEmail}
-                onChange={(e) => {
-                  setAuthEmail(e.target.value);
-                  setAuthError('');
-                }}
-                placeholder="Your email"
-                className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-2 text-[12px] focus:outline-none focus:border-[#007AFF]"
-              />
-              <input
-                type="password"
-                required
-                value={authPassword}
-                onChange={(e) => {
-                  setAuthPassword(e.target.value);
-                  setAuthError('');
-                }}
-                placeholder="Your password"
-                className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-2 text-[12px] focus:outline-none focus:border-[#007AFF]"
-              />
-              {authError && (
-                <p className="text-[11px] font-medium text-[#FF3B30]">{authError}</p>
-              )}
-              <div className="flex justify-end gap-2 pt-2">
-                <button
-                  type="button"
-                  onClick={() => setShowAuthModal(false)}
-                  className="rounded-md border border-[#C7C7CC] bg-white px-3 py-1.5 text-[12px] font-medium text-[#1D1D1F] hover:bg-[#F2F2F7]"
-                >
-                  Cancel
-                </button>
-                <button
-                  type="submit"
-                  className="rounded-md bg-[#007AFF] px-4 py-1.5 text-[12px] font-medium text-white shadow-sm hover:bg-[#0062CC]"
-                >
-                  {authMode === 'login' ? 'Log in' : 'Sign up'}
-                </button>
               </div>
+
+              <div className="space-y-1">
+                <label className="block text-[11px] font-medium text-[#6E6E73]">Password</label>
+                <input
+                  type="password"
+                  required
+                  value={authPassword}
+                  onChange={(e) => setAuthPassword(e.target.value)}
+                  placeholder="••••••••"
+                  className="w-full rounded-md border border-[#C7C7CC] bg-white px-3 py-2 text-[12px] focus:outline-none focus:border-[#007AFF]"
+                />
+              </div>
+
+              {authError && (
+                <p className="text-[11px] text-[#FF3B30] font-medium">{authError}</p>
+              )}
+
+              <button
+                type="submit"
+                className="w-full rounded-md bg-[#007AFF] py-2 text-[12px] font-medium text-white hover:bg-[#0062CC] transition-colors"
+              >
+                {authMode === 'login' ? 'Log in' : 'Sign up'}
+              </button>
             </div>
           </form>
         </div>
       )}
 
-      {/* Toast Notification */}
+      {/* Toast */}
       {toast && (
-        <div className="fixed bottom-5 right-5 z-50 rounded-lg bg-[#1D1D1F]/90 text-white px-4 py-2 text-[12px] font-medium shadow-lg backdrop-blur-sm">
+        <div className="fixed bottom-5 right-5 z-50 rounded-lg bg-[#1D1D1F]/90 text-white px-4 py-2 text-[12px] font-medium shadow-lg backdrop-blur-md">
           {toast}
         </div>
       )}
