@@ -604,10 +604,10 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-yhmah-39', 'Counting Stars Videocall', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Videocall', 'Counting Stars', 2024, 'COUNTING STARS • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
     ['pc-pob-yhmah-40', 'Counting Stars Videocall', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Videocall', 'Counting Stars', 2024, 'COUNTING STARS • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
     ['pc-pob-yhmah-41', 'Counting Stars Fansign Winner', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Fansign', 'Counting Stars China', 2024, 'COUNTING STARS CN • FS', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-yhmah-42', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '2 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-yhmah-43', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '3 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46']],
-    ['pc-pob-yhmah-44', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '4 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59']],
-    ['pc-pob-yhmah-45', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '5 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46']],
+    ['pc-pob-yhmah-42', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '2 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-yhmah-43', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '3 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-yhmah-44', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '4 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59']],
+    ['pc-pob-yhmah-45', 'QQ Music', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', '5 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46']],
     ['pc-pob-yhmah-46', 'Japan Venue Limited', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D']],
     ['pc-pob-yhmah-47', 'Japan Venue Limited', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D']],
     ['pc-pob-yhmah-48', 'Japan Venue Limited', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Photobook', 'Offline Event', 'Japan Venue Limited', 2024, 'JP VENUE • OFFLINE', ['#FCE7F3', '#FFF1F2', '#BE185D']],
@@ -676,7 +676,7 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-cp-42', 'Music Plant Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2024, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
     ['pc-pob-cp-43', 'Jump Up Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Jump Up', 2024, 'JUMP UP • POB', ['#FED7AA', '#FFF7ED', '#9A3412']],
     ['pc-pob-cp-44', 'Starriver Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2024, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-cp-45', 'QQ Music Starlight Card', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • STARLIGHT', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-cp-45', 'QQ Music Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
     ['pc-pob-cp-46', 'Music Art Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Art', 2024, 'MUSIC ART • POB', ['#C7D2FE', '#EEF2FF', '#3730A3']],
     ['pc-pob-cp-47', 'Music Art Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Music Art', 2024, 'MUSIC ART • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
     ['pc-pob-cp-48', 'Music Art Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Music Art', 2024, 'MUSIC ART • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
@@ -685,10 +685,10 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-cp-51', 'Music Plant Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Music Plant', 2024, 'MUSIC PLANT • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
     ['pc-pob-cp-52', 'Music Plant Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Music Plant', 2024, 'MUSIC PLANT • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
     ['pc-pob-cp-53', 'Music Plant Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Zerose Version', 'Lucky Draw', 'Music Plant', 2024, 'MUSIC PLANT • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
-    ['pc-pob-cp-54', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '2 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-cp-55', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '3 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46']],
-    ['pc-pob-cp-56', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '4 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59']],
-    ['pc-pob-cp-57', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '5 Stars', 'Starlight Card', 'QQ Music', 2024, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46']],
+    ['pc-pob-cp-54', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '2 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534']],
+    ['pc-pob-cp-55', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '3 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46']],
+    ['pc-pob-cp-56', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '4 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59']],
+    ['pc-pob-cp-57', 'QQ Music', 'cinema-paradise', 'CINEMA PARADISE', '5 Stars', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46']],
     ['pc-pob-cp-58', 'Starriver Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2024, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
     ['pc-pob-cp-59', 'Starriver Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Starriver', 2024, 'STARRIVER • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
     ['pc-pob-cp-60', 'Starriver Videocall', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Videocall', 'Starriver', 2024, 'STARRIVER • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
@@ -768,123 +768,11 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-bp-31', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 1.0', ['#FDE68A', '#FFFBEB', '#78350F'], '1.0', 'China'],
     ['pc-pob-bp-32', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 2.0', ['#FDE68A', '#FFFBEB', '#78350F'], '2.0', 'China'],
     ['pc-pob-bp-33', 'Yizhiyu Fansign', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign', 'Yizhiyu', 2025, 'YIZHIYU • FS', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
-    ['pc-pob-bp-34', 'Yizhiyu Fansign Winner', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign Winner', 'Yizhiyu', 2025, 'YIZHIYU • WINNER', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
-    ['pc-pob-bp-35', 'Yizhiyu Photo Event', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Photo Event', 'Yizhiyu', 2025, 'YIZHIYU • PHOTO', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
-    // Blue Paradise - QQ Music (Region: China)
-    ['pc-pob-bp-36', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '2 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
-    ['pc-pob-bp-37', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '3 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46'], undefined, 'China'],
-    ['pc-pob-bp-38', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '4 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59'], undefined, 'China'],
-    ['pc-pob-bp-39', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', '5 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46'], undefined, 'China'],
-    ['pc-pob-bp-40', 'QQ Music', 'blue-paradise', 'BLUE PARADISE', 'Group', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • GROUP', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
-    // Blue Paradise - Soundwave
-    ['pc-pob-bp-41', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
-    ['pc-pob-bp-42', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
-    ['pc-pob-bp-43', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
-    ['pc-pob-bp-44', 'Soundwave Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Soundwave', 2025, 'SOUNDWAVE • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
-    // Blue Paradise - Tower Records & Japan Retail Stores
-    ['pc-pob-bp-45', 'Tower Records Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
-    ['pc-pob-bp-46', 'Tower Records Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
-    ['pc-pob-bp-47', 'Japan Retail Stores Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
-    ['pc-pob-bp-48', 'Japan Retail Stores Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
-    // Blue Paradise - Ktown4u & Other Stores
-    ['pc-pob-bp-49', 'Ktown4u Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-pob-bp-50', 'Ktown4u Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-pob-bp-51', 'Plus Chat Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Plus Chat', 2025, 'PLUS CHAT • LD', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    ['pc-pob-bp-52', 'Yes24 Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yes24', 2025, 'YES24 • POB', ['#A7F3D0', '#ECFDF5', '#065F46']],
-    ['pc-pob-bp-53', 'Music Art Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Art', 2025, 'MUSIC ART • POB', ['#C7D2FE', '#EEF2FF', '#3730A3']],
-    ['pc-pob-bp-54', 'Music Korea Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Korea', 2025, 'MUSIC KOREA • POB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
-    ['pc-pob-bp-55', 'Music Plant Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2025, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    ['pc-pob-bp-56', 'Target Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Target', 2025, 'TARGET • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
-    ['pc-pob-bp-57', 'Barnes & Noble Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Barnes & Noble', 2025, 'B&N • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-bp-58', 'Japan Serial Prize', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Loterry Signed Prize', 'Japan Serial Prize', 2025, 'JP SERIAL PRIZE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
-    // Never Say Never - Makestar
-    ['pc-pob-nsn-1', 'Makestar Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-nsn-2', 'Makestar Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-nsn-3', 'Makestar Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
-    ['pc-pob-nsn-4', 'Makestar Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
-    ['pc-pob-nsn-5', 'Makestar Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
-    ['pc-pob-nsn-6', 'Makestar Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
-    ['pc-pob-nsn-7', 'Makestar Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Set Version', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD SET', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
-    ['pc-pob-nsn-8', 'Makestar Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Makestar', 2025, 'MAKESTAR • FS', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
-    ['pc-pob-nsn-9', 'Makestar Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Makestar', 2025, 'MAKESTAR • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E'], undefined, 'Shanghai'],
-    // Never Say Never - Muuve
-    ['pc-pob-nsn-10', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#FED7AA', '#FFF7ED', '#9A3412'], undefined, 'Bangkok'],
-    ['pc-pob-nsn-11', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E'], undefined, 'Bangkok'],
-    ['pc-pob-nsn-12', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#DDD6FE', '#F5F3FF', '#5B21B6'], undefined, 'Kuala Lumpur'],
-    ['pc-pob-nsn-13', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#C7D2FE', '#EEF2FF', '#3730A3'], undefined, 'Kuala Lumpur'],
-    ['pc-pob-nsn-14', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#BAE6FD', '#F0F9FF', '#075985'], undefined, 'Singapore'],
-    ['pc-pob-nsn-15', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], undefined, 'Singapore'],
-    ['pc-pob-nsn-16', 'Muuve Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Muuve', 2025, 'MUUVE • FS', ['#FBCFE8', '#FDF2F8', '#9D174D'], undefined, 'Hong Kong'],
-    ['pc-pob-nsn-17', 'Muuve Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Muuve', 2025, 'MUUVE • WINNER', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Hong Kong'],
-    // Never Say Never - Apple Music
-    ['pc-pob-nsn-18', 'Apple Music Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-nsn-19', 'Apple Music Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-nsn-20', 'Apple Music Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
-    ['pc-pob-nsn-21', 'Apple Music Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
-    ['pc-pob-nsn-22', 'Apple Music Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
-    ['pc-pob-nsn-23', 'Apple Music Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
-    ['pc-pob-nsn-24', 'Apple Music Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Set Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD SET', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
-    // Never Say Never - Starriver
-    ['pc-pob-nsn-25', 'Starriver Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
-    ['pc-pob-nsn-26', 'Starriver Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
-    ['pc-pob-nsn-27', 'Starriver Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0', 'China'],
-    ['pc-pob-nsn-28', 'Starriver Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0', 'China'],
-    ['pc-pob-nsn-29', 'Starriver Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0', 'China'],
-    ['pc-pob-nsn-30', 'Starriver Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Starriver', 2025, 'STARRIVER • FS', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
-    ['pc-pob-nsn-31', 'Starriver Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Starriver', 2025, 'STARRIVER • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E'], undefined, 'Shanghai'],
-    // Never Say Never - Withmuu
-    ['pc-pob-nsn-32', 'Withmuu Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-pob-nsn-33', 'Withmuu Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-pob-nsn-34', 'Withmuu Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
-    ['pc-pob-nsn-35', 'Withmuu Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
-    ['pc-pob-nsn-36', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD PB', ['#99F6E4', '#F0FDFA', '#115E59']],
-    ['pc-pob-nsn-37', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD DIGI', ['#BAE6FD', '#F0F9FF', '#0369A1']],
-    ['pc-pob-nsn-38', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Set Version', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD SET', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
-    // Never Say Never - Music Plant
-    ['pc-pob-nsn-39', 'Music Plant Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2025, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    ['pc-pob-nsn-40', 'Music Plant Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2025, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    ['pc-pob-nsn-41', 'Music Plant Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Music Plant', 2025, 'MUSIC PLANT • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
-    ['pc-pob-nsn-42', 'Music Plant Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Music Plant', 2025, 'MUSIC PLANT • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
-    // Never Say Never - QQ Music
-    ['pc-pob-nsn-43', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '2 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
-    ['pc-pob-nsn-44', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '3 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 3 STARS', ['#A7F3D0', '#ECFDF5', '#065F46'], undefined, 'China'],
-    ['pc-pob-nsn-45', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '4 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 4 STARS', ['#99F6E4', '#F0FDFA', '#115E59'], undefined, 'China'],
-    ['pc-pob-nsn-46', 'QQ Music', 'never-say-never', 'NEVER SAY NEVER', '5 Stars', 'Starlight Card', 'QQ Music', 2025, 'QQ MUSIC • 5 STARS', ['#6EE7B7', '#ECFDF5', '#065F46'], undefined, 'China'],
-    // Never Say Never - Plus Chat
-    ['pc-pob-nsn-47', 'Plus Chat Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Plus Chat', 2025, 'PLUS CHAT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    ['pc-pob-nsn-48', 'Plus Chat Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Plus Chat', 2025, 'PLUS CHAT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    ['pc-pob-nsn-49', 'Plus Chat Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Plus Chat', 2025, 'PLUS CHAT • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
-    ['pc-pob-nsn-50', 'Plus Chat Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Plus Chat', 2025, 'PLUS CHAT • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
-    // Never Say Never - Soundwave
-    ['pc-pob-nsn-51', 'Soundwave Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
-    ['pc-pob-nsn-52', 'Soundwave Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FCE7F3', '#FFF1F2', '#9D174D']],
-    ['pc-pob-nsn-53', 'Soundwave Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Soundwave', 2025, 'SOUNDWAVE • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
-    // Never Say Never - Mnet Plus Merch
-    ['pc-pob-nsn-54', 'Mnet Plus Merch Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Mnet Plus Merch', 2025, 'MNET PLUS • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
-    ['pc-pob-nsn-55', 'Mnet Plus Merch Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Mnet Plus Merch', 2025, 'MNET PLUS • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
-    ['pc-pob-nsn-56', 'Mnet Plus Merch Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Mnet Plus Merch', 2025, 'MNET PLUS • LD', ['#C7D2FE', '#EEF2FF', '#3730A3']],
-    // Never Say Never - Ktown4u
-    ['pc-pob-nsn-57', 'Ktown4u Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-pob-nsn-58', 'Ktown4u Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    // Never Say Never - Music Art
-    ['pc-pob-nsn-59', 'Music Art Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Music Art', 2025, 'MUSIC ART • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
-    ['pc-pob-nsn-60', 'Music Art Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Music Art', 2025, 'MUSIC ART • LD PB', ['#C7D2FE', '#EEF2FF', '#3730A3']],
-    // Never Say Never - Tower Records & Japan Retail Stores
-    ['pc-pob-nsn-61', 'Tower Records Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
-    ['pc-pob-nsn-62', 'Tower Records Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B'], undefined, 'Japan'],
-    ['pc-pob-nsn-63', 'Japan Retail Stores Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
-    ['pc-pob-nsn-64', 'Japan Retail Stores Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JP RETAIL • LD', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
-    // Never Say Never - Yizhiyu & Fanme
-    ['pc-pob-nsn-65', 'Yizhiyu Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Yizhiyu', 2025, 'YIZHIYU • FS', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-nsn-66', 'Yizhiyu Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Yizhiyu', 2025, 'YIZHIYU • WINNER', ['#FEF08A', '#FEFCE8', '#854D0E']],
-    ['pc-pob-nsn-67', 'Fanme Fansign', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign', 'Fanme', 2025, 'FANME • FS', ['#BAE6FD', '#F0F9FF', '#075985'], undefined, 'Taipei'],
-    ['pc-pob-nsn-68', 'Fanme Fansign Winner', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Fansign Winner', 'Fanme', 2025, 'FANME • WINNER', ['#BFDBFE', '#EFF6FF', '#1D4ED8'], undefined, 'Taipei'],
-    // Never Say Never - Other Stores
-    ['pc-pob-nsn-69', 'Music Korea Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Music Korea', 2025, 'MUSIC KOREA • POB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
-    ['pc-pob-nsn-70', 'Amazon Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Amazon', 2025, 'AMAZON • POB', ['#FED7AA', '#FFF7ED', '#9A3412']],
-    ['pc-pob-nsn-71', 'Target Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Target', 2025, 'TARGET • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
-    ['pc-pob-nsn-72', 'Barnes & Noble Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Barnes & Noble', 2025, 'B&N • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-nsn-73', 'Kpop Nara Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Kpop Nara', 2025, 'KPOP NARA • POB', ['#E2E8F0', '#F8FAFC', '#334155']],
+    ['pc-pob-bp-34', 'Yizhiyu Fansign Photo Event', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign Photo Event', 'Yizhiyu', 2025, 'YIZHIYU • PHOTO', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    ['pc-pob-bp-35', 'Yizhiyu Fansign Winner', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign Winner', 'Yizhiyu', 2025, 'YIZHIYU • WINNER', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    ['pc-pob-nsn-1', 'Soundwave POB', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FECDD3', '#FFF1F2', '#9F1239']],
+    ['pc-pob-nsn-2', 'Withmuu Lucky Draw', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD', ['#E2E8F0', '#F8FAFC', '#1E293B']],
+    ['pc-pob-nsn-3', 'MMT POB', 'never-say-never', 'NEVER SAY NEVER', 'Digipack', 'Pre-Order Benefit', 'MMT', 2025, 'MMT • POB', ['#FDE68A', '#FFFBEB', '#92400E']],
     ['pc-pob-ico-1', 'Soundwave POB', 'iconik', 'ICONIK', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#DDD6FE', '#F5F3FF', '#5B21B6']],
     ['pc-pob-ico-2', 'Withmuu Lucky Draw', 'iconik', 'ICONIK', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD', ['#C7D2FE', '#EEF2FF', '#3730A3']],
     ['pc-pob-ico-3', 'Everline POB', 'iconik', 'ICONIK', 'Digipack', 'Pre-Order Benefit', 'Everline', 2025, 'EVERLINE • POB', ['#F1F5F9', '#FFFFFF', '#0F172A']],
@@ -1524,7 +1412,6 @@ export default function App() {
   const getQQMusicStarVersion = (card) => {
     const STAR_ORDER = ['2 Stars', '3 Stars', '4 Stars', '5 Stars'];
     const raw = String(card?.version || '').trim();
-    if (raw.toLowerCase() === 'group') return 'Group';
     if (STAR_ORDER.includes(raw)) return raw;
     const match = String(card?.id || '').match(/(\d+)$/);
     if (match) {
@@ -1547,15 +1434,7 @@ export default function App() {
       case 'version':
         return card.version || '—';
       case 'type':
-        if (isQQMusicCard(card)) return 'Starlight Card';
         if (isJapanSerialPrizeCard(card)) return 'Loterry Signed Prize';
-        if (
-          [card.name, card.notes, card.subcategory]
-            .filter(Boolean)
-            .some((v) => String(v).toLowerCase().includes('fansign winner'))
-        ) {
-          return 'Winner';
-        }
         return card.notes || card.subcategory || '—';
       case 'merch':
         return card.merch || '—';
@@ -1583,26 +1462,15 @@ export default function App() {
         }
         if (
           (card.name && card.name.toLowerCase().includes('qq music')) ||
-          (card.store && card.store.toLowerCase().includes('qq music'))
+          (card.store && card.store.toLowerCase().includes('qq music')) ||
+          (card.name && card.name.toLowerCase().includes('starriver')) ||
+          (card.store && card.store.toLowerCase().includes('starriver'))
         ) {
           return 'China';
         }
-        const isStarriver =
-          (card.name && card.name.toLowerCase().includes('starriver')) ||
-          (card.store && card.store.toLowerCase().includes('starriver'));
-        const isCardFansign = [card.name, card.notes, card.subcategory]
-          .filter(Boolean)
-          .some((v) => String(v).toLowerCase().includes('fansign'));
-        if (isStarriver && !isCardFansign) {
-          return 'China';
-        }
-        const lowerStoreText = `${card.name || ''} ${card.store || ''}`.toLowerCase();
         if (
-          lowerStoreText.includes('hello82') ||
-          lowerStoreText.includes('amazon') ||
-          lowerStoreText.includes('target') ||
-          lowerStoreText.includes('barnes & noble') ||
-          lowerStoreText.includes('kpop nara')
+          (card.name && card.name.toLowerCase().includes('hello82')) ||
+          (card.store && card.store.toLowerCase().includes('hello82'))
         ) {
           return 'USA';
         }
@@ -3914,31 +3782,20 @@ export default function App() {
                         const hasRegion = baseFields.some((f) => f.key === 'region');
                         const hasRound = baseFields.some((f) => f.key === 'round');
                         const JP_ALBUM_IDS = ['yura-yura', 'prezent', 'iconik', 'kaikilove'];
-                        const isFansignOrPhotoEvent = [activeCard.name, activeCard.notes, activeCard.subcategory]
-                          .filter(Boolean)
-                          .some((v) => {
-                            const t = String(v).toLowerCase();
-                            return t.includes('fansign') || t.includes('photo event');
-                          });
                         let fields = baseFields;
-                        if (isFansignOrPhotoEvent) {
-                          fields = fields.filter((f) => f.key !== 'version');
-                        }
                         if (isJapanSerialPrizeCard(activeCard)) {
                           fields = fields.filter((f) => f.key !== 'store');
+                          if (!hasType) {
+                            fields = [...fields, { key: 'type', label: 'Type', enabled: true }];
+                          }
                         }
-                        const lowerActiveStoreText = `${activeCard.name || ''} ${activeCard.store || ''}`.toLowerCase();
-                        const isUSStore =
-                          lowerActiveStoreText.includes('hello82') ||
-                          lowerActiveStoreText.includes('amazon') ||
-                          lowerActiveStoreText.includes('target') ||
-                          lowerActiveStoreText.includes('barnes & noble') ||
-                          lowerActiveStoreText.includes('kpop nara');
+                        if (activeCard.round && !hasRound) {
+                          fields = [...fields, { key: 'round', label: 'Round', enabled: true }];
+                        }
                         if (
                           (activeCard.region ||
                             isJapanSerialPrizeCard(activeCard) ||
-                            isUSStore ||
-                            (lowerActiveStoreText.includes('starriver') && !isFansignOrPhotoEvent)) &&
+                            `${activeCard.name || ''} ${activeCard.store || ''}`.toLowerCase().includes('starriver')) &&
                           !hasRegion
                         ) {
                           fields = [...fields, { key: 'region', label: 'Region', enabled: true }];
