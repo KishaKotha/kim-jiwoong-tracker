@@ -65,6 +65,7 @@ const isStarlight = (id, store, version, subcategory) =>
   store === 'QQ Music' &&
   subcategory === 'Pre-Order Benefit' &&
   version !== 'Gift Pack' &&
+  version !== 'Group' &&
   !['pc-pob-ascend-23', 'pc-pob-ascend-24', 'pc-pob-ascend-25'].includes(id);
 
 const INITIAL_STORES = [
@@ -259,22 +260,6 @@ const INITIAL_PHOTOCARDS = [
     frontImage: createCardArt('Kim Jiwoong', label, colors),
     backImage: createCardArt('Kim Jiwoong', 'MELTING POINT', colors, true)
   })),
-  {
-    id: 'pc-011',
-    name: 'M Countdown Broadcast',
-    artistId: 'zb1',
-    memberId: 'jiwoong',
-    albumId: 'melting-point',
-    era: 'MELTING POINT',
-    version: 'Photobook',
-    categoryId: 'special',
-    subcategory: 'Broadcast',
-    store: 'Mnet M Countdown',
-    year: 2023,
-    notes: 'Music show recording gift.',
-    frontImage: createCardArt('Kim Jiwoong', 'BROADCAST', ['#E7E5E4', '#F5F5F4', '#44403C']),
-    backImage: createCardArt('Kim Jiwoong', 'BROADCAST', ['#E7E5E4', '#F5F5F4', '#44403C'], true)
-  },
   // Yura Yura (5 cards)
   ...[
     ['Limited A', 'YURA YURA • A', ['#FCE7F3', '#FFF1F2', '#BE185D']],
@@ -683,7 +668,6 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-cp-42', 'Music Plant Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2024, 'MUSIC PLANT • POB', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
     ['pc-pob-cp-43', 'Jump Up Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Jump Up', 2024, 'JUMP UP • POB', ['#FED7AA', '#FFF7ED', '#9A3412']],
     ['pc-pob-cp-44', 'Starriver Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2024, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-cp-45', 'QQ Music Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'QQ Music', 2024, 'QQ MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
     ['pc-pob-cp-46', 'Music Art Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Art', 2024, 'MUSIC ART • POB', ['#C7D2FE', '#EEF2FF', '#3730A3']],
     ['pc-pob-cp-47', 'Music Art Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lucky Draw', 'Music Art', 2024, 'MUSIC ART • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
     ['pc-pob-cp-48', 'Music Art Lucky Draw', 'cinema-paradise', 'CINEMA PARADISE', 'Digipack', 'Lucky Draw', 'Music Art', 2024, 'MUSIC ART • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
@@ -723,6 +707,7 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-cp-80', 'Yetimall Pre-Order Benefit', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yetimall', 2024, 'YETIMALL • POB', ['#DBEAFE', '#EFF6FF', '#1E40AF'], undefined, 'China'],
     ['pc-pob-cp-81', '4Nologue Fansign', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Fansign', '4Nologue', 2024, '4NOLOGUE • FS', ['#FED7AA', '#FFF7ED', '#9A3412'], undefined, 'Bangkok'],
     ['pc-pob-cp-82', 'K-Monstar Fansign', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Fansign', 'K-Monstar', 2024, 'K-MONSTAR • FS', ['#FDE68A', '#FFFBEB', '#92400E'], undefined, 'Jakarta'],
+    ['pc-pob-cp-serial', 'Japan Serial Prize', 'cinema-paradise', 'CINEMA PARADISE', 'Photobook', 'Lottery Signed Prize', 'Japan Serial Prize', 2024, 'JP SERIAL PRIZE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
     ['pc-pob-pz-1', 'Tower Records Pre-Order Benefit', 'prezent', 'PREZENT', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2025, 'TOWER • POB', ['#FECACA', '#FEF2F2', '#991B1B']],
     ['pc-pob-pz-2', 'Tower Records Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B']],
     ['pc-pob-pz-3', 'Tower Records Lucky Draw', 'prezent', 'PREZENT', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER • LD', ['#FECACA', '#FEF2F2', '#991B1B']],
@@ -737,46 +722,65 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-pz-12', 'Japan Fanclub', 'prezent', 'PREZENT', 'Photobook', 'Lottery', 'Japan Fanclub', 2025, 'JP FANCLUB', ['#FCE7F3', '#FFF1F2', '#BE185D'], undefined, 'Japan'],
     ['pc-pob-pz-13', 'Japan Fanclub', 'prezent', 'PREZENT', 'Photobook', 'Lottery', 'Japan Fanclub', 2025, 'JP FANCLUB', ['#FBCFE8', '#FDF2F8', '#9D174D'], undefined, 'Japan'],
     ['pc-pob-pz-14', 'Japan Serial Prize', 'prezent', 'PREZENT', 'Photobook', 'Lottery Signed Prize', 'Japan Serial Prize', 2025, 'JP SERIAL PRIZE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
-    // Blue Paradise - Apple Music
-    ['pc-pob-bp-1', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-bp-2', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-bp-3', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#BBF7D0', '#F0FDF4', '#166534']],
-    ['pc-pob-bp-4', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
-    ['pc-pob-bp-5', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
-    ['pc-pob-bp-6', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0'],
-    ['pc-pob-bp-7', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 4.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '4.0'],
-    ['pc-pob-bp-8', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
-    ['pc-pob-bp-9', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Digipack', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD DIGI', ['#E0E7FF', '#EEF2FF', '#3730A3']],
-    ['pc-pob-bp-10', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Zerose Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
-    ['pc-pob-bp-11', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Key Cap Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD KEYCAP', ['#BFDBFE', '#EFF6FF', '#1D4ED8']],
-    // Blue Paradise - Makestar
-    ['pc-pob-bp-12', 'Makestar Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-pob-bp-13', 'Makestar Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
-    ['pc-pob-bp-14', 'Makestar Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
-    ['pc-pob-bp-15', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
-    ['pc-pob-bp-16', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Zerose Version', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD ZEROSE', ['#BAE6FD', '#F0F9FF', '#075985']],
-    ['pc-pob-bp-17', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Special Gift', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • GIFT', ['#FEF08A', '#FEFCE8', '#854D0E']],
-    // Blue Paradise - Starriver (Region: China)
-    ['pc-pob-bp-18', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
-    ['pc-pob-bp-19', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
-    ['pc-pob-bp-20', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
-    ['pc-pob-bp-21', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0', 'China'],
-    ['pc-pob-bp-22', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0', 'China'],
-    ['pc-pob-bp-23', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0', 'China'],
-    ['pc-pob-bp-24', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 4.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '4.0', 'China'],
-    // Blue Paradise - Withmuu
-    ['pc-pob-bp-25', 'Withmuu Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-pob-bp-26', 'Withmuu Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-pob-bp-27', 'Withmuu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
-    ['pc-pob-bp-28', 'Withmuu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
-    ['pc-pob-bp-29', 'Withmuu Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD PB', ['#99F6E4', '#F0FDFA', '#115E59']],
-    ['pc-pob-bp-30', 'Withmuu Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Digipack', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD DIGI', ['#BAE6FD', '#F0F9FF', '#0369A1']],
-    // Blue Paradise - Yizhiyu (Region: China)
-    ['pc-pob-bp-31', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 1.0', ['#FDE68A', '#FFFBEB', '#78350F'], '1.0', 'China'],
-    ['pc-pob-bp-32', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 2.0', ['#FDE68A', '#FFFBEB', '#78350F'], '2.0', 'China'],
-    ['pc-pob-bp-33', 'Yizhiyu Fansign', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign', 'Yizhiyu', 2025, 'YIZHIYU • FS', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
-    ['pc-pob-bp-34', 'Yizhiyu Fansign Photo Event', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign Photo Event', 'Yizhiyu', 2025, 'YIZHIYU • PHOTO', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
-    ['pc-pob-bp-35', 'Yizhiyu Fansign Winner', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign Winner', 'Yizhiyu', 2025, 'YIZHIYU • WINNER', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Shanghai'],
+    ['pc-pob-bp2-1', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-2', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-3', 'Apple Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2025, 'APPLE MUSIC • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-4', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-bp2-5', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-bp2-6', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0'],
+    ['pc-pob-bp2-7', 'Apple Music Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Apple Music', 2025, 'APPLE MUSIC • VC 4.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '4.0'],
+    ['pc-pob-bp2-8', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-9', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Digipack', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD DIGI', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-10', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Zerose Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD ZEROSE', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-11', 'Apple Music Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Key Cap Version', 'Lucky Draw', 'Apple Music', 2025, 'APPLE MUSIC • LD KEYCAP', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-12', 'Makestar Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-13', 'Makestar Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-bp2-14', 'Makestar Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-bp2-15', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-16', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Zerose Version', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD ZEROSE', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-17', 'Makestar Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Special Gift', 'Lucky Draw', 'Makestar', 2025, 'MAKESTAR • LD GIFT', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-18', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-bp2-19', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-bp2-20', 'Starriver Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2025, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-bp2-21', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0', 'China'],
+    ['pc-pob-bp2-22', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0', 'China'],
+    ['pc-pob-bp2-23', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 3.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '3.0', 'China'],
+    ['pc-pob-bp2-24', 'Starriver Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Starriver', 2025, 'STARRIVER • VC 4.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '4.0', 'China'],
+    ['pc-pob-bp2-25', 'Withmuu Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-26', 'Withmuu Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Withmuu', 2025, 'WITHMUU • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-27', 'Withmuu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
+    ['pc-pob-bp2-28', 'Withmuu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Withmuu', 2025, 'WITHMUU • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0'],
+    ['pc-pob-bp2-29', 'Withmuu Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-30', 'Withmuu Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Digipack', 'Lucky Draw', 'Withmuu', 2025, 'WITHMUU • LD DIGI', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-31', 'Yizhiyu Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yizhiyu', 2025, 'YIZHIYU • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-bp2-32', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0', 'China'],
+    ['pc-pob-bp2-33', 'Yizhiyu Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Yizhiyu', 2025, 'YIZHIYU • VC 2.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '2.0', 'China'],
+    ['pc-pob-bp2-34', 'Yizhiyu Fansign', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Fansign', 'Yizhiyu', 2025, 'YIZHIYU • FS', ['#DDD6FE', '#F5F3FF', '#5B21B6'], undefined, 'Shanghai'],
+    ['pc-pob-bp2-35', 'Yizhiyu Fansign Winner', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Winner', 'Yizhiyu', 2025, 'YIZHIYU • WINNER', ['#DDD6FE', '#F5F3FF', '#5B21B6'], undefined, 'Shanghai'],
+    ['pc-pob-bp2-36', 'Yizhiyu Fansign', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Photo Event', 'Yizhiyu', 2025, 'YIZHIYU • PHOTO', ['#DDD6FE', '#F5F3FF', '#5B21B6'], undefined, 'Shanghai'],
+    ['pc-pob-bp2-37', 'QQ Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', '2 Stars', 'Pre-Order Benefit', 'QQ Music', 2025, 'QQ MUSIC • 2 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    ['pc-pob-bp2-38', 'QQ Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', '3 Stars', 'Pre-Order Benefit', 'QQ Music', 2025, 'QQ MUSIC • 3 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    ['pc-pob-bp2-39', 'QQ Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', '4 Stars', 'Pre-Order Benefit', 'QQ Music', 2025, 'QQ MUSIC • 4 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    ['pc-pob-bp2-40', 'QQ Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', '5 Stars', 'Pre-Order Benefit', 'QQ Music', 2025, 'QQ MUSIC • 5 STARS', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    ['pc-pob-bp2-41', 'QQ Music Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Group', 'Pre-Order Benefit', 'QQ Music', 2025, 'QQ MUSIC • GROUP', ['#BBF7D0', '#F0FDF4', '#166534'], undefined, 'China'],
+    ['pc-pob-bp2-42', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-43', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-44', 'Soundwave Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2025, 'SOUNDWAVE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-45', 'Soundwave Videocall', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Videocall', 'Soundwave', 2025, 'SOUNDWAVE • VC', ['#FBCFE8', '#FDF2F8', '#9D174D']],
+    ['pc-pob-bp2-46', 'Tower Records Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER RECORDS • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-bp2-47', 'Tower Records Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Tower Records', 2025, 'TOWER RECORDS • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-bp2-48', 'Japan Retail Stores Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JAPAN RETAIL STORES • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-bp2-49', 'Japan Retail Stores Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2025, 'JAPAN RETAIL STORES • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-bp2-50', 'Ktown4u Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-51', 'Ktown4u Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Ktown4u', 2025, 'KTOWN4U • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-52', 'Plus Chat Lucky Draw', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lucky Draw', 'Plus Chat', 2025, 'PLUS CHAT • LD PB', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-bp2-53', 'Yes24 Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Yes24', 2025, 'YES24 • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-54', 'Music Art Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Art', 2025, 'MUSIC ART • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-55', 'Music Korea Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Korea', 2025, 'MUSIC KOREA • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-56', 'Music Plant Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2025, 'MUSIC PLANT • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-57', 'Target Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Target', 2025, 'TARGET • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-58', 'Barnes & Noble Pre-Order Benefit', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Pre-Order Benefit', 'Barnes & Noble', 2025, 'BARNES & NOBLE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-bp2-59', 'Japan Serial Prize', 'blue-paradise', 'BLUE PARADISE', 'Photobook', 'Lottery Signed Prize', 'Japan Serial Prize', 2025, 'JP SERIAL PRIZE', ['#FFE4E6', '#FFF1F2', '#9F1239'], undefined, 'Japan'],
     ['pc-pob-never-1', 'Makestar Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
     ['pc-pob-never-2', 'Makestar Pre-Order Benefit', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2025, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
     ['pc-pob-never-3', 'Makestar Videocall', 'never-say-never', 'NEVER SAY NEVER', 'Photobook', 'Videocall', 'Makestar', 2025, 'MAKESTAR • VC 1.0', ['#FBCFE8', '#FDF2F8', '#9D174D'], '1.0'],
@@ -948,10 +952,42 @@ const INITIAL_PHOTOCARDS = [
     ['pc-pob-ascend-68', 'Target Pre-Order Benefit', 'ascend', 'ASCEND', 'Photobook', 'Pre-Order Benefit', 'Target', 2026, 'TARGET • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'USA'],
     ['pc-pob-ascend-69', 'Barnes & Noble Pre-Order Benefit', 'ascend', 'ASCEND', 'Photobook', 'Pre-Order Benefit', 'Barnes & Noble', 2026, 'BARNES & NOBLE • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'USA'],
     ['pc-pob-ascend-70', 'Tous Les Jours Pick-Up Event', 'ascend', 'ASCEND', 'Photobook', 'Pick-Up Event', 'Tous Les Jours', 2026, 'TOUS LES JOURS • PICK-UP', ['#FEF08A', '#FEFCE8', '#854D0E']],
-    ['pc-pob-kai-1', 'Soundwave POB', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2026, 'SOUNDWAVE • POB', ['#FBCFE8', '#FDF2F8', '#9D174D']],
-    ['pc-pob-kai-2', 'Withmuu Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'Withmuu', 2026, 'WITHMUU • LD', ['#FFE4E6', '#FFF1F2', '#BE123C']],
-    ['pc-pob-kai-3', 'Everline POB', 'kaikilove', 'KAIKILOVE', 'Digipack', 'Pre-Order Benefit', 'Everline', 2026, 'EVERLINE • POB', ['#FCE7F3', '#FFF1F2', '#831843']],
-    ['pc-pob-fc-3', 'Yetimall POB', 'fine-control', 'FINE CONTROL', 'Digipack', 'Pre-Order Benefit', 'Yetimall', 2026, 'YETIMALL • POB', ['#DBEAFE', '#EFF6FF', '#1E40AF']]
+    ['pc-pob-kaiki-1', 'Tower Records Pre-Order Benefit', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2026, 'TOWER RECORDS • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Japan'],
+    ['pc-pob-kaiki-2', 'Tower Records Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'Tower Records', 2026, 'TOWER RECORDS • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-kaiki-3', 'Tower Records Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'Tower Records', 2026, 'TOWER RECORDS • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-kaiki-4', 'HMV Pre-Order Benefit', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Pre-Order Benefit', 'HMV', 2026, 'HMV • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-kaiki-5', 'HMV Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'HMV', 2026, 'HMV • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A']],
+    ['pc-pob-kaiki-6', 'Japan Retail Stores Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2026, 'JAPAN RETAIL STORES • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-kaiki-7', 'Japan Retail Stores Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2026, 'JAPAN RETAIL STORES • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-kaiki-8', 'Japan Retail Stores Lucky Draw', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lucky Draw', 'Japan Retail Stores', 2026, 'JAPAN RETAIL STORES • LD', ['#DBEAFE', '#EFF6FF', '#1E3A8A'], undefined, 'Japan'],
+    ['pc-pob-kaiki-9', 'Sony Music Lottery', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lottery', 'Sony Music', 2026, 'SONY MUSIC • POB', ['#FEF08A', '#FEFCE8', '#854D0E']],
+    ['pc-pob-kaiki-10', 'Sony Music Lottery', 'kaikilove', 'KAIKILOVE', 'Photobook', 'Lottery', 'Sony Music', 2026, 'SONY MUSIC • POB', ['#FEF08A', '#FEFCE8', '#854D0E']],
+    ['pc-pob-fine-1', 'Apple Music Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2026, 'APPLE MUSIC • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-2', 'Apple Music Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Apple Music', 2026, 'APPLE MUSIC • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-3', 'Makestar Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2026, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-4', 'Makestar Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Makestar', 2026, 'MAKESTAR • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-5', 'Soundwave Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2026, 'SOUNDWAVE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-6', 'Soundwave Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Soundwave', 2026, 'SOUNDWAVE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-7', 'Everline Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Everline', 2026, 'EVERLINE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-8', 'Everline Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Everline', 2026, 'EVERLINE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-9', 'Mnet Plus Merch Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Mnet Plus Merch', 2026, 'MNET PLUS MERCH • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-10', 'Mnet Plus Merch Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Mnet Plus Merch', 2026, 'MNET PLUS MERCH • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-11', 'Hellolive Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Hellolive', 2026, 'HELLOLIVE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-12', 'Hellolive Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Hellolive', 2026, 'HELLOLIVE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-13', 'Plus Chat Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Plus Chat', 2026, 'PLUS CHAT • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-14', 'Plus Chat Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Plus Chat', 2026, 'PLUS CHAT • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-15', 'Music Plant Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2026, 'MUSIC PLANT • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-16', 'Music Plant Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Music Plant', 2026, 'MUSIC PLANT • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-17', 'Starriver Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2026, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-fine-18', 'Starriver Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Starriver', 2026, 'STARRIVER • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'China'],
+    ['pc-pob-fine-19', 'Line Friends Square Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Line Friends Square', 2026, 'LINE FRIENDS SQUARE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-20', 'Line Friends Square Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Line Friends Square', 2026, 'LINE FRIENDS SQUARE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-21', 'Kpop Nara Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Kpop Nara', 2026, 'KPOP NARA • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-22', 'Kpop Nara Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Kpop Nara', 2026, 'KPOP NARA • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-23', 'Hello82 Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Hello82', 2026, 'HELLO82 • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-24', 'Hello82 Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Hello82', 2026, 'HELLO82 • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-25', 'Barnes & Noble Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Barnes & Noble', 2026, 'BARNES & NOBLE • POB', ['#FDE68A', '#FFFBEB', '#78350F']],
+    ['pc-pob-fine-26', 'Tower Records Pre-Order Benefit', 'fine-control', 'FINE CONTROL', 'Photobook', 'Pre-Order Benefit', 'Tower Records', 2026, 'TOWER RECORDS • POB', ['#FDE68A', '#FFFBEB', '#78350F'], undefined, 'Japan'],
   ].map(([id, name, albumId, era, version, subcategory, store, year, label, colors, round, region]) => ({
     id,
     name,
@@ -963,11 +999,16 @@ const INITIAL_PHOTOCARDS = [
     categoryId: 'pobs',
     ...(['pc-pob-ascend-19', 'pc-pob-ascend-20'].includes(id) ? { typeLabel: 'Lucky Draw' } : {}),
     ...(id === 'pc-pob-ascend-59' ? { typeLabel: 'Winner' } : {}),
+    ...(['pc-pob-kaiki-9', 'pc-pob-kaiki-10'].includes(id) ? { eventName: 'Summer Festival', typeLabel: 'Winner' } : {}),
+    ...(id === 'pc-pob-fine-26' ? { eventName: 'Fine Full Course Cafe' } : {}),
+    ...(store === 'Yizhiyu' && subcategory === 'Photo Event' ? { typeLabel: 'Special' } : {}),
     ...(id === 'pc-pob-ascend-22' ? { eventName: 'Invitation Event' } : {}),
     subcategory: /fansign winner/i.test(name) ? 'Winner' : isStarlight(id, store, version, subcategory) ? 'Starlight Card' : subcategory,
     store,
     ...(round ? { round } : {}),
-    ...(region || store === 'HMV' || store === 'Sony Music' ? { region: region || 'Japan' } : {}),
+    ...(['Kpop Nara', 'Hello82', 'Barnes & Noble', 'Amazon', 'Target'].includes(store)
+      ? { region: 'USA' }
+      : region || store === 'HMV' || store === 'Sony Music' ? { region: region || 'Japan' } : {}),
     year,
     notes: /fansign winner/i.test(name) ? 'Winner' : isStarlight(id, store, version, subcategory) ? 'Starlight Card' : subcategory,
     frontImage: createCardArt('Kim Jiwoong', label, colors),
@@ -975,11 +1016,14 @@ const INITIAL_PHOTOCARDS = [
   })),
   // Broadcast and Special (compacted)
   ...[
-    ['pc-sp-yits-1', 'M Countdown Broadcast', 'youth-in-the-shade', 'YOUTH IN THE SHADE', 'M Countdown Exclusive', 'Broadcast', 'Mnet M Countdown', 2023, 'First Week', 'BROADCAST • YITS', ['#FEF3C7', '#FFFBEB', '#92400E']],
-    ['pc-sp-yits-2', 'Inkigayo Broadcast', 'youth-in-the-shade', 'YOUTH IN THE SHADE', 'Comeback Premiere Gift', 'Broadcast', 'SBS Inkigayo', 2023, 'Second Week', 'INKIGAYO • YITS', ['#E2E8F0', '#F8FAFC', '#334155']],
-    ['pc-sp-yits-3', 'Showcase Benefit', 'youth-in-the-shade', 'YOUTH IN THE SHADE', 'Showcase Benefit', 'Special', 'Debut Showcase', 2023, 'Third Week', 'SHOWCASE • YITS', ['#FDE68A', '#FFFBEB', '#78350F']],
-    ['pc-sp-mp-2', 'Music Bank Broadcast', 'melting-point', 'MELTING POINT', 'M Countdown Exclusive', 'Broadcast', 'KBS Music Bank', 2023, 'Broadcast', 'MUSIC BANK • MP', ['#DBEAFE', '#F8FAFC', '#1E3A8A']],
-    ['pc-sp-mp-3', 'Showcase Benefit', 'melting-point', 'MELTING POINT', 'Showcase Benefit', 'Special', 'Comeback Showcase', 2023, 'Showcase', 'SHOWCASE • MP', ['#E0E7FF', '#EEF2FF', '#3730A3']],
+    ['pc-sp-yits-inbloom-1', 'In Bloom', 'youth-in-the-shade', 'YOUTH IN THE SHADE', 'Photobook', 'Broadcast', 'In Bloom', 2023, '1st Week', 'IN BLOOM • 1ST WEEK', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-sp-yits-inbloom-2', 'In Bloom', 'youth-in-the-shade', 'YOUTH IN THE SHADE', 'Photobook', 'Broadcast', 'In Bloom', 2023, '2nd Week', 'IN BLOOM • 2ND WEEK', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-sp-yits-inbloom-3', 'In Bloom', 'youth-in-the-shade', 'YOUTH IN THE SHADE', 'Photobook', 'Broadcast', 'In Bloom', 2023, '3rd Week', 'IN BLOOM • 3RD WEEK', ['#FEF3C7', '#FFFBEB', '#92400E']],
+    ['pc-sp-mp-crush-1', 'Crush', 'melting-point', 'MELTING POINT', 'Photobook', 'Broadcast', 'Crush', 2023, '1st Week', 'CRUSH • 1ST WEEK', ['#DBEAFE', '#F8FAFC', '#1E3A8A']],
+    ['pc-sp-mp-crush-2', 'Crush', 'melting-point', 'MELTING POINT', 'Unit', 'Broadcast', 'Crush', 2023, '1st Week', 'CRUSH • 1ST WEEK', ['#DBEAFE', '#F8FAFC', '#1E3A8A']],
+    ['pc-sp-mp-crush-3', 'Crush', 'melting-point', 'MELTING POINT', 'Unit', 'Broadcast', 'Crush', 2023, '1st Week', 'CRUSH • 1ST WEEK', ['#DBEAFE', '#F8FAFC', '#1E3A8A']],
+    ['pc-sp-mp-crush-4', 'Crush', 'melting-point', 'MELTING POINT', 'Photobook', 'Broadcast', 'Crush', 2023, '2nd Week', 'CRUSH • 2ND WEEK', ['#DBEAFE', '#F8FAFC', '#1E3A8A']],
+    ['pc-sp-mp-crush-5', 'Crush', 'melting-point', 'MELTING POINT', 'Photobook', 'Broadcast', 'Crush', 2023, '3rd Week', 'CRUSH • 3RD WEEK', ['#DBEAFE', '#F8FAFC', '#1E3A8A']],
     ['pc-sp-yhmah-1', 'M Countdown Broadcast', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'M Countdown Exclusive', 'Broadcast', 'Mnet M Countdown', 2024, 'Broadcast', 'BROADCAST • YHMAH', ['#FEF08A', '#FEFCE8', '#854D0E']],
     ['pc-sp-yhmah-2', 'Inkigayo Broadcast', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Comeback Premiere Gift', 'Broadcast', 'SBS Inkigayo', 2024, 'Broadcast', 'INKIGAYO • YHMAH', ['#BAE6FD', '#F0F9FF', '#075985']],
     ['pc-sp-yhmah-3', 'Showcase Benefit', 'you-had-me-at-hello', 'YOU HAD ME AT HELLO', 'Showcase Benefit', 'Special', 'Comeback Showcase', 2024, 'Showcase', 'SHOWCASE • YHMAH', ['#FED7AA', '#FFF7ED', '#9A3412']],
@@ -1581,7 +1625,7 @@ export default function App() {
   const getQQMusicStarVersion = (card) => {
     const STAR_ORDER = ['2 Stars', '3 Stars', '4 Stars', '5 Stars'];
     const raw = String(card?.version || '').trim();
-    if (STAR_ORDER.includes(raw) || raw === 'Gift Pack' || raw === '1 Star') return raw;
+    if (STAR_ORDER.includes(raw) || raw === 'Gift Pack' || raw === '1 Star' || raw === 'Group') return raw;
     const match = String(card?.id || '').match(/(\d+)$/);
     if (match) {
       const num = parseInt(match[1], 10);
@@ -2507,7 +2551,7 @@ export default function App() {
                   isSelected ? 'bg-[#0066E0] text-white' : 'text-[#1D1D1F]'
                 }`}
               >
-                {getAlbum(card.albumId)?.title || card.era}
+                {['youth-in-the-shade', 'melting-point'].includes(card.albumId) ? card.store : getAlbum(card.albumId)?.title || card.era}
               </div>
               <div className="max-w-full text-[10px] text-[#6E6E73] truncate leading-[1.15] mt-0">
                 {card.notes || card.subcategory}
@@ -2588,7 +2632,7 @@ export default function App() {
           ) : card.categoryId === 'special' ? (
             <>
               <span className={`text-[12px] font-medium truncate ${isSelected ? 'text-white' : 'text-[#1D1D1F]'}`}>
-                {getAlbum(card.albumId)?.title || card.era}
+                {['youth-in-the-shade', 'melting-point'].includes(card.albumId) ? card.store : getAlbum(card.albumId)?.title || card.era}
               </span>
               <span className={`text-[11px] truncate hidden sm:inline ${isSelected ? 'text-white/80' : 'text-[#6E6E73]'}`}>
                 — {card.notes || card.subcategory}
@@ -3985,6 +4029,14 @@ export default function App() {
                           const typeAt = fields.findIndex((f) => f.key === 'type');
                           fields = [...fields];
                           fields.splice(typeAt < 0 ? fields.length : typeAt, 0, { key: 'eventName', label: 'Event', enabled: true });
+                        }
+                        // In these eras the broadcast cards are organised by track
+                        if (activeCard.categoryId === 'special' && ['youth-in-the-shade', 'melting-point'].includes(activeCard.albumId)) {
+                          fields = fields.map((f) => (f.key === 'store' ? { ...f, label: 'Track' } : f));
+                        }
+                        // Broadcast cards only show a version when it is Unit or Group
+                        if (activeCard.categoryId === 'special' && activeCard.subcategory === 'Broadcast' && !/unit|group/i.test(activeCard.version || '')) {
+                          fields = fields.filter((f) => f.key !== 'version');
                         }
                         return fields.map((field, idx) => (
                           <div key={`${field.key}-${idx}`} className="flex justify-between gap-2">
